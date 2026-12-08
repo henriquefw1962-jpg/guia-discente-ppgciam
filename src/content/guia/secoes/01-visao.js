@@ -1,3 +1,4 @@
+// [CONFERIR: citações da Normativa 01/2026 desta seção não batem com o .docx de referencias/. Ver docs/divergencias-fase2.md]
 // Seção "visao" do guia. conferido_em = data da última atualização informada no guia original (17/11/2026).
 // Cada item pode ter "fonte" (norma e artigo). Textos diferentes por nível: porNivel({ mestrado: "...", doutorado: "..." }).
 import { porNivel } from '../../por-nivel.js';

@@ -1,3 +1,4 @@
+// [CONFERIR: citações da Normativa 01/2026 desta seção não batem com o .docx de referencias/. Ver docs/divergencias-fase2.md]
 // Bloco "Dúvidas rápidas" no fim do guia.
 import { porNivel } from '../por-nivel.js';
 
