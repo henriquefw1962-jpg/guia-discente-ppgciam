@@ -80,6 +80,7 @@ ol.passos>li::before{content:counter(p);position:absolute;left:0;top:8px;width:3
 
 /* tabelas */
 .tab{overflow-x:auto;margin:12px 0}
+.tab:focus-visible{outline:3px solid var(--amarelo);outline-offset:2px}
 table{border-collapse:collapse;width:100%;min-width:560px;font-size:.95rem}
 caption{text-align:left;font-weight:700;padding:0 0 6px}
 th,td{border:1px solid var(--linha);padding:9px 11px;text-align:left;vertical-align:top}

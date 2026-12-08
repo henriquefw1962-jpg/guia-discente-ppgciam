@@ -7,6 +7,18 @@ import { lerData, formataData, meiaNoite, diasEntre, calculaPrazos } from '../li
     t.querySelectorAll('tbody tr').forEach(function(tr){[].forEach.call(tr.children,function(c,i){c.setAttribute('data-label',h[i]||'');});});
   });
 
+  // ---------- tabelas com rolagem lateral: permitir rolar pelo teclado ----------
+  // Só as tabelas que realmente rolam (ex.: no celular) entram na ordem do Tab, com nome para leitor de tela.
+  var tabs=document.querySelectorAll('.tab');
+  function ajustaRolagem(){
+    tabs.forEach(function(t){
+      var rola=t.scrollWidth>t.clientWidth+1, cap=t.querySelector('caption');
+      if(rola){t.setAttribute('tabindex','0');t.setAttribute('role','region');t.setAttribute('aria-label',(cap?cap.textContent:'Tabela')+' (role para o lado para ver tudo)');}
+      else{t.removeAttribute('tabindex');t.removeAttribute('role');t.removeAttribute('aria-label');}
+    });
+  }
+  ajustaRolagem();window.addEventListener('resize',ajustaRolagem);
+
   // ---------- busca nos cartões ----------
   var q=document.getElementById('q'), lis=document.querySelectorAll('#cards li'), vazio=document.getElementById('semresultado');
   function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}

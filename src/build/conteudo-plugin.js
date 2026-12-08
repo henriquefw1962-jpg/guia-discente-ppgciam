@@ -22,18 +22,35 @@ async function trocaPrograma(html, servidor) {
   return html.replace(/\{\{programa\.(\w+)\}\}/g, (_, k) => { if (programa[k] === undefined) throw new Error('Dado do Programa desconhecido: ' + k); return programa[k]; });
 }
 
+// Ícone da aba e metadados de compartilhamento (título, descrição, imagem), montados a partir do <title> e da descrição de cada página.
+async function metadados(html, servidor) {
+  const arq = path.join(RAIZ, 'programa.js');
+  const programa = (servidor ? await servidor.ssrLoadModule(arq) : await import(pathToFileURL(arq).href)).default;
+  const titulo = (html.match(/<title>([^<]*)<\/title>/) || [])[1];
+  const desc = (html.match(/<meta name="description" content="([^"]*)">/) || [])[1];
+  if (!titulo) return html;
+  const site = programa.urlSite ? programa.urlSite.replace(/\/?$/, '/') : '';
+  const tags = ['<link rel="icon" type="image/jpeg" href="img/logo-ppgciam.jpg">',
+    '<meta property="og:type" content="website">', '<meta property="og:locale" content="pt_BR">',
+    `<meta property="og:site_name" content="${escAttr(programa.sigla)}">`, `<meta property="og:title" content="${titulo}">`];
+  if (desc) tags.push(`<meta property="og:description" content="${desc}">`);
+  if (site) tags.push(`<meta property="og:image" content="${site}img/logo-ppgciam.jpg">`);
+  tags.push('<meta name="twitter:card" content="summary">');
+  return html.replace('</head>', tags.join('\n') + '\n</head>');
+}
+
 export default function conteudo() {
   return {
     name: 'ppgciam-conteudo',
     async transformIndexHtml(html, ctx) {
       html = await trocaPrograma(html, ctx.server);
       const m = html.match(/<!--GUIA:(\w+)-->/);
-      if (!m) return html;
+      if (!m) return metadados(html, ctx.server);
       const d = await carregaGuia(m[1], ctx.server);
-      return html
+      return metadados(html
         .replace('{{guia.titulo}}', esc(d.titulo))
         .replace('{{guia.descricao}}', escAttr(d.descricao))
-        .replace(m[0], renderGuia(d));
+        .replace(m[0], renderGuia(d)), ctx.server);
     },
     handleHotUpdate({ file, server }) {
       if (path.resolve(file).startsWith(RAIZ)) { server.ws.send({ type: 'full-reload' }); return []; }
