@@ -32,12 +32,19 @@ Na primeira vez que usar `npm run fumaca`, rode antes `npx playwright install ch
 - `referencias/` normas e documentos de apoio. **O .docx da Normativa aí é versão anterior à vigente.**
 - `docs/` decisões e pontos a conferir (`divergencias-fase2.md`).
 
-## Publicar no GitHub Pages (quando houver repositório)
+## Publicação
+
+- Repositório: https://github.com/henriquefw1962-jpg/guia-discente-ppgciam
+- Site no ar: https://henriquefw1962-jpg.github.io/guia-discente-ppgciam/
+
+O site é publicado sozinho a cada envio para a branch `main`. O passo a passo abaixo serve para refazer a configuração em outro repositório.
+
+### Como foi configurado
 
 1. Crie o repositório no GitHub e envie este projeto, com a branch `main`.
 2. No GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 3. A cada envio para `main`, o arquivo `.github/workflows/publicar.yml` roda os testes, gera o site e publica. O endereço aparece em Settings → Pages.
-4. Com o endereço em mãos, preencha `urlSite` em `src/content/programa.js` (ativa a imagem de pré-visualização ao compartilhar o link) e rode `npm run build` de novo.
+4. Com o endereço em mãos (já preenchido neste projeto), preencha `urlSite` em `src/content/programa.js` (ativa a imagem de pré-visualização ao compartilhar o link) e rode `npm run build` de novo.
 
 Em qualquer envio ou pull request, `.github/workflows/verificar.yml` roda os testes. Um "x" vermelho indica que algo falhou: abra o envio, veja qual passo falhou e me mostre a mensagem.
 
