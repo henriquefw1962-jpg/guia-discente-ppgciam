@@ -1,4 +1,4 @@
-// [CONFERIR: as regras de banca e de memória de banca citam a Normativa 01/2026, Arts. 4º a 7º, que não batem com o .docx de referencias/. Não alterar sem decisão. Ver docs/divergencias-fase2.md]
+// [CONFERIR: as regras de banca e de memória de banca seguem a Normativa 01/2026 vigente, cujo texto não está em referencias/ (o .docx lá é versão anterior). Conferir artigos quando o texto vigente estiver na pasta. Ver docs/divergencias-fase2.md]
 import { LOGOS_X } from '../generators/logos.js';
 (function(){
 "use strict";

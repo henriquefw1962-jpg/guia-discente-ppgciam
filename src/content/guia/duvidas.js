@@ -1,4 +1,4 @@
-// [CONFERIR: citações da Normativa 01/2026 desta seção não batem com o .docx de referencias/. Ver docs/divergencias-fase2.md]
+// [CONFERIR: citações dos artigos da Normativa 01/2026 (versão vigente, com memória de banca) não puderam ser conferidas: o .docx de referencias/ é versão anterior. Conferir quando o texto vigente estiver na pasta. Ver docs/divergencias-fase2.md]
 // Bloco "Dúvidas rápidas" no fim do guia.
 import { porNivel } from '../por-nivel.js';
 
