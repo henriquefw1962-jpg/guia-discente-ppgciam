@@ -2,11 +2,11 @@
 // Uso: node scripts/extrair-guia.mjs
 import { chromium } from 'playwright';
 import fs from 'node:fs';
-import { servir } from './servidor.mjs';
+import { servir } from '../servidor.mjs';
 
 const { srv, url } = await servir('legado');
 const nav = await chromium.launch();
-fs.mkdirSync('src/content/_extraido', { recursive: true });
+fs.mkdirSync('scripts/migracao-unica/extraido', { recursive: true });
 
 for (const nivel of ['mestrado', 'doutorado']) {
   const pg = await nav.newPage();
@@ -132,7 +132,7 @@ for (const nivel of ['mestrado', 'doutorado']) {
       outrosFilhosDoMain: [...main.children].map((c) => c.tagName + '.' + c.className + '#' + c.id).filter((x) => !/^SECTION/.test(x)),
     };
   });
-  fs.writeFileSync(`src/content/_extraido/${nivel}.json`, JSON.stringify(dados, null, 1));
+  fs.writeFileSync(`scripts/migracao-unica/extraido/${nivel}.json`, JSON.stringify(dados, null, 1));
   console.log(nivel, 'seções:', dados.secoes.length, 'cartões:', dados.cartoes.length, 'html bruto:', dados.brutos.length, dados.brutos);
   console.log('  outros filhos do main:', dados.outrosFilhosDoMain.join(' | '));
   await pg.close();

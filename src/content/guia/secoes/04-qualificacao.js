@@ -128,7 +128,7 @@ export default {
     {
       tipo: "gerar",
       texto: "Gerar a solicitação de qualificação",
-      href: "https://ppggespa-del.github.io/guia-discente/solicitacao-de-banca.html",
+      href: "solicitacao-de-banca.html",
       nota: "O gerador monta o requerimento. O pedido continua sendo feito pelo SEI.",
     },
     {

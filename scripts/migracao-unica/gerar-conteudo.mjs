@@ -1,11 +1,11 @@
 // Etapa única da Fase 2: une os guias de Mestrado e Doutorado e escreve os arquivos de conteúdo em src/content/.
-// Entrada: src/content/_extraido/*.json. Saída: src/content/{programa,niveis,guia}/...
+// Entrada: scripts/migracao-unica/extraido/*.json. Saída: src/content/{programa,niveis,guia}/...
 import fs from 'node:fs';
 import path from 'node:path';
 import { unir, ehVar, resolve, eq, VAR } from './lib-unir.mjs';
 
-const M = JSON.parse(fs.readFileSync('src/content/_extraido/mestrado.json', 'utf8'));
-const D = JSON.parse(fs.readFileSync('src/content/_extraido/doutorado.json', 'utf8'));
+const M = JSON.parse(fs.readFileSync('scripts/migracao-unica/extraido/mestrado.json', 'utf8'));
+const D = JSON.parse(fs.readFileSync('scripts/migracao-unica/extraido/doutorado.json', 'utf8'));
 delete M.brutos; delete D.brutos; delete M.outrosFilhosDoMain; delete D.outrosFilhosDoMain;
 
 // ---------- parâmetros de cada nível (valores que aparecem hoje nos guias) ----------
