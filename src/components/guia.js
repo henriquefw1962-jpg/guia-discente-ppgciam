@@ -83,5 +83,6 @@ ${d.rodape.normas.map((n) => `<li>${inline(n)}</li>`).join('\n')}
 ${d.rodape.paragrafos.map((x) => `<p>${inline(x)}</p>`).join('\n')}
     <a class="topo-link" href="#indice" style="color:#fff">${esc(d.rodape.topo)}</a>
   </div>
-</footer>`;
+</footer>
+<script type="application/json" id="guia-config">${JSON.stringify(d.calculadora.regras).replace(/</g, '\\u003c')}</script>`;
 }

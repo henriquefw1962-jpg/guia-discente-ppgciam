@@ -7,6 +7,7 @@ import indice from './guia/indice.js';
 import secoes from './guia/secoes.js';
 import duvidas from './guia/duvidas.js';
 import rodape from './guia/rodape.js';
+import calculadora from './guia/calculadora.js';
 
 const NIVEIS = { mestrado, doutorado };
 
@@ -28,6 +29,6 @@ function aplica(x, nivel, params) {
 export function montaGuia(nivel) {
   if (!NIVEIS[nivel]) throw new Error('Nível desconhecido: ' + nivel);
   const params = NIVEIS[nivel];
-  const d = aplica({ ...pagina, cartoes: indice, secoes, perguntas: duvidas, rodape }, nivel, params);
+  const d = aplica({ ...pagina, cartoes: indice, secoes, perguntas: duvidas, rodape, calculadora }, nivel, params);
   return { ...d, parametros: params };
 }

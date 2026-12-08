@@ -14,10 +14,19 @@ async function carregaGuia(nivel, servidor) {
   return mod.montaGuia(nivel);
 }
 
+// Troca {{programa.email}}, {{programa.portal}} etc. pelos valores de src/content/programa.js em qualquer página.
+async function trocaPrograma(html, servidor) {
+  if (!html.includes('{{programa.')) return html;
+  const arq = path.join(RAIZ, 'programa.js');
+  const programa = (servidor ? await servidor.ssrLoadModule(arq) : await import(pathToFileURL(arq).href)).default;
+  return html.replace(/\{\{programa\.(\w+)\}\}/g, (_, k) => { if (programa[k] === undefined) throw new Error('Dado do Programa desconhecido: ' + k); return programa[k]; });
+}
+
 export default function conteudo() {
   return {
     name: 'ppgciam-conteudo',
     async transformIndexHtml(html, ctx) {
+      html = await trocaPrograma(html, ctx.server);
       const m = html.match(/<!--GUIA:(\w+)-->/);
       if (!m) return html;
       const d = await carregaGuia(m[1], ctx.server);
