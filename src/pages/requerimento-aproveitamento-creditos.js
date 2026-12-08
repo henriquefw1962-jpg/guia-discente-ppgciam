@@ -1,10 +1,8 @@
-import { carregaPdfLib } from '../lib/pdflib.js';
+import { carregaPdfLib, carregaLogo } from '../lib/pdflib.js';
 let PL = null;
 async function usaPdfLib() { if (!PL) PL = await carregaPdfLib(); }
-import { LOGO_P_B64, LOGO_U_B64 } from '../generators/logos.js';
 (function(){
 "use strict";
-var LOGO_P=LOGO_P_B64, LOGO_U=LOGO_U_B64;
 
 var $=function(id){return document.getElementById(id);};
 var st={nivel:null,pares:[],hist:[],outros:[],seq:1,url:null,url2:null,dirty:false,alvo:null};
@@ -169,7 +167,6 @@ $("docdata").value=hojeISO();
 window.addEventListener("beforeunload",function(e){if(st.dirty&&!st.url){e.preventDefault();e.returnValue="";}});
 
 /* ================== PDF ================== */
-function b64(s){var b=atob(s),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u;}
 function pausa(){return new Promise(function(r){setTimeout(r,0);});}
 function setProg(p,t){$("prog").hidden=false;$("prog").value=p;$("statusGer").textContent=t||"";}
 function limpaTexto(s,font){
@@ -310,7 +307,7 @@ async function gerar(){
     await usaPdfLib();
     var out=await PL.PDFDocument.create();
     var fR=await out.embedFont(PL.StandardFonts.Helvetica),fB=await out.embedFont(PL.StandardFonts.HelveticaBold);
-    var iP=await out.embedJpg(b64(LOGO_P)),iU=await out.embedJpg(b64(LOGO_U));
+    var iP=await out.embedJpg(await carregaLogo('img/logo-ppgciam.jpg')),iU=await out.embedJpg(await carregaLogo('img/logo-ufac.jpg'));
     var n=st.nivel,o=origem(),esp=(o==="E"),dp=parseData($("docdata").value),L=LIM[n],curso=n==="M"?"Mestrado":"Doutorado";
     var id=[["Discente",$("nome").value.trim()]];
     if($("matric").value.trim())id.push(["Matrícula institucional",$("matric").value.trim()]);

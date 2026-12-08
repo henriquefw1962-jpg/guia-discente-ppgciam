@@ -1,10 +1,8 @@
-import { carregaPdfLib } from '../lib/pdflib.js';
+import { carregaPdfLib, carregaLogo } from '../lib/pdflib.js';
 let PL = null;
 async function usaPdfLib() { if (!PL) PL = await carregaPdfLib(); }
-import { LOGO_P_B64, LOGO_U_B64 } from '../generators/logos.js';
 (function(){
 "use strict";
-var LOGO_P=LOGO_P_B64, LOGO_U=LOGO_U_B64;
 
 var $=function(id){return document.getElementById(id);};
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -317,7 +315,6 @@ $("docdata").value=hojeISO();
 window.addEventListener("beforeunload",function(e){if(st.acts.length){e.preventDefault();e.returnValue="";}});
 
 /* ================== geração do PDF ================== */
-function b64(s){var b=atob(s),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u;}
 function pausa(){return new Promise(function(r){setTimeout(r,0);});}
 function setProg(p,t){$("prog").hidden=false;$("prog").value=p;$("statusGer").textContent=t||"";}
 function limpaTexto(s,font){
@@ -450,7 +447,7 @@ async function gerar(){
     await usaPdfLib();
     var out=await PL.PDFDocument.create();
     var fR=await out.embedFont(PL.StandardFonts.Helvetica),fB=await out.embedFont(PL.StandardFonts.HelveticaBold),fS=fR;
-    var iP=await out.embedJpg(b64(LOGO_P)),iU=await out.embedJpg(b64(LOGO_U));
+    var iP=await out.embedJpg(await carregaLogo('img/logo-ppgciam.jpg')),iU=await out.embedJpg(await carregaLogo('img/logo-ufac.jpg'));
     var calc=calcular(n,st.acts);
     /* segmentos */
     var itens=[],todos=[],num=0;
