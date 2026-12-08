@@ -1,4 +1,6 @@
-import * as PL from 'pdf-lib';
+import { carregaPdfLib } from '../lib/pdflib.js';
+let PL = null;
+async function usaPdfLib() { if (!PL) PL = await carregaPdfLib(); }
 import { LOGO_P_B64, LOGO_U_B64 } from '../generators/logos.js';
 (function(){
 "use strict";
@@ -231,6 +233,7 @@ function desenhaArqs(){
 function ehPdf(f){return /\.pdf$/i.test(f.name)||f.type==="application/pdf";}
 function ehImg(f){return /^image\//.test(f.type)||/\.(jpe?g|png|gif|bmp|webp)$/i.test(f.name);}
 async function lerPdf(file){
+  await usaPdfLib();
   var buf=await file.arrayBuffer();
   var doc=await PL.PDFDocument.load(buf,{updateMetadata:false});
   return doc.getPageCount();
@@ -444,6 +447,7 @@ async function gerar(){
   if(st.url){URL.revokeObjectURL(st.url);st.url=null;}
   try{
     setProg(2,"Preparando…");await pausa();
+    await usaPdfLib();
     var out=await PL.PDFDocument.create();
     var fR=await out.embedFont(PL.StandardFonts.Helvetica),fB=await out.embedFont(PL.StandardFonts.HelveticaBold),fS=fR;
     var iP=await out.embedJpg(b64(LOGO_P)),iU=await out.embedJpg(b64(LOGO_U));

@@ -1,4 +1,6 @@
-import * as PL from 'pdf-lib';
+import { carregaPdfLib } from '../lib/pdflib.js';
+let PL = null;
+async function usaPdfLib() { if (!PL) PL = await carregaPdfLib(); }
 import { LOGO_P_B64, LOGO_U_B64 } from '../generators/logos.js';
 (function(){
 "use strict";
@@ -51,7 +53,7 @@ async function anexar(files,g){
     var f=files[i];
     try{
       var rec={id:st.seq++,file:f,name:f.name,size:f.size,desc:g==="hist"?"Histórico escolar":g==="out"?"Documento complementar":""};
-      if(ehPdf(f)){rec.kind="pdf";var doc=await PL.PDFDocument.load(await f.arrayBuffer(),{updateMetadata:false});rec.pages=doc.getPageCount();}
+      if(ehPdf(f)){rec.kind="pdf";await usaPdfLib();var doc=await PL.PDFDocument.load(await f.arrayBuffer(),{updateMetadata:false});rec.pages=doc.getPageCount();}
       else if(ehImg(f)){rec.kind="img";rec.pages=1;var bm=await createImageBitmap(f);bm.close&&bm.close();}
       else throw new Error("formato não aceito (envie PDF, JPG ou PNG)");
       L.push(rec);st.dirty=true;
@@ -305,6 +307,7 @@ async function gerar(){
   if(st.url){URL.revokeObjectURL(st.url);st.url=null;}if(st.url2){URL.revokeObjectURL(st.url2);st.url2=null;}
   try{
     setProg(4,"Preparando…");await pausa();
+    await usaPdfLib();
     var out=await PL.PDFDocument.create();
     var fR=await out.embedFont(PL.StandardFonts.Helvetica),fB=await out.embedFont(PL.StandardFonts.HelveticaBold);
     var iP=await out.embedJpg(b64(LOGO_P)),iU=await out.embedJpg(b64(LOGO_U));

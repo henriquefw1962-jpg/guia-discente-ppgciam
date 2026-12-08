@@ -1,4 +1,6 @@
-import * as PL from 'pdf-lib';
+import { carregaPdfLib } from '../lib/pdflib.js';
+let PL = null;
+async function usaPdfLib() { if (!PL) PL = await carregaPdfLib(); }
 import { LOGO_P_B64, LOGO_U_B64 } from '../generators/logos.js';
 (function(){
 "use strict";
@@ -116,7 +118,7 @@ function conferir(){
 /* ================== anexos ================== */
 function ehPdf(f){return /\.pdf$/i.test(f.name)||f.type==="application/pdf";}
 function ehImg(f){return /^image\//.test(f.type)||/\.(jpe?g|png|gif|bmp|webp)$/i.test(f.name);}
-async function lerPdf(file){var doc=await PL.PDFDocument.load(await file.arrayBuffer(),{updateMetadata:false});return doc.getPageCount();}
+async function lerPdf(file){await usaPdfLib();var doc=await PL.PDFDocument.load(await file.arrayBuffer(),{updateMetadata:false});return doc.getPageCount();}
 async function anexar(files){
   var msg=[];$("aMsg").textContent="Lendo os arquivos…";
   for(var i=0;i<files.length;i++){
@@ -327,6 +329,7 @@ async function gerar(){
   if(st.url){URL.revokeObjectURL(st.url);st.url=null;}if(st.url2){URL.revokeObjectURL(st.url2);st.url2=null;}
   try{
     setProg(4,"Preparando…");await pausa();
+    await usaPdfLib();
     var out=await PL.PDFDocument.create();
     var fR=await out.embedFont(PL.StandardFonts.Helvetica),fB=await out.embedFont(PL.StandardFonts.HelveticaBold);
     var iP=await out.embedJpg(b64(LOGO_P)),iU=await out.embedJpg(b64(LOGO_U));
