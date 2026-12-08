@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Requerimentos | PPGCIAM</title>
+<meta name="description" content="Gere os requerimentos do PPGCIAM/Ufac (requerimento geral, trancamento de curso, trancamento de disciplina e desistência do curso) em PDF, com anuência do orientador, pronto para o SEI.">
+<link rel="stylesheet" href="../styles/requerimentos.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">PPGCIAM · Ufac</p>
+    <h1>Requerimentos do discente</h1>
+    <p>Escolha o tipo de requerimento, preencha os dados e gere o <strong>PDF</strong> com o logo do Programa e o espaço para as assinaturas, pronto para o SEI.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <p id="voltaTipo" hidden style="margin:0 0 14px"><a href="requerimentos.html">‹ Escolher outro tipo de requerimento</a></p>
+  <div class="box aviso" role="note">
+    <p>Este gerador <strong>não protocola o pedido</strong>: ele só monta o documento. O pedido continua sendo feito pelo <strong>SEI</strong>, dirigido à Coordenação, e a decisão é do Colegiado. Nada do que você digita ou anexa é enviado a servidor algum; tudo é processado no seu navegador.</p>
+    <p>Para <strong>prorrogação de prazo</strong>, use o gerador específico.</p>
+  </div>
+
+  <section class="passo" id="s1" aria-labelledby="h1p">
+    <h2 id="h1p"><span class="num">1</span>Qual requerimento?</h2>
+    <div class="opts" role="radiogroup" aria-labelledby="h1p">
+      <label class="opt"><input type="radio" name="tipo" value="geral"><span><b>Requerimento geral</b><small>Qualquer solicitação à Coordenação que não tenha modelo próprio</small></span></label>
+      <label class="opt"><input type="radio" name="tipo" value="tranc"><span><b>Trancamento do curso</b><small>Trancamento integral da matrícula por 6 meses (Art. 36)</small></span></label>
+      <label class="opt"><input type="radio" name="tipo" value="disc"><span><b>Trancamento de disciplina</b><small>Cancelamento da matrícula em uma disciplina (Art. 35)</small></span></label>
+      <label class="opt"><input type="radio" name="tipo" value="desist"><span><b>Desistência do curso</b><small>Desligamento por vontade expressa do discente</small></span></label>
+    </div>
+  </section>
+
+  <section class="passo" id="s2" hidden aria-labelledby="h2p">
+    <h2 id="h2p"><span class="num">2</span>Seus dados</h2>
+    <div class="grid2">
+      <div class="campo"><label for="nome">Nome completo do discente</label><input type="text" id="nome" autocomplete="name"><div class="err">Preencha este campo.</div></div>
+      <div class="campo"><label for="matric">Matrícula <span class="dica" style="display:inline">(opcional)</span></label><input type="text" id="matric" inputmode="numeric"></div>
+    </div>
+    <div class="grid2">
+      <div class="campo"><label for="nivel">Curso</label><select id="nivel"><option value="">Escolha…</option><option value="M">Mestrado</option><option value="D">Doutorado</option></select><div class="err">Escolha o curso.</div></div>
+      <div class="campo" id="cOri"><label for="orient">Nome do orientador</label><input type="text" id="orient"><div class="err">Preencha este campo.</div></div>
+    </div>
+    <div class="grid2">
+      <div class="campo"><label for="email">E-mail <span class="dica" style="display:inline">(opcional)</span></label><input type="text" id="email" inputmode="email" autocomplete="email"></div>
+      <div class="campo"><label for="fone">Telefone <span class="dica" style="display:inline">(opcional)</span></label><input type="text" id="fone" inputmode="tel" autocomplete="tel"></div>
+    </div>
+    <div class="campo" style="max-width:260px"><label for="docdata">Data do pedido</label><input type="date" id="docdata"><span class="dica">Já vem com a data de hoje.</span><div class="err">Informe uma data válida.</div></div>
+  </section>
+
+  <section class="passo" id="s3" hidden aria-labelledby="h3p">
+    <h2 id="h3p"><span class="num">3</span><span id="h3t">Detalhes do pedido</span></h2>
+
+    <div id="b_geral" hidden>
+      <div class="campo"><label for="objeto">O que você solicita?</label><input type="text" id="objeto" maxlength="200"><span class="dica">Em uma frase. Exemplo: “emissão de declaração de vínculo com o Programa”.</span><div class="err">Preencha este campo.</div></div>
+      <div class="campo"><label for="periodo">Período letivo <span class="dica" style="display:inline">(opcional)</span></label><input type="text" id="periodo" placeholder="Exemplo: 2026.2" style="max-width:200px"></div>
+      <label class="chk"><input type="checkbox" id="oriGeral"><span>Incluir espaço para a <strong>ciência do orientador</strong></span></label>
+    </div>
+
+    <div id="b_tranc" hidden>
+      <div class="regra"><p><strong>Regras (Art. 36 do Regimento):</strong> só a partir do <strong>segundo semestre letivo</strong> do curso; por <strong>6 meses</strong>, sem renovação no Mestrado e com <strong>uma única renovação</strong> por igual período no Doutorado; pedido pelo SEI, com justificativa e <strong>anuência do orientador</strong>. O período de trancamento <strong>conta</strong> no prazo máximo do curso, salvo licença-maternidade.</p></div>
+      <div class="grid2">
+        <div class="campo"><label for="tIng">Data da primeira matrícula</label><input type="date" id="tIng"><div class="err">Informe uma data válida.</div></div>
+        <div class="campo"><label for="tIni">Início do trancamento</label><input type="date" id="tIni"><div class="err">Informe uma data válida.</div></div>
+      </div>
+      <label class="chk"><input type="checkbox" id="tRen"><span>Este pedido é a <strong>renovação</strong> de um trancamento já concedido</span></label>
+      <div id="tCalc" class="nota"></div>
+    </div>
+
+    <div id="b_disc" hidden>
+      <div class="regra"><p><strong>Regras (Art. 35 do Regimento):</strong> com a anuência do orientador, enquanto <strong>não tiver concluído 25%</strong> do desenvolvimento da disciplina, respeitado o calendário acadêmico. O trancamento de disciplina é permitido <strong>uma única vez</strong> durante o curso (Res. CONSU nº 50, Art. 28, § 2º).</p></div>
+      <div class="grid2">
+        <div class="campo"><label for="dNome">Nome da disciplina</label><input type="text" id="dNome"><div class="err">Preencha este campo.</div></div>
+        <div class="campo"><label for="dCod">Código <span class="dica" style="display:inline">(opcional)</span></label><input type="text" id="dCod"></div>
+      </div>
+      <div class="grid2">
+        <div class="campo"><label for="dDoc">Docente responsável <span class="dica" style="display:inline">(opcional)</span></label><input type="text" id="dDoc"></div>
+        <div class="campo"><label for="dSem">Período letivo</label><input type="text" id="dSem" placeholder="Exemplo: 2026.2"><div class="err">Preencha este campo.</div></div>
+      </div>
+      <div class="grid2">
+        <div class="campo"><label for="dIni">Início da disciplina</label><input type="date" id="dIni"><div class="err">Informe uma data válida.</div></div>
+        <div class="campo"><label for="dFim">Término da disciplina</label><input type="date" id="dFim"><div class="err">Informe uma data válida, depois do início.</div></div>
+      </div>
+      <div class="grid2">
+        <div class="campo"><label for="dCond">Condição</label><select id="dCond"><option value="R">Aluno regular</option><option value="E">Aluno especial</option></select></div>
+        <div class="campo"><label for="dPrim">Já trancou outra disciplina neste curso?</label><select id="dPrim"><option value="N">Não, é o primeiro</option><option value="S">Sim</option></select></div>
+      </div>
+      <div id="dCalc" class="nota"></div>
+      <p class="nota">Em disciplinas ministradas de forma intensiva, o prazo pode ser bem mais curto (Res. CONSU nº 50, Art. 28, § 1º). Consulte a Secretaria.</p>
+    </div>
+
+    <div id="b_desist" hidden>
+      <div class="regra"><p><strong>Atenção (Art. 43, IX do Regimento):</strong> a desistência por vontade expressa <strong>não confere direito de retorno</strong>, ainda que não esgotado o prazo máximo do curso. Só é possível voltar ao Programa mediante <strong>novo processo seletivo</strong>, após dois anos.</p></div>
+      <div class="campo" style="max-width:260px"><label for="cpf">CPF <span class="dica" style="display:inline">(opcional)</span></label><input type="text" id="cpf" inputmode="numeric" placeholder="000.000.000-00"></div>
+      <label class="chk"><input type="checkbox" id="ciD"><span>Estou <strong>ciente</strong> de que a desistência não confere direito de retorno e de que só posso voltar ao Programa por novo processo seletivo.</span></label>
+      <div id="erroCiD" class="err" style="display:none">Marque a confirmação para gerar o documento.</div>
+    </div>
+    <div id="b_ciT" hidden>
+      <label class="chk"><input type="checkbox" id="ciT"><span>Estou <strong>ciente</strong> de que (1) o período de trancamento conta no prazo máximo do curso, salvo licença-maternidade, e (2) ao final do período devo requerer formalmente o reingresso ou a continuidade, sob pena de entrar em processo de jubilamento (Art. 36, §§ 1º e 2º).</span></label>
+      <div id="erroCiT" class="err" style="display:none">Marque a confirmação para gerar o documento.</div>
+    </div>
+  </section>
+
+  <section class="passo" id="s4" hidden aria-labelledby="h4p">
+    <h2 id="h4p"><span class="num">4</span><span id="h4t">Justificativa</span></h2>
+    <div class="campo"><label for="just" id="lblJust">Justificativa</label>
+      <span class="dica" id="dicaJust"></span>
+      <textarea id="just" rows="7"></textarea><div class="err">Escreva a justificativa.</div>
+    </div>
+  </section>
+
+  <section class="passo" id="s5" hidden aria-labelledby="h5p">
+    <h2 id="h5p"><span class="num">5</span>Documentos comprobatórios <span class="tag p">opcional</span></h2>
+    <p style="margin:0 0 6px;color:var(--suave);font-size:.95rem">Se quiser, anexe documentos que sustentem o pedido (PDF ou imagem JPG/PNG). Eles serão reunidos no mesmo PDF, após o requerimento, com índice. Documentos de saúde são dados sensíveis: anexe apenas o necessário.</p>
+    <input type="file" id="aFile" multiple accept=".pdf,application/pdf,image/*" hidden>
+    <div class="acoes"><button type="button" class="btn" id="aAdd">+ Anexar arquivo(s)</button></div>
+    <div id="aMsg" style="color:var(--verm);font-size:.9rem;font-weight:600;margin-top:6px"></div>
+    <ul class="alist" id="aLista"></ul>
+  </section>
+
+  <section class="passo" id="s6" hidden aria-labelledby="h6p">
+    <h2 id="h6p"><span class="num">6</span>Conferência e geração do PDF</h2>
+    <div class="conf" aria-live="polite"><h3>Conferência</h3><ul id="avisos"></ul></div>
+    <label class="chk" id="lOri" style="margin-top:14px"><input type="checkbox" id="chkOri"><span id="txtOri">Já conversei com o(a) meu(minha) orientador(a), que está de acordo.</span></label>
+    <div id="erroOri" class="err" style="display:none">Marque esta confirmação para gerar o documento.</div>
+    <label class="chk"><input type="checkbox" id="optNum" checked><span>Numerar as páginas dos anexos (“Anexo – pág. 3 de 12”)</span></label>
+    <div id="resumoErro" role="alert"></div>
+    <div class="acoes"><button type="button" class="btn pri big" id="btnGerar">Gerar o PDF</button></div>
+    <progress id="prog" max="100" value="0" hidden></progress>
+    <div id="statusGer" aria-live="polite"></div>
+    <div id="resultado" class="box info">
+      <p><strong id="resTit">PDF pronto.</strong></p>
+      <p id="resDet"></p>
+      <div class="acoes"><a class="btn pri" id="btnBaixar" download="requerimento.pdf" href="#">Baixar o PDF</a><a class="btn" id="btnAbrir" target="_blank" rel="noopener" href="#">Abrir para conferir</a><a class="btn" id="btnBaixar2" download="requerimento.pdf" href="#" hidden>Baixar só o requerimento (para assinar)</a></div>
+      <p style="margin-top:12px"><strong>Depois:</strong> (1) assine o requerimento (assinatura digital, por exemplo pelo gov.br, ou impressão, assinatura e digitalização) e colha a assinatura do orientador, quando houver; (2) abra o processo no SEI, dirigido à Coordenação, e anexe o arquivo. O Colegiado decide o pedido.</p>
+    </div>
+  </section>
+</main>
+<footer class="rod">
+  <div class="wrap">
+    Dúvidas, erros ou regras desatualizadas? Escreva para <a href="mailto:ppgciam@ufac.br">ppgciam@ufac.br</a>.
+    <br>Veja também o <a href="guia-mestrado.html#trancamento">Guia do Discente – Mestrado</a> e o <a href="guia-doutorado.html#trancamento">Guia do Discente – Doutorado</a>.
+      <br><a href="servicos.html">‹ Voltar para os serviços do PPGCIAM</a>
+</div>
+</footer>
+<script type="module" src="./requerimentos.js"></script>
+</body>
+</html>

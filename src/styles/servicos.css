@@ -1,0 +1,50 @@
+:root{--azul:#0b3f85;--azul-esc:#082a5c;--amarelo:#f2a900;--amarelo-cl:#fff4d6;--texto:#1b2430;--suave:#4a5666;--linha:#d5dce6;--fundo:#fff;--fundo2:#f4f7fb}
+*{box-sizing:border-box}
+body{margin:0;font-family:Rawline,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--texto);background:var(--fundo);line-height:1.6;font-size:17px}
+a{color:var(--azul)}
+a:focus-visible{outline:3px solid var(--amarelo);outline-offset:2px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,var(--azul-esc),var(--azul));color:#fff;padding:40px 0 34px;position:relative;overflow:hidden;border-left:10px solid var(--amarelo)}
+header::before,header::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.09);pointer-events:none}
+header::before{width:420px;height:420px;right:-120px;top:-210px}
+header::after{width:260px;height:260px;left:-90px;bottom:-170px}
+header .wrap{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.hd-txt{flex:1;min-width:0}
+.marcas{flex:none;display:flex;align-items:center;gap:16px;background:#fff;border-radius:14px;padding:12px 18px;box-shadow:0 4px 18px rgba(0,0,0,.18)}
+.marcas img{display:block;height:84px;width:auto}
+.marcas .sep{width:1px;align-self:stretch;background:var(--linha)}
+.eyebrow{font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--amarelo);margin:0 0 6px}
+h1{margin:0 0 10px;font-size:clamp(1.8rem,4.6vw,2.5rem);line-height:1.15}
+header p{margin:0;max-width:680px;color:#e6eefb}
+h2{font-size:1.3rem;margin:36px 0 14px;color:var(--azul-esc)}
+.aviso{background:var(--amarelo-cl);border-left:5px solid var(--amarelo);border-radius:8px;padding:14px 18px;margin:28px 0 0}
+.aviso p{margin:0 0 6px}.aviso p:last-child{margin:0}
+.passos{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:0;margin:0}
+.passos li{counter-increment:p;background:var(--fundo2);border:1px solid var(--linha);border-radius:10px;padding:14px 16px 14px 56px;position:relative;font-size:.97rem}
+.passos li::before{content:counter(p);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--azul);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;list-style:none;padding:0;margin:0}
+.card{display:flex;flex-direction:column;height:100%;padding:20px;border:1px solid var(--linha);border-radius:10px;background:var(--fundo2)}
+.card{border-top:4px solid var(--amarelo)}
+.card .ic{width:40px;height:40px;border-radius:10px;background:#fff;border:1px solid var(--linha);display:flex;align-items:center;justify-content:center;margin-bottom:10px;color:var(--azul)}
+.card .ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{margin:0;font-size:1.2rem;color:var(--azul);line-height:1.25}
+h2{display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:6px;height:1.1em;border-radius:3px;background:var(--amarelo);flex:none}
+.card .d{margin:6px 0 0;color:var(--texto);font-size:.97rem}
+.card .r{margin:8px 0 0;color:var(--suave);font-size:.9rem}
+.card .b{margin:6px 0 0;color:var(--suave);font-size:.82rem}
+.card .go{align-self:flex-start;margin-top:auto;display:inline-block;background:var(--azul);color:#fff;font-weight:700;border-radius:6px;padding:9px 18px;text-decoration:none}
+.card .go:hover{background:var(--azul-esc)}
+.card .go,.card .espaco{margin-top:16px}
+.card .fim{flex:1}
+.guias{display:flex;gap:12px;flex-wrap:wrap}
+.guias a{display:inline-block;border:2px solid var(--azul);border-radius:8px;padding:9px 18px;font-weight:700;text-decoration:none}
+.guias a:hover{background:var(--azul);color:#fff}
+footer{border-top:4px solid var(--amarelo);margin-top:44px;padding:24px 0 40px;color:var(--suave);font-size:.92rem;background:var(--fundo2)}
+footer .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between}
+footer .fmarcas{flex:none;display:flex;align-items:center;gap:14px}
+footer .fmarcas img{display:block;height:60px;width:auto}
+@media(max-width:700px){.cards{grid-template-columns:1fr}.passos{grid-template-columns:1fr}body{font-size:16px}
+header{padding:28px 0 26px;border-left-width:8px}header .wrap{flex-direction:column;align-items:flex-start;gap:20px}
+.marcas img{height:64px}footer .wrap{flex-direction:column;align-items:flex-start}}
+

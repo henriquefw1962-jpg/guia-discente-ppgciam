@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedido de Créditos em ACC | PPGCIAM</title>
+<meta name="description" content="Monte o pedido de créditos em Atividades Complementares (ACC) do PPGCIAM/Ufac: cadastre as atividades, anexe os comprovantes e gere um PDF único com índice.">
+<link rel="stylesheet" href="../styles/pedido-acc.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">PPGCIAM · Ufac</p>
+    <h1>Pedido de créditos em ACC</h1>
+    <p>Cadastre cada atividade complementar, anexe os comprovantes e gere <strong>um único PDF</strong>, com índice e páginas numeradas, pronto para anexar ao processo no SEI.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="box aviso" role="note">
+    <p>Este gerador reúne os comprovantes em um arquivo único, mas <strong>não protocola o pedido</strong>. O pedido continua sendo feito pelo <strong>SEI</strong>, em um <strong>único processo</strong>, com a comprovação de todas as atividades. A atribuição dos créditos é feita pelo Colegiado.</p>
+  </div>
+
+  <section class="passo" aria-labelledby="h1p">
+    <h2 id="h1p"><span class="num">1</span>Qual é o seu curso?</h2>
+    <div class="opts" role="radiogroup" aria-labelledby="h1p">
+      <label class="opt"><input type="radio" name="nivel" value="M"><span><b>Mestrado</b><small>6 créditos em atividades complementares (IN nº 02/2018)</small></span></label>
+      <label class="opt"><input type="radio" name="nivel" value="D"><span><b>Doutorado</b><small>8 créditos em atividades complementares (IN nº 01/2018)</small></span></label>
+    </div>
+    <div class="err" id="e_nivel" style="display:none">Escolha uma das opções.</div>
+  </section>
+
+  <section class="passo" id="s2" hidden aria-labelledby="h2p">
+    <h2 id="h2p"><span class="num">2</span>Seus dados</h2>
+    <div class="grid2">
+      <div class="campo"><label for="nome">Nome completo do discente</label><input type="text" id="nome" autocomplete="name"><div class="err">Preencha este campo.</div></div>
+      <div class="campo"><label for="orient">Nome do orientador</label><input type="text" id="orient"><div class="err">Preencha este campo.</div></div>
+    </div>
+    <div class="grid2">
+      <div class="campo"><label for="ingresso">Data de ingresso no curso (primeira matrícula)</label><input type="date" id="ingresso"><span class="dica">As atividades precisam ter sido feitas depois do ingresso.</span><div class="err">Informe uma data válida.</div></div>
+      <div class="campo"><label for="docdata">Data do pedido</label><input type="date" id="docdata"><span class="dica">Já vem com a data de hoje.</span><div class="err">Informe uma data válida.</div></div>
+    </div>
+  </section>
+
+  <section class="passo" id="s3" hidden aria-labelledby="h3p">
+    <h2 id="h3p"><span class="num">3</span>Atividades e comprovantes</h2>
+    <p style="margin:0 0 12px;color:var(--suave);font-size:.95rem">Cadastre <strong>uma atividade por vez</strong> (um artigo, um evento, um estágio…). Em cada uma, você escolhe o tipo e anexa quantos arquivos precisar. Você pode mudar a ordem: é a ordem em que os comprovantes aparecerão no PDF.</p>
+    <ul id="lista"></ul>
+    <div class="vazio" id="listaVazia">Nenhuma atividade cadastrada ainda.</div>
+    <div class="acoes">
+      <button type="button" class="btn pri" id="btnAdd">+ Adicionar atividade</button>
+      <button type="button" class="btn" id="btnOrd">Ordenar: obrigatórias primeiro</button>
+    </div>
+  </section>
+
+  <section class="passo" id="s4" hidden aria-labelledby="h4p">
+    <h2 id="h4p"><span class="num">4</span>Conferência dos créditos</h2>
+    <p style="margin:0 0 12px;color:var(--suave);font-size:.95rem">Cálculo automático pelas regras da Instrução Normativa. Os avisos não impedem a geração do pedido.</p>
+    <div id="resumoCred"></div>
+    <div class="conf" aria-live="polite"><h3>Avisos</h3><ul id="avisos"></ul></div>
+  </section>
+
+  <section class="passo" id="s5" hidden aria-labelledby="h5p">
+    <h2 id="h5p"><span class="num">5</span>Gerar o PDF único</h2>
+    <label class="chk" style="margin-top:0"><input type="checkbox" id="optNum" checked> Numerar as páginas dos comprovantes (carimbo pequeno no rodapé: “Pág. 12 de 40”)</label>
+    <div id="resumoErro" role="alert"></div>
+    <div class="acoes"><button type="button" class="btn pri big" id="btnGerar">Gerar o PDF</button></div>
+    <progress id="prog" max="100" value="0" hidden></progress>
+    <div id="statusGer" aria-live="polite"></div>
+    <div id="resultado" class="box info">
+      <p><strong id="resTit">PDF pronto.</strong></p>
+      <p id="resDet"></p>
+      <div class="acoes"><a class="btn pri" id="btnBaixar" download="acc.pdf" href="#">Baixar o PDF</a><a class="btn" id="btnAbrir" target="_blank" rel="noopener" href="#">Abrir para conferir</a></div>
+      <p style="margin-top:12px"><strong>Depois:</strong> abra o processo no SEI e anexe este arquivo, que já contém todos os comprovantes, conforme o procedimento do Programa.</p>
+    </div>
+  </section>
+</main>
+<footer class="rod">
+  <div class="wrap">
+    Dúvidas, erros ou regras desatualizadas? Escreva para <a href="mailto:ppgciam@ufac.br">ppgciam@ufac.br</a>.
+    <br>Veja também o <a href="guia-mestrado.html#acc">Guia do Discente – Mestrado</a> e o <a href="guia-doutorado.html#acc">Guia do Discente – Doutorado</a>.
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlgT">
+  <div class="dlg">
+    <header><h2 id="dlgT">Atividade complementar</h2></header>
+    <div class="corpo">
+      <div class="campo"><label for="dTipo">Tipo de atividade</label><select id="dTipo"></select><div class="err">Escolha o tipo.</div></div>
+      <div class="regra" id="dRegra" hidden></div>
+      <div id="dCampos"></div>
+      <div class="campo" style="margin-top:6px">
+        <span class="lbl">Comprovantes desta atividade</span>
+        <span class="dica">PDF ou imagem (JPG, PNG). Anexe quantos arquivos precisar; em cada um, indique que documento ele é.</span>
+        <input type="file" id="dFile" multiple accept=".pdf,application/pdf,image/*" hidden>
+        <div class="acoes" style="margin-top:8px"><button type="button" class="btn" id="dAnexar">+ Anexar arquivo(s)</button></div>
+        <div id="dMsg" style="color:var(--verm);font-size:.9rem;font-weight:600;margin-top:6px"></div>
+        <ul class="farqs" id="dArqs"></ul>
+      </div>
+    <br><a href="servicos.html">‹ Voltar para os serviços do PPGCIAM</a>
+  </div>
+    <footer>
+      <button type="button" class="btn" id="dCancel">Cancelar</button>
+      <button type="button" class="btn pri" id="dSalvar">Salvar atividade</button>
+    </footer>
+  </div>
+</dialog>
+<script type="module" src="./pedido-acc.js"></script>
+</body>
+</html>

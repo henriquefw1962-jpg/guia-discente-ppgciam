@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solicitação de Banca | PPGCIAM</title>
+<meta name="description" content="Gerador de solicitação de pré-qualificação, qualificação e defesa (Mestrado e Doutorado) do PPGCIAM/Ufac.">
+<link rel="stylesheet" href="../styles/solicitacao-de-banca.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">PPGCIAM · Ufac</p>
+    <h1>Solicitação de banca</h1>
+    <p>Preencha os dados e gere o requerimento de <strong>pré-qualificação</strong>, <strong>qualificação</strong> ou <strong>defesa</strong>, no modelo do Programa, pronto para assinar.</p>
+  </div>
+</header>
+
+<div class="printroot">
+<main class="wrap">
+  <div class="box aviso" role="note">
+    <p>Este gerador monta o documento, mas <strong>não protocola o pedido</strong>. O pedido continua sendo feito pelo <strong>SEI</strong>, onde você deve anexar o requerimento e o seu trabalho (dissertação ou tese) no estágio em que ele se encontra. A composição da banca é apreciada pelo Colegiado.</p>
+  </div>
+
+  <form id="f" novalidate autocomplete="off">
+
+    <section class="passo" aria-labelledby="h1p">
+      <h2 id="h1p"><span class="num">1</span>O que você vai solicitar?</h2>
+      <div class="opts" role="radiogroup" aria-labelledby="h1p">
+        <label class="opt"><input type="radio" name="etapa" value="pre"><span><b>Pré-qualificação</b><small>Defesa do pré-projeto</small></span></label>
+        <label class="opt"><input type="radio" name="etapa" value="qual"><span><b>Qualificação</b><small>Exame geral de qualificação</small></span></label>
+        <label class="opt"><input type="radio" name="etapa" value="def"><span><b>Defesa</b><small>Da dissertação ou da tese</small></span></label>
+      </div>
+      <div class="err" id="e_etapa">Escolha uma das opções.</div>
+    </section>
+
+    <section class="passo" aria-labelledby="h2p">
+      <h2 id="h2p"><span class="num">2</span>Qual é o seu curso?</h2>
+      <div class="opts dois" role="radiogroup" aria-labelledby="h2p">
+        <label class="opt"><input type="radio" name="nivel" value="M"><span><b>Mestrado</b></span></label>
+        <label class="opt"><input type="radio" name="nivel" value="D"><span><b>Doutorado</b></span></label>
+      </div>
+      <div class="err" id="e_nivel">Escolha uma das opções.</div>
+      <div class="box info regras" id="regras" hidden></div>
+    </section>
+
+    <section class="passo" id="s3" hidden aria-labelledby="h3p">
+      <h2 id="h3p"><span class="num">3</span>Dados do trabalho</h2>
+      <div class="grid2">
+        <div class="campo"><label for="area">Área de concentração</label><input type="text" id="area" data-req="1"><div class="err">Preencha este campo.</div></div>
+        <div class="campo"><label for="linha">Linha de pesquisa</label><input type="text" id="linha" data-req="1"><div class="err">Preencha este campo.</div></div>
+      </div>
+      <div class="campo"><label for="aluno">Nome do aluno</label><input type="text" id="aluno" data-req="1" autocomplete="name"><div class="err">Preencha este campo.</div></div>
+      <div class="grid2">
+        <div class="campo"><label for="orient">Nome do orientador</label><input type="text" id="orient" data-req="1"><div class="err">Preencha este campo.</div></div>
+        <div class="campo"><label for="coori">Nome do coorientador <span class="dica" style="display:inline">(se houver)</span></label><input type="text" id="coori"></div>
+      </div>
+      <div class="campo"><label for="titulo" id="lblTitulo">Título</label><textarea id="titulo" data-req="1"></textarea><div class="err">Preencha este campo.</div></div>
+    </section>
+
+    <section class="passo" id="s4" hidden aria-labelledby="h4p">
+      <h2 id="h4p"><span class="num">4</span>Data, horário e local da banca</h2>
+      <div class="grid2">
+        <div class="campo"><label for="dia">Dia</label><input type="date" id="dia" data-req="1"><div class="err">Informe a data.</div></div>
+        <div class="campo"><label for="hora">Horário</label><input type="time" id="hora" data-req="1"><div class="err">Informe o horário.</div>
+          <label class="chk"><input type="checkbox" id="acre" checked> Acrescentar “(horário do Acre)”</label></div>
+      </div>
+      <div class="campo"><label for="local">Local</label><input type="text" id="local" data-req="1" placeholder="Ex.: Sala de reuniões do PPGCIAM / Via Google Meet"><div class="err">Informe o local.</div>
+        <span class="dica">Se for remota, a sessão deve ser síncrona (ao vivo).</span>
+        <button type="button" class="chip" id="chipMeet">Usar: Via Google Meet (remota, síncrona)</button></div>
+    </section>
+
+    <section class="passo" id="s5" hidden aria-labelledby="h5p">
+      <h2 id="h5p"><span class="num">5</span>Membros da banca examinadora</h2>
+      <p style="margin:0 0 14px;color:var(--suave);font-size:.95rem">Escreva o nome completo, <strong>sem abreviações e sem títulos</strong> (como “Dr.” ou “Profa.”). Os membros devem ter título de Doutor. Já deixei as funções mais comuns; ajuste, acrescente ou remova conforme a sua banca.</p>
+      <details class="vincajuda"><summary>Como escolher o vínculo de cada membro</summary>
+        <ul>
+          <li><strong>Interno à UFAC e ao Programa:</strong> docente da UFAC que faz parte do corpo docente do PPGCIAM.</li>
+          <li><strong>Interno à UFAC, externo ao Programa:</strong> docente ou pesquisador da UFAC que não faz parte do corpo docente do PPGCIAM.</li>
+          <li><strong>Externo à UFAC, interno ao Programa:</strong> docente de outra instituição que faz parte do corpo docente do PPGCIAM. Não conta como externo para a Normativa 01/2026 (art. 5º, § 1º), pois integra o corpo docente do Programa.</li>
+          <li><strong>Externo à UFAC e ao Programa:</strong> pessoa de outra instituição, sem vínculo com o Programa e sem vínculo funcional com a UFAC. Só este vínculo conta para o mínimo de membros externos da Normativa 01/2026 (arts. 4º e 5º).</li>
+        </ul></details>
+      <div id="membros"></div>
+      <button type="button" class="btn sec" id="addM">+ Adicionar membro</button>
+      <div id="blocoMem" hidden style="margin-top:16px">
+        <label class="chk"><input type="checkbox" id="dispMem"> Solicito dispensa da memória de banca por impedimento de força maior</label>
+        <p style="margin:6px 0 0;color:var(--suave);font-size:.9rem">Em regra, ao menos 1 membro titular da defesa (diverso do orientador e do coorientador) deve ter participado da banca de qualificação. A dispensa só vale para fato imprevisível ou inevitável, alheio à vontade do examinador e comprovado, como doença grave, falecimento ou outro impedimento legal. Agenda e distância não bastam. Quem decide é o Colegiado (Normativa 01/2026, art. 6º, §§ 3º a 5º).</p>
+        <div class="campo" id="dispBox" hidden style="margin-top:10px"><label for="dispTxt">Justificativa do impedimento (anexe a documentação comprobatória ao pedido de defesa no SEI)</label><textarea id="dispTxt" placeholder="Descreva o fato e o examinador afetado."></textarea><div class="err">Preencha a justificativa.</div></div>
+      </div>
+      <div class="conf" id="conf" aria-live="polite"><h3>Conferência automática</h3><ul id="confLista"></ul></div>
+    </section>
+
+    <section class="passo" id="s6" hidden aria-labelledby="h6p">
+      <h2 id="h6p"><span class="num">6</span>Data do documento</h2>
+      <div class="campo" style="max-width:320px"><label for="docdata">Data do documento</label>
+        <input type="date" id="docdata" data-req="1">
+        <span class="dica">Já vem com a data de hoje. Use a data em que você vai protocolar o pedido no SEI.</span>
+        <div class="err">Informe a data.</div></div>
+      <div id="resumoErro" role="alert"></div>
+      <div class="acoes"><button type="submit" class="btn pri big">Gerar o documento</button></div>
+    </section>
+  </form>
+
+  <section id="resultado" aria-labelledby="hres">
+    <h2 id="hres">Seu documento está pronto</h2>
+    <div class="acoes" style="margin:0 0 14px">
+      <button type="button" class="btn pri" id="btnPrint">Imprimir ou salvar em PDF</button>
+      <button type="button" class="btn sec" id="btnVoltar">Voltar e corrigir</button>
+    </div>
+    <div class="box info" style="margin:0 0 16px">
+      <p><strong>Como salvar em PDF:</strong> clique em “Imprimir ou salvar em PDF” e, no destino da impressão, escolha <em>Salvar como PDF</em>. Se aparecerem cabeçalhos e rodapés do navegador (data, endereço da página), desative a opção “Cabeçalhos e rodapés”.</p>
+      <p><strong>Depois:</strong> o campo de assinaturas fica em branco. Colete as assinaturas do discente e do orientador e, no processo do SEI, anexe o requerimento assinado e o seu trabalho no estágio em que se encontra (<span id="txtTrab">dissertação ou tese</span>).</p>
+    </div>
+    <div class="sheetwrap" id="sheetwrap"><div class="sheet" id="doc"></div></div>
+  </section>
+</main>
+<footer class="rod">
+  <div class="wrap">
+    Dúvidas, erros ou regras desatualizadas? Escreva para <a href="mailto:ppgciam@ufac.br">ppgciam@ufac.br</a>.
+    <br>Veja também o <a href="guia-mestrado.html">Guia do Discente – Mestrado</a> e o <a href="guia-doutorado.html">Guia do Discente – Doutorado</a> (com calculadora de prazos).
+  <br><a href="servicos.html">‹ Voltar para os serviços do PPGCIAM</a>
+  </div>
+</footer>
+</div>
+
+<script type="module" src="./solicitacao-de-banca.js"></script>
+</body>
+</html>

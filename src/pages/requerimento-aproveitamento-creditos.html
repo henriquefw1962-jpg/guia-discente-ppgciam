@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Requerimento de Aproveitamento de Créditos | PPGCIAM</title>
+<meta name="description" content="Monte o requerimento de aproveitamento de créditos em disciplinas do PPGCIAM/Ufac: informe as disciplinas, anexe o histórico e as ementas e gere o PDF para o SEI.">
+<link rel="stylesheet" href="../styles/requerimento-aproveitamento-creditos.css">
+
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">PPGCIAM · Ufac</p>
+    <h1>Requerimento de aproveitamento de créditos em disciplinas</h1>
+    <p>Informe as disciplinas já cursadas e as disciplinas pretendidas, anexe o <strong>histórico escolar</strong> e a <strong>ementa</strong> de cada disciplina e gere o <strong>PDF</strong> com a anuência do orientador, pronto para o SEI.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="box aviso" role="note">
+    <p>Este gerador <strong>não protocola o pedido</strong>: ele só monta o documento. O pedido continua sendo feito pelo <strong>SEI</strong>, dirigido à Coordenação, e a decisão é do Colegiado. O aproveitamento <strong>não é automático</strong>: o Colegiado avalia a pertinência da disciplina para a sua formação e pesquisa. Nada do que você digita ou anexa é enviado a servidor algum; tudo é processado no seu navegador.</p>
+    <p>As disciplinas aproveitadas serão registradas como <strong>optativas</strong> do seu curso. As disciplinas obrigatórias precisam ser cursadas no Programa.</p>
+  </div>
+
+  <section class="passo" aria-labelledby="h1p">
+    <h2 id="h1p"><span class="num">1</span>Qual é o seu curso?</h2>
+    <div class="opts" role="radiogroup" aria-labelledby="h1p">
+      <label class="opt"><input type="radio" name="nivel" value="M"><span><b>Mestrado</b><small>Até 12 créditos; conclusão da disciplina há no máximo 4 anos</small></span></label>
+      <label class="opt"><input type="radio" name="nivel" value="D"><span><b>Doutorado</b><small>Até 19 créditos; conclusão da disciplina há no máximo 6 anos</small></span></label>
+    </div>
+  </section>
+
+  <section class="passo" id="s2" hidden aria-labelledby="h2p">
+    <h2 id="h2p"><span class="num">2</span>Seus dados e a origem das disciplinas</h2>
+    <div class="grid2">
+      <div class="campo"><label for="nome">Nome completo do discente</label><input type="text" id="nome" autocomplete="name"><div class="err">Preencha este campo.</div></div>
+      <div class="campo"><label for="matric">Matrícula institucional <span class="dica" style="display:inline">(opcional)</span></label><input type="text" id="matric" inputmode="numeric"></div>
+    </div>
+    <div class="grid2">
+      <div class="campo"><label for="orient">Nome do orientador</label><input type="text" id="orient"><div class="err">Preencha este campo.</div></div>
+      <div class="campo"><label for="docdata">Data do pedido</label><input type="date" id="docdata"><div class="err">Informe uma data válida.</div></div>
+    </div>
+    <div class="grid2">
+      <div class="campo"><label for="email">E-mail <span class="dica" style="display:inline">(opcional)</span></label><input type="text" id="email" inputmode="email" autocomplete="email"></div>
+      <div class="campo"><label for="fone">Telefone <span class="dica" style="display:inline">(opcional)</span></label><input type="text" id="fone" inputmode="tel" autocomplete="tel"></div>
+    </div>
+    <span class="lbl" id="lblOrig">De onde vêm as disciplinas?</span>
+    <div class="opts" role="radiogroup" aria-labelledby="lblOrig" style="margin-top:6px">
+      <label class="opt"><input type="radio" name="orig" value="O" checked><span><b>Outro programa de pós-graduação</b><small>Mestrado ou doutorado stricto sensu (Art. 54)</small></span></label>
+      <label class="opt" id="optP" hidden><input type="radio" name="orig" value="P"><span><b>Mestrado cursado no PPGCIAM</b><small>Para doutorandos que fizeram o Mestrado no próprio Programa</small></span></label>
+      <label class="opt"><input type="radio" name="orig" value="E"><span><b>Aluno especial no PPGCIAM</b><small>Disciplinas cursadas no próprio Programa antes do ingresso (Art. 39)</small></span></label>
+    </div>
+    <div id="boxProg" class="grid2" style="margin-top:14px">
+      <div class="campo"><label for="progOrig">Programa de pós-graduação de origem</label><input type="text" id="progOrig"><div class="err">Preencha este campo.</div></div>
+      <div class="campo"><label for="inst">Instituição <span class="dica" style="display:inline">(opcional)</span></label><input type="text" id="inst"></div>
+    </div>
+  </section>
+
+  <section class="passo" id="s3" hidden aria-labelledby="h3p">
+    <h2 id="h3p"><span class="num">3</span><span id="h3t">Histórico escolar</span></h2>
+    <p id="h3p2" style="margin:0 0 6px;color:var(--suave);font-size:.95rem"></p>
+    <div class="acoes"><button type="button" class="btn" data-add="hist">+ Anexar histórico escolar</button></div>
+    <ul class="alist" id="lHist"></ul>
+  </section>
+
+  <section class="passo" id="s4" hidden aria-labelledby="h4p">
+    <h2 id="h4p"><span class="num">4</span>Disciplinas e ementas</h2>
+    <p style="margin:0 0 12px;color:var(--suave);font-size:.95rem">Cadastre <strong>uma ficha por disciplina</strong>: a cursada, a optativa do PPGCIAM que ela substituirá e a <strong>ementa</strong> da disciplina cursada. Para ser aproveitada, a carga horária precisa ser igual ou superior à da disciplina do Programa e o conteúdo programático, de pelo menos 75% (Art. 54, § 2º).</p>
+    <ul id="listaPares"></ul>
+    <div class="acoes"><button type="button" class="btn pri" id="btnAddPar">+ Adicionar disciplina</button></div>
+    <datalist id="dlOpt"></datalist>
+  </section>
+
+  <section class="passo" id="s5" hidden aria-labelledby="h5p">
+    <h2 id="h5p"><span class="num">5</span>Pertinência e outros dados</h2>
+    <div class="campo"><label for="pert">Pertinência para a sua formação e pesquisa</label>
+      <span class="dica">O Colegiado avalia a pertinência da disciplina para a sua formação, a sua linha de pesquisa e a dissertação ou tese. Explique em poucas linhas.</span>
+      <textarea id="pert" rows="5"></textarea></div>
+    <div class="campo" style="max-width:300px"><label for="jaApr">Créditos já aproveitados anteriormente <span class="dica" style="display:inline">(se houver)</span></label><input type="text" id="jaApr" inputmode="numeric" placeholder="0"></div>
+    <div class="campo"><span class="lbl">Outros documentos <span class="tag p">opcional</span></span>
+      <div class="acoes" style="margin-top:6px"><button type="button" class="btn" data-add="out">+ Anexar outro documento</button></div>
+      <ul class="alist" id="lOut"></ul></div>
+    <div id="aMsg" style="color:var(--verm);font-size:.9rem;font-weight:600;margin-top:6px"></div>
+    <input type="file" id="aFile" multiple accept=".pdf,application/pdf,image/*" hidden>
+  </section>
+
+  <section class="passo" id="s6" hidden aria-labelledby="h6p">
+    <h2 id="h6p"><span class="num">6</span>Conferência e geração do PDF</h2>
+    <div class="conf" aria-live="polite"><h3>Conferência</h3><ul id="avisos"></ul></div>
+    <label class="chk" style="margin-top:14px"><input type="checkbox" id="chkOri"><span>Já conversei com o(a) meu(minha) orientador(a), que está de acordo com o pedido (anuência exigida pela Normativa do Programa).</span></label>
+    <div id="erroOri" class="err" style="display:none">Marque esta confirmação para gerar o documento.</div>
+    <label class="chk"><input type="checkbox" id="optNum" checked><span>Numerar as páginas dos anexos (“Anexo – pág. 3 de 12”)</span></label>
+    <div id="resumoErro" role="alert"></div>
+    <div class="acoes"><button type="button" class="btn pri big" id="btnGerar">Gerar o PDF</button></div>
+    <progress id="prog" max="100" value="0" hidden></progress>
+    <div id="statusGer" aria-live="polite"></div>
+    <div id="resultado" class="box info">
+      <p><strong id="resTit">PDF pronto.</strong></p>
+      <p id="resDet"></p>
+      <div class="acoes"><a class="btn pri" id="btnBaixar" download="aproveitamento.pdf" href="#">Baixar o PDF</a><a class="btn" id="btnAbrir" target="_blank" rel="noopener" href="#">Abrir para conferir</a><a class="btn" id="btnBaixar2" download="requerimento.pdf" href="#" hidden>Baixar só o requerimento (para assinar)</a></div>
+      <p style="margin-top:12px"><strong>Depois:</strong> (1) assine o requerimento (assinatura digital, por exemplo pelo gov.br, ou impressão, assinatura e digitalização) e colha a assinatura do orientador; (2) abra o processo no SEI, dirigido à Coordenação, e anexe o arquivo. O Colegiado dá o parecer, disciplina por disciplina.</p>
+    </div>
+  </section>
+</main>
+<footer class="rod">
+  <div class="wrap">
+    Dúvidas, erros ou regras desatualizadas? Escreva para <a href="mailto:ppgciam@ufac.br">ppgciam@ufac.br</a>.
+    <br>Veja também o <a href="guia-mestrado.html#aproveitamento">Guia do Discente – Mestrado</a> e o <a href="guia-doutorado.html#aproveitamento">Guia do Discente – Doutorado</a>.
+    <br>A lista de disciplinas optativas é de apoio, baseada no currículo do curso; se a sua não constar, digite o nome.
+      <br><a href="servicos.html">‹ Voltar para os serviços do PPGCIAM</a>
+</div>
+</footer>
+<script type="module" src="./requerimento-aproveitamento-creditos.js"></script>
+</body>
+</html>

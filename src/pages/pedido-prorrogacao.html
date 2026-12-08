@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Requerimento de Prorrogação | PPGCIAM</title>
+<meta name="description" content="Monte o requerimento de prorrogação de prazo (qualificação e/ou defesa) do PPGCIAM/Ufac: calcule seus prazos, escreva a justificativa e o cronograma e gere o PDF para o SEI.">
+<link rel="stylesheet" href="../styles/pedido-prorrogacao.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">PPGCIAM · Ufac</p>
+    <h1>Requerimento de prorrogação de prazo</h1>
+    <p>Calcule seus prazos, escreva a justificativa e o cronograma e gere o <strong>PDF do requerimento</strong>, com espaço para a anuência do orientador, pronto para o SEI. Vale para qualificação e/ou defesa, no Mestrado e no Doutorado.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="box aviso" role="note">
+    <p>Este gerador <strong>não protocola o pedido</strong>: ele só monta o documento. O pedido continua sendo feito pelo <strong>SEI</strong>, dirigido à Coordenação. Nada do que você digita ou anexa é enviado a servidor algum; tudo é processado no seu navegador.</p>
+    <p>Converse com o <strong>orientador antes</strong>: o novo prazo e o cronograma precisam ser combinados com ele, e o documento tem espaço para a anuência dele.</p>
+  </div>
+
+  <section class="passo" aria-labelledby="h1p">
+    <h2 id="h1p"><span class="num">1</span>Qual é o seu curso?</h2>
+    <div class="opts" role="radiogroup" aria-labelledby="h1p">
+      <label class="opt"><input type="radio" name="nivel" value="M"><span><b>Mestrado</b><small>Prazo máximo de 24 meses; qualificação em até 20 meses</small></span></label>
+      <label class="opt"><input type="radio" name="nivel" value="D"><span><b>Doutorado</b><small>Prazo máximo de 48 meses; qualificação em até 40 meses</small></span></label>
+    </div>
+  </section>
+
+  <section class="passo" id="s2" hidden aria-labelledby="h2p">
+    <h2 id="h2p"><span class="num">2</span>Seus dados</h2>
+    <div class="grid2">
+      <div class="campo"><label for="nome">Nome completo do discente</label><input type="text" id="nome" autocomplete="name"><div class="err">Preencha este campo.</div></div>
+      <div class="campo"><label for="matric">Matrícula <span class="dica" style="display:inline">(opcional)</span></label><input type="text" id="matric" inputmode="numeric"></div>
+    </div>
+    <div class="grid2">
+      <div class="campo"><label for="orient">Nome do orientador</label><input type="text" id="orient"><div class="err">Preencha este campo.</div></div>
+      <div class="campo"><label for="coorient">Nome do coorientador <span class="dica" style="display:inline">(se houver)</span></label><input type="text" id="coorient"></div>
+    </div>
+    <div class="grid2">
+      <div class="campo"><label for="ingresso">Data da primeira matrícula no curso</label><input type="date" id="ingresso"><span class="dica">É a data que conta para o prazo (Art. 41 e 42 do Regimento).</span><div class="err">Informe uma data válida.</div></div>
+      <div class="campo"><label for="docdata">Data do pedido</label><input type="date" id="docdata"><span class="dica">Já vem com a data de hoje.</span><div class="err">Informe uma data válida.</div></div>
+    </div>
+    <label class="chk"><input type="checkbox" id="chkLic"><span>Tive <strong>licença-maternidade</strong> durante o curso</span></label>
+    <div id="boxLic" hidden class="grid2" style="margin-top:10px">
+      <div class="campo"><label for="licIni">Início da licença</label><input type="date" id="licIni"><div class="err">Informe uma data válida.</div></div>
+      <div class="campo"><label for="licFim">Fim da licença</label><input type="date" id="licFim"><div class="err">Informe uma data válida, depois do início.</div></div>
+    </div>
+    <label class="chk"><input type="checkbox" id="chkPrev"><span>Já tive <strong>prorrogação concedida</strong> anteriormente</span></label>
+    <div id="boxPrev" hidden style="margin-top:10px">
+      <div class="grid2">
+        <div class="campo"><label for="prevD">Prazo vigente da defesa, após a prorrogação</label><input type="date" id="prevD"><div class="err">Informe uma data válida.</div></div>
+        <div class="campo"><label for="prevQ">Prazo vigente da qualificação <span class="dica" style="display:inline">(se também foi prorrogado)</span></label><input type="date" id="prevQ"><div class="err">Informe uma data válida.</div></div>
+      </div>
+    </div>
+    <p class="nota">Trancamento de curso <strong>não</strong> suspende a contagem do prazo; só a licença-maternidade é descontada. Os cálculos abaixo são feitos por você e conferidos pela Secretaria.</p>
+  </section>
+
+  <section class="passo" id="s3" hidden aria-labelledby="h3p">
+    <h2 id="h3p"><span class="num">3</span>O que você pede?</h2>
+    <label class="chk" style="margin-top:0"><input type="checkbox" id="chkQ"><span>Prorrogação do prazo da <strong>qualificação</strong></span></label>
+    <div id="boxQ" hidden class="campo" style="margin:10px 0 0 28px">
+      <label for="novoQ">Nova data-limite para a qualificação</label><input type="date" id="novoQ" style="max-width:240px"><div class="err">Informe uma data válida.</div>
+    </div>
+    <label class="chk"><input type="checkbox" id="chkD"><span>Prorrogação do prazo da <strong>defesa</strong></span></label>
+    <div id="boxD" hidden class="campo" style="margin:10px 0 0 28px">
+      <label for="novoD">Nova data-limite para a defesa</label><input type="date" id="novoD" style="max-width:240px"><div class="err">Informe uma data válida.</div>
+    </div>
+    <div id="erroTipo" class="err" style="display:none">Marque ao menos uma opção.</div>
+    <div id="calcBox" style="margin-top:18px" hidden>
+      <div class="resw"><table class="res calc" id="calc"></table></div>
+    </div>
+  </section>
+
+  <section class="passo" id="s4" hidden aria-labelledby="h4p">
+    <h2 id="h4p"><span class="num">4</span>Situação atual e justificativa</h2>
+    <div class="grid2">
+      <div class="campo"><label for="selQual">Qualificação</label>
+        <select id="selQual"><option value="nao">Ainda não realizada</option><option value="sim">Já realizada (aprovado)</option></select></div>
+      <div class="campo" id="boxQualData" hidden><label for="qualData">Data da qualificação</label><input type="date" id="qualData"><div class="err">Informe uma data válida.</div></div>
+    </div>
+    <div class="grid2">
+      <div class="campo"><label for="selDisc">Créditos em disciplinas</label>
+        <select id="selDisc"><option value="ok">Concluídos</option><option value="falta">Faltam créditos</option></select></div>
+      <div class="campo"><label for="selAcc">Atividades complementares (ACC)</label>
+        <select id="selAcc"><option value="atr">Créditos já atribuídos pelo Colegiado</option><option value="and">Pedido em andamento</option><option value="nao">Ainda não solicitei</option></select></div>
+    </div>
+    <div class="grid2">
+      <div class="campo"><label for="selTexto" id="lblTexto">Estágio da dissertação</label>
+        <select id="selTexto"><option>Coleta de dados em andamento</option><option>Coleta concluída; análise dos dados em andamento</option><option>Redação em andamento</option><option>Texto completo em revisão com o orientador</option></select></div>
+      <div class="campo"><label for="selArt">Artigo derivado da pesquisa</label>
+        <select id="selArt"><option>Ainda não redigido</option><option>Em redação</option><option>Submetido</option><option>Aceito ou publicado</option></select></div>
+    </div>
+    <div class="campo"><span class="lbl">Natureza dos motivos <span class="dica" style="display:inline">(opcional; marque o que se aplica)</span></span>
+      <div class="mots">
+        <label class="chk"><input type="checkbox" name="mot" value="Saúde (própria ou de familiar)"> Saúde (própria ou de familiar)</label>
+        <label class="chk"><input type="checkbox" name="mot" value="Dificuldades na execução da pesquisa (campo, laboratório, insumos, licenças ou autorizações)"> Execução da pesquisa (campo, laboratório, insumos, licenças)</label>
+        <label class="chk"><input type="checkbox" name="mot" value="Atividade profissional ou afastamento"> Atividade profissional ou afastamento</label>
+        <label class="chk"><input type="checkbox" name="mot" value="Questões pessoais ou familiares"> Questões pessoais ou familiares</label>
+        <label class="chk"><input type="checkbox" name="mot" value="Outros motivos"> Outros motivos</label>
+      </div></div>
+    <div class="campo" style="margin-top:14px"><label for="outras">Outras pendências para concluir o curso <span class="dica" style="display:inline">(opcional)</span></label><input type="text" id="outras"></div>
+    <div class="campo"><label for="just">Justificativa</label>
+      <span class="dica">O Regimento pede “razões amplamente justificadas” (Art. 42, § 2º). Explique: (1) o que aconteceu e quando; (2) por que isso impediu cumprir o prazo; (3) o que já foi feito; (4) o que falta; (5) por que o novo prazo é suficiente. Seja objetivo e verdadeiro; anexe comprovantes, se houver.</span>
+      <textarea id="just" rows="8"></textarea><div class="err">Escreva a justificativa.</div>
+      <div class="dica" id="contJust">0 caracteres</div></div>
+  </section>
+
+  <section class="passo" id="s5" hidden aria-labelledby="h5p">
+    <h2 id="h5p"><span class="num">5</span>Cronograma até a conclusão</h2>
+    <p style="margin:0 0 12px;color:var(--suave);font-size:.95rem">O Regimento exige <strong>cronograma detalhado que mostre ser viável concluir o curso e defender dentro do prazo pedido</strong> (Art. 42, § 2º). Ajuste as etapas, preencha as datas e acrescente o que for necessário. Combine as datas com o orientador.</p>
+    <ul class="crono" id="crono"></ul>
+    <div class="acoes"><button type="button" class="btn" id="btnRow">+ Adicionar etapa</button></div>
+    <div id="erroCrono" class="err" style="display:none">Preencha ao menos uma etapa com data.</div>
+  </section>
+
+  <section class="passo" id="s6" hidden aria-labelledby="h6p">
+    <h2 id="h6p"><span class="num">6</span>Documentos comprobatórios <span class="tag p">opcional</span></h2>
+    <p style="margin:0 0 6px;color:var(--suave);font-size:.95rem">Se quiser, anexe documentos que sustentem o pedido (atestado, declaração, comprovante de licença, relatório do orientador, comunicações oficiais etc.). PDF ou imagem (JPG, PNG). Eles serão reunidos no mesmo PDF, após o requerimento, com índice. <strong>Atenção:</strong> documentos de saúde são dados sensíveis; anexe apenas o necessário.</p>
+    <input type="file" id="aFile" multiple accept=".pdf,application/pdf,image/*" hidden>
+    <div class="acoes"><button type="button" class="btn" id="aAdd">+ Anexar arquivo(s)</button></div>
+    <div id="aMsg" style="color:var(--verm);font-size:.9rem;font-weight:600;margin-top:6px"></div>
+    <ul class="alist" id="aLista"></ul>
+  </section>
+
+  <section class="passo" id="s7" hidden aria-labelledby="h7p">
+    <h2 id="h7p"><span class="num">7</span>Conferência e geração do PDF</h2>
+    <div class="conf" aria-live="polite"><h3>Conferência</h3><ul id="avisos"></ul></div>
+    <label class="chk" style="margin-top:14px"><input type="checkbox" id="chkOri"><span>Já combinei o novo prazo e o cronograma com o(a) meu(minha) orientador(a), que está de acordo.</span></label>
+    <div id="erroOri" class="err" style="display:none">Marque esta confirmação para gerar o documento.</div>
+    <label class="chk"><input type="checkbox" id="optNum" checked><span>Numerar as páginas dos anexos (“Anexo – pág. 3 de 12”)</span></label>
+    <div id="resumoErro" role="alert"></div>
+    <div class="acoes"><button type="button" class="btn pri big" id="btnGerar">Gerar o PDF</button></div>
+    <progress id="prog" max="100" value="0" hidden></progress>
+    <div id="statusGer" aria-live="polite"></div>
+    <div id="resultado" class="box info">
+      <p><strong id="resTit">PDF pronto.</strong></p>
+      <p id="resDet"></p>
+      <div class="acoes"><a class="btn pri" id="btnBaixar" download="prorrogacao.pdf" href="#">Baixar o PDF</a><a class="btn" id="btnAbrir" target="_blank" rel="noopener" href="#">Abrir para conferir</a><a class="btn" id="btnBaixar2" download="requerimento.pdf" href="#" hidden>Baixar só o requerimento (para assinar)</a></div>
+      <p style="margin-top:12px"><strong>Depois:</strong> (1) o discente e o orientador assinam o requerimento (assinatura digital, por exemplo pelo gov.br, ou impressão, assinatura e digitalização); (2) abra o processo no SEI, dirigido à Coordenação, e anexe o arquivo. O Colegiado analisa o pedido em reunião.</p>
+    </div>
+  </section>
+</main>
+<footer class="rod">
+  <div class="wrap">
+    Dúvidas, erros ou regras desatualizadas? Escreva para <a href="mailto:ppgciam@ufac.br">ppgciam@ufac.br</a>.
+    <br>Veja também o <a href="guia-mestrado.html#prorrogacao">Guia do Discente – Mestrado</a> e o <a href="guia-doutorado.html#prorrogacao">Guia do Discente – Doutorado</a>.
+      <br><a href="servicos.html">‹ Voltar para os serviços do PPGCIAM</a>
+</div>
+</footer>
+<script type="module" src="./pedido-prorrogacao.js"></script>
+</body>
+</html>
