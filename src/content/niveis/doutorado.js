@@ -1,0 +1,30 @@
+// Números e palavras que mudam de um nível para o outro (doutorado).
+// Estes valores entram nos textos dos guias no lugar de {{nome-do-parametro}}.
+// ATENÇÃO: mudou uma regra? Mude aqui e confira se a fonte (artigo da norma) continua correta.
+export default {
+  nivel: "doutorado",
+  Nivel: "Doutorado",
+  tituloAcademico: "Doutor",
+  trabalho: "tese",
+  Trabalho: "Tese",
+  versaoGuia: "1.1",
+  duracaoMinimaMeses: "36",
+  duracaoMaximaMeses: "48",
+  creditosTotal: "38",
+  creditosObrigatorias: "11",
+  creditosOptativas: "19",
+  creditosAcc: "8",
+  prequalificacaoMeses: "5",
+  qualificacaoMeses: "40",
+  qualificacaoApresentacaoMinutosMin: "30",
+  defesaTitulares: "5",
+  defesaSuplentes: "2",
+  aproveitamentoMaxCreditos: "24",
+  aproveitamentoMaxAnos: "6",
+  artPrequalificacao: "60",
+  artQualificacao: "61",
+  artQualificacaoSolicitacao: "63",
+  artQualificacaoBanca: "64",
+  artQualificacaoReprovacao: "65",
+  instrucaoNormativaAcc: "1/2018",
+};

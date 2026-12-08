@@ -1,0 +1,30 @@
+// Números e palavras que mudam de um nível para o outro (mestrado).
+// Estes valores entram nos textos dos guias no lugar de {{nome-do-parametro}}.
+// ATENÇÃO: mudou uma regra? Mude aqui e confira se a fonte (artigo da norma) continua correta.
+export default {
+  nivel: "mestrado",
+  Nivel: "Mestrado",
+  tituloAcademico: "Mestre",
+  trabalho: "dissertação",
+  Trabalho: "Dissertação",
+  versaoGuia: "1.2",
+  duracaoMinimaMeses: "12",
+  duracaoMaximaMeses: "24",
+  creditosTotal: "24",
+  creditosObrigatorias: "6",
+  creditosOptativas: "12",
+  creditosAcc: "6",
+  prequalificacaoMeses: "5",
+  qualificacaoMeses: "20",
+  qualificacaoApresentacaoMinutosMin: "40",
+  defesaTitulares: "3",
+  defesaSuplentes: "1",
+  aproveitamentoMaxCreditos: "12",
+  aproveitamentoMaxAnos: "4",
+  artPrequalificacao: "55",
+  artQualificacao: "56",
+  artQualificacaoSolicitacao: "57",
+  artQualificacaoBanca: "58",
+  artQualificacaoReprovacao: "59",
+  instrucaoNormativaAcc: "2/2018",
+};
