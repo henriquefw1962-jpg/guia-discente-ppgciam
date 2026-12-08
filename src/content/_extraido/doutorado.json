@@ -1,0 +1,1603 @@
+{
+ "apresentacao": "As regras do Programa de Pós-Graduação em Ciência Animal na Amazônia, explicadas passo a passo: o que fazer, quando fazer e como pedir.",
+ "titulo": "Guia do Discente – Doutorado | PPGCIAM",
+ "descricao": "Guia didático com as regras do Doutorado do PPGCIAM: pré-qualificação, qualificação, atividades complementares, defesa da tese, prazos, trancamento e diploma.",
+ "h1": "Guia do Discente: Doutorado",
+ "emblema": "Doutorado",
+ "avisoTexto": "**Material informativo.** Este guia resume as normas do Programa para facilitar a consulta e não substitui os documentos oficiais. Em caso de conflito, prevalece o Regimento Interno do Programa. Na dúvida, fale com a Secretaria antes de agir: [ppgciam@ufac.br](mailto:ppgciam@ufac.br). Os modelos dos demais formulários estão na [página de documentos do Programa](https://www3.ufac.br/ppg/ppgciam/documentos). Para pré-qualificação, qualificação e defesa, use o [gerador de solicitação de banca](https://ppggespa-del.github.io/guia-discente/solicitacao-de-banca.html).",
+ "atualizacao": "17/11/2026",
+ "versao": "versão 1.1 (Doutorado).",
+ "cartoes": [
+  {
+   "chaves": "visão geral resumo créditos prazos duração etapas início começar",
+   "href": "#visao",
+   "externo": false,
+   "quero": "Quero entender",
+   "titulo": "O doutorado em uma página",
+   "descricao": "Etapas, créditos e prazos"
+  },
+  {
+   "chaves": "calculadora datas prazos matrícula quando",
+   "href": "#calculadora",
+   "externo": false,
+   "quero": "Quero calcular",
+   "titulo": "Os meus prazos",
+   "descricao": "Digite sua matrícula e veja as datas"
+  },
+  {
+   "chaves": "formulários modelos requerimento documentos baixar download",
+   "href": "https://www3.ufac.br/ppg/ppgciam/documentos",
+   "externo": true,
+   "quero": "Quero baixar",
+   "titulo": "Os formulários",
+   "descricao": "Modelos de requerimento do Programa (abre em nova aba)"
+  },
+  {
+   "chaves": "pré-qualificação pre qualificação projeto defesa de projeto",
+   "href": "#prequalificacao",
+   "externo": false,
+   "quero": "Quero fazer",
+   "titulo": "A pré-qualificação",
+   "descricao": "Defesa do pré-projeto"
+  },
+  {
+   "chaves": "qualificação exame banca requisitos solicitar",
+   "href": "#qualificacao",
+   "externo": false,
+   "quero": "Quero fazer",
+   "titulo": "O exame de qualificação",
+   "descricao": "Requisitos, banca e como pedir"
+  },
+  {
+   "chaves": "acc atividades complementares créditos estágio docência eventos artigos",
+   "href": "#acc",
+   "externo": false,
+   "quero": "Quero cumprir",
+   "titulo": "As atividades complementares",
+   "descricao": "8 créditos: quais valem e quanto"
+  },
+  {
+   "chaves": "defesa tese banca marcar versão final artigo",
+   "href": "#defesa",
+   "externo": false,
+   "quero": "Quero marcar",
+   "titulo": "A defesa da tese",
+   "descricao": "Requisitos, banca e versão final"
+  },
+  {
+   "chaves": "prorrogação prorrogar prazo atraso estender",
+   "href": "#prorrogacao",
+   "externo": false,
+   "quero": "Quero pedir",
+   "titulo": "Prorrogação de prazo",
+   "descricao": "Como e até quando"
+  },
+  {
+   "chaves": "trancamento trancar matrícula disciplina curso licença",
+   "href": "#trancamento",
+   "externo": false,
+   "quero": "Quero pedir",
+   "titulo": "Trancamento",
+   "descricao": "De disciplina ou do curso"
+  },
+  {
+   "chaves": "aproveitamento créditos outro programa equivalência aluno especial",
+   "href": "#aproveitamento",
+   "externo": false,
+   "quero": "Quero pedir",
+   "titulo": "Aproveitamento de créditos",
+   "descricao": "Disciplinas cursadas em outro lugar"
+  },
+  {
+   "chaves": "proficiência língua estrangeira inglês idioma exame",
+   "href": "#proficiencia",
+   "externo": false,
+   "quero": "Quero saber sobre",
+   "titulo": "A proficiência em língua estrangeira",
+   "descricao": "Exigência para o título"
+  },
+  {
+   "chaves": "seminário anual acompanhamento relatório bolsa bolsista apresentação",
+   "href": "#seminario",
+   "externo": false,
+   "quero": "Quero saber sobre",
+   "titulo": "O Seminário Anual",
+   "descricao": "Acompanhamento discente obrigatório"
+  },
+  {
+   "chaves": "diploma título concluir nada consta histórico",
+   "href": "#diploma",
+   "externo": false,
+   "quero": "Quero receber",
+   "titulo": "O meu diploma",
+   "descricao": "O caminho depois da defesa"
+  },
+  {
+   "chaves": "desligamento jubilamento reprovação evitar risco recurso",
+   "href": "#desligamento",
+   "externo": false,
+   "quero": "Quero evitar",
+   "titulo": "O desligamento",
+   "descricao": "O que pode levar à perda da vaga"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "visao",
+   "aria": "h-visao",
+   "hid": "h-visao",
+   "quero": "Quero entender",
+   "titulo": "o doutorado em uma página",
+   "resumo": "O doutorado dura no mínimo 36 e no máximo 48 meses, contados da primeira matrícula. Você precisa de 38 créditos, passar pela pré-qualificação e pela qualificação, ser aprovado em exame de proficiência em língua estrangeira, defender a tese e entregar a versão final com o comprovante de submissão de um artigo.",
+   "blocos": [
+    {
+     "tipo": "subtitulo",
+     "texto": "As etapas, na ordem"
+    },
+    {
+     "tipo": "linha",
+     "itens": [
+      {
+       "titulo": "Matrícula",
+       "texto": "Começa a contagem dos prazos. Renove a matrícula todo semestre, pelo SEI.",
+       "fonte": "Arts. 32 a 34"
+      },
+      {
+       "prazo": "até 5 meses",
+       "titulo": "Pré-qualificação",
+       "texto": "Defesa do pré-projeto. [Ver como fazer](#prequalificacao).",
+       "fonte": "Art. 60"
+      },
+      {
+       "prazo": "até 40 meses",
+       "titulo": "Qualificação",
+       "texto": "Exame com a banca, depois da pré-qualificação aprovada. [Ver como fazer](#qualificacao).",
+       "fonte": "Art. 61"
+      },
+      {
+       "prazo": "36 a 48 meses",
+       "titulo": "Defesa da tese",
+       "texto": "Não é possível defender antes de completar 36 meses de curso. [Ver como fazer](#defesa).",
+       "fonte": "Arts. 41, 42 e 68 a 72"
+      },
+      {
+       "prazo": "até 45 dias após a defesa",
+       "titulo": "Versão final",
+       "texto": "Com as correções da banca e o comprovante de submissão do artigo.",
+       "fonte": "Art. 73"
+      },
+      {
+       "titulo": "Diploma",
+       "texto": "Processo aberto por você no SEI. [Ver como fazer](#diploma).",
+       "fonte": "Arts. 74 a 76"
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Os 38 créditos"
+    },
+    {
+     "tipo": "tabela",
+     "empilhada": false,
+     "legenda": "Composição mínima para concluir o doutorado (Art. 54)",
+     "colunas": [
+      "Tipo",
+      "Créditos",
+      "O que é"
+     ],
+     "linhas": [
+      [
+       {
+        "texto": "Disciplinas obrigatórias",
+        "cabecalho": true
+       },
+       {
+        "texto": "11",
+        "numero": true
+       },
+       {
+        "texto": "Bem-estar e Uso de Animais em Pesquisa (2); Preparação Pedagógica (2); Metodologia da Pesquisa e Publicação de Artigos (2); Seminário de Pós-graduação II (2); Estatística Não Paramétrica e Modelos Lineares Aplicados à Pesquisa (3). Créditos conforme a estrutura curricular cadastrada no sistema acadêmico."
+       }
+      ],
+      [
+       {
+        "texto": "Disciplinas optativas",
+        "cabecalho": true
+       },
+       {
+        "texto": "19",
+        "numero": true
+       },
+       {
+        "texto": "Escolhidas com o orientador, entre as ofertadas a cada semestre. O plano de disciplinas é validado pela Coordenação ou pelo Colegiado."
+       }
+      ],
+      [
+       {
+        "texto": "Atividades complementares (ACC)",
+        "cabecalho": true
+       },
+       {
+        "texto": "8",
+        "numero": true
+       },
+       {
+        "texto": "Veja [as atividades que valem](#acc)."
+       }
+      ]
+     ]
+    },
+    {
+     "tipo": "p",
+     "texto": "Um crédito corresponde a 15 horas de atividade (Resolução CONSU nº 50, Art. 42). Além dos 38 créditos, o sistema acadêmico registra a tese como componente curricular (Tese I a IV, 12 créditos)."
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Regras do dia a dia"
+    },
+    {
+     "tipo": "lista",
+     "estilo": "check",
+     "itens": [
+      {
+       "texto": "Renovar a matrícula **todo semestre**, pelo SEI, com a assinatura do orientador no comprovante.",
+       "fonte": "Art. 34 e Art. 44, VI"
+      },
+      {
+       "texto": "Frequência mínima de **75%** em cada disciplina.",
+       "fonte": "Art. 40"
+      },
+      {
+       "texto": "Para ser aprovado em uma disciplina, o conceito deve ser **Regular (C, de 5,0 a 6,9) ou superior**, além dos 75% de frequência.",
+       "fonte": "Arts. 48 e 49"
+      },
+      {
+       "texto": "Participar do **Seminário Anual** de Acompanhamento Discente, que é obrigatório. [Saiba mais](#seminario).",
+       "fonte": "Normativa 01/2026, Art. 10"
+      },
+      {
+       "texto": "Pedido de revisão de prova: até **72 horas** depois do resultado, pelo SEI, com justificativa.",
+       "fonte": "Art. 51"
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "O que é exigido para receber o título"
+    },
+    {
+     "tipo": "lista",
+     "estilo": "check",
+     "itens": [
+      {
+       "texto": "Ter todos os **créditos** integralizados."
+      },
+      {
+       "texto": "Ter **aprovação no exame de qualificação**."
+      },
+      {
+       "texto": "Ter **aprovação em exame de proficiência** em língua estrangeira, diferente da utilizada no mestrado."
+      },
+      {
+       "texto": "Ter a **tese aprovada** pela banca."
+      },
+      {
+       "texto": "Estar em dia com as obrigações na universidade (por exemplo, livros emprestados da biblioteca)."
+      },
+      {
+       "texto": "Entregar o **comprovante de submissão do artigo** junto com a versão final, em até 45 dias após a defesa."
+      }
+     ]
+    },
+    {
+     "tipo": "base",
+     "texto": "Base legal: Regimento Interno do Programa, Arts. 32 a 34, 40 a 42, 44, 48, 49, 51, 54 e 75; Normativa Interna PPGCIAM nº 01/2026, Arts. 9º e 10; Resolução CONSU nº 50, Art. 42."
+    }
+   ]
+  },
+  {
+   "id": "calculadora",
+   "aria": "h-calc",
+   "hid": "h-calc",
+   "quero": "Quero calcular",
+   "titulo": "os meus prazos",
+   "resumo": "Digite a data da sua primeira matrícula e veja, em segundos, até quando você precisa fazer cada etapa.",
+   "blocos": [
+    {
+     "tipo": "base",
+     "texto": "Como a calculadora conta: os prazos em meses são contados a partir da data de matrícula, no mesmo dia do mês (se o dia não existir no mês final, usa-se o último dia). O período de trancamento conta no prazo; só a licença-maternidade soma, e você a informa no campo próprio. O resultado é uma referência; vale o que o Regimento e o Colegiado decidirem. Base legal: Regimento Interno, Arts. 41, 42, 60, 61, 64, 68 e 73."
+    }
+   ],
+   "calculadora": true
+  },
+  {
+   "id": "prequalificacao",
+   "aria": "h-pre",
+   "hid": "h-pre",
+   "quero": "Quero fazer",
+   "titulo": "a pré-qualificação",
+   "resumo": "É a defesa do seu pré-projeto de pesquisa. Deve acontecer em até **5 meses** da sua matrícula, e a reprovação leva ao desligamento do Programa.",
+   "blocos": [
+    {
+     "tipo": "grade",
+     "blocos": [
+      {
+       "tipo": "caixa",
+       "variante": "box",
+       "blocos": [
+        {
+         "tipo": "subtitulo",
+         "texto": "Antes de pedir"
+        },
+        {
+         "tipo": "lista",
+         "estilo": "check",
+         "itens": [
+          {
+           "texto": "Pré-projeto escrito, com: introdução, justificativa, objetivos, material e métodos, resultados esperados, cronograma (de execução e financeiro) e referências, no modelo do Programa."
+          },
+          {
+           "texto": "**Banca** definida com seu orientador: todos doutores, com **pelo menos 1 titular externo à Ufac e ao Programa** (quem não integra o corpo docente do Programa nem tem vínculo funcional com a Ufac). Não há mínimo de membros internos. O Colegiado aprova a composição."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "caixa",
+       "variante": "box",
+       "blocos": [
+        {
+         "tipo": "subtitulo",
+         "texto": "Prazos"
+        },
+        {
+         "tipo": "lista",
+         "estilo": "simples",
+         "itens": [
+          {
+           "texto": "Realizar a pré-qualificação: até **5 meses** da matrícula."
+          },
+          {
+           "texto": "Entregar o texto aos membros da banca, em PDF e Word: pelo menos **10 dias** antes."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Passo a passo"
+    },
+    {
+     "tipo": "gerar",
+     "texto": "Gerar a solicitação de pré-qualificação",
+     "href": "https://ppggespa-del.github.io/guia-discente/solicitacao-de-banca.html",
+     "nota": "O gerador monta o requerimento. O pedido continua sendo feito pelo SEI."
+    },
+    {
+     "tipo": "passos",
+     "itens": [
+      {
+       "texto": "**Gere a solicitação de pré-qualificação** no gerador (botão acima): escolha a etapa e o curso, preencha os dados e salve em PDF. Assinam você e o orientador."
+      },
+      {
+       "texto": "**Abra o processo no SEI** e anexe o requerimento assinado (que já traz a banca proposta) e o **pré-projeto**."
+      },
+      {
+       "texto": "**Envie o texto à banca** (PDF e Word) com pelo menos 10 dias de antecedência."
+      },
+      {
+       "texto": "**Apresente** em sessão pública, de forma presencial ou remota (se for remota, precisa ser ao vivo): de 20 a 30 minutos de fala. Cada examinador, exceto o presidente da banca, tem 30 minutos para considerações e perguntas."
+      },
+      {
+       "texto": "**Aguarde o parecer.** A banca se reúne sem você. Cada examinador dá o conceito aprovado ou reprovado. Você só é aprovado se **todos** aprovarem."
+      },
+      {
+       "texto": "**A ata**, assinada por toda a banca, é entregue à Secretaria."
+      }
+     ]
+    },
+    {
+     "tipo": "caixa",
+     "variante": "destaque",
+     "blocos": [
+      {
+       "tipo": "p",
+       "texto": "**Atenção:** quem é reprovado na pré-qualificação é desligado do Programa."
+      }
+     ]
+    },
+    {
+     "tipo": "base",
+     "texto": "Base legal: Regimento Interno, Art. 60; Normativa Interna PPGCIAM nº 01/2026, Arts. 4º e 7º."
+    }
+   ]
+  },
+  {
+   "id": "qualificacao",
+   "aria": "h-qual",
+   "hid": "h-qual",
+   "quero": "Quero fazer",
+   "titulo": "o exame de qualificação",
+   "resumo": "É o exame em que você mostra à banca o andamento do trabalho, com resultados parciais. Só pode ser feito **depois da pré-qualificação aprovada** e em até **40 meses** da matrícula.",
+   "blocos": [
+    {
+     "tipo": "grade",
+     "blocos": [
+      {
+       "tipo": "caixa",
+       "variante": "box",
+       "blocos": [
+        {
+         "tipo": "subtitulo",
+         "texto": "Requisitos"
+        },
+        {
+         "tipo": "lista",
+         "estilo": "check",
+         "itens": [
+          {
+           "texto": "Pré-qualificação **aprovada**."
+          },
+          {
+           "texto": "Estar dentro dos **40 meses** da matrícula (ou do prazo prorrogado pelo Colegiado)."
+          },
+          {
+           "texto": "Texto de qualificação pronto: introdução, revisão de literatura, material e métodos, **resultados parciais** e referências (modelo do Programa)."
+          },
+          {
+           "texto": "Banca de **4 doutores**, com a composição aprovada pelo Colegiado."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "caixa",
+       "variante": "box",
+       "blocos": [
+        {
+         "tipo": "subtitulo",
+         "texto": "Prazos"
+        },
+        {
+         "tipo": "lista",
+         "estilo": "simples",
+         "itens": [
+          {
+           "texto": "Pedir a banca: protocolar a solicitação pelo menos **15 dias antes** da data sugerida para o exame."
+          },
+          {
+           "texto": "Entregar o texto aos membros da banca (PDF e Word): pelo menos **15 dias antes**."
+          },
+          {
+           "texto": "Se for reprovado: nova oportunidade, **em no máximo 60 dias** da reprovação."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Quem compõe a banca"
+    },
+    {
+     "tipo": "tabela",
+     "empilhada": false,
+     "legenda": "Banca de qualificação: 4 doutores (3 titulares e 1 suplente)",
+     "colunas": [
+      "Função",
+      "Quem"
+     ],
+     "linhas": [
+      [
+       {
+        "texto": "Presidência"
+       },
+       {
+        "texto": "Orientador ou coorientador"
+       }
+      ],
+      [
+       {
+        "texto": "Membros titulares externos"
+       },
+       {
+        "texto": "2 doutores externos à Ufac e ao Programa, isto é, que não integram o corpo docente do Programa nem têm vínculo funcional com a Ufac"
+       }
+      ],
+      [
+       {
+        "texto": "Suplente"
+       },
+       {
+        "texto": "1 doutor"
+       }
+      ]
+     ]
+    },
+    {
+     "tipo": "p",
+     "texto": "Todos os membros, titulares e suplente, precisam ter título de doutor e qualificação compatível com a área do trabalho. Essa exigência vale também para a pré-qualificação e para a defesa. Não é exigido membro interno ao Programa ou à Ufac, e o orientador e o coorientador não contam no mínimo de externos. {art:Normativa 01/2026, Art. 5º e Art. 7º, § 1º}"
+    },
+    {
+     "tipo": "caixa",
+     "variante": "dica",
+     "blocos": [
+      {
+       "tipo": "p",
+       "texto": "**Pense já na defesa (memória de banca).** Na defesa, pelo menos 1 titular, que não seja o orientador nem o coorientador, precisa ter participado da sua banca de qualificação. Isso vale também para quem já se qualificou e ainda não defendeu. {art:Normativa 01/2026, Art. 6º}"
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Passo a passo"
+    },
+    {
+     "tipo": "gerar",
+     "texto": "Gerar a solicitação de qualificação",
+     "href": "https://ppggespa-del.github.io/guia-discente/solicitacao-de-banca.html",
+     "nota": "O gerador monta o requerimento. O pedido continua sendo feito pelo SEI."
+    },
+    {
+     "tipo": "passos",
+     "itens": [
+      {
+       "texto": "**Combine com o orientador** a data, o horário, o local (ou o link, se for remoto) e os nomes da banca, que deve ter pelo menos 2 titulares externos à Ufac e ao Programa."
+      },
+      {
+       "texto": "**Gere a solicitação de qualificação** no gerador (botão acima). Ele pede: nível, seu nome, orientador, coorientador, título do trabalho, data, horário, local e, para cada membro da banca, o nome completo (sem abreviações), a instituição, a função, o CPF, o telefone e o e-mail. O gerador avisa se a antecedência ou a composição da banca parecerem fora das regras. Salve em PDF; assinam você e o orientador."
+      },
+      {
+       "texto": "**Abra o processo no SEI** e anexe, à Coordenação, o requerimento assinado e o **texto da qualificação**, com pelo menos 15 dias de antecedência da data do exame."
+      },
+      {
+       "texto": "**Entregue o texto à banca** (PDF e Word), também com 15 dias de antecedência."
+      },
+      {
+       "texto": "**Apresente** em sessão pública, presencial ou remota (se remota, ao vivo): de 30 a 50 minutos de fala. Cada examinador tem 30 minutos para considerações e perguntas."
+      },
+      {
+       "texto": "**Resultado:** a banca se reúne e cada examinador dá o conceito aprovado ou reprovado. A aprovação exige que **todos** aprovem. A ata, assinada por toda a banca, é entregue à Secretaria."
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Se não for aprovado"
+    },
+    {
+     "tipo": "p",
+     "texto": "Você tem **mais uma oportunidade**, em no máximo 60 dias a contar da reprovação. Se for reprovado de novo, é desligado do Programa."
+    },
+    {
+     "tipo": "caixa",
+     "variante": "destaque",
+     "blocos": [
+      {
+       "tipo": "p",
+       "texto": "**Atenção:** não fazer a qualificação dentro do prazo também é motivo de desligamento. Se precisar de mais tempo, veja [como pedir prorrogação](#prorrogacao)."
+      }
+     ]
+    },
+    {
+     "tipo": "base",
+     "texto": "Base legal: Regimento Interno, Arts. 61 a 65 e 43, III e IV; Normativa Interna PPGCIAM nº 01/2026, Arts. 5º a 7º."
+    }
+   ]
+  },
+  {
+   "id": "acc",
+   "aria": "h-acc",
+   "hid": "h-acc",
+   "quero": "Quero cumprir",
+   "titulo": "as atividades complementares (ACC)",
+   "resumo": "Você precisa de **8 créditos** em atividades complementares, feitas **durante o curso**. Sem os 8 créditos concluídos, **não é possível marcar a defesa**. O Colegiado analisa cada atividade com base nos comprovantes que você apresentar.",
+   "blocos": [
+    {
+     "tipo": "caixa",
+     "variante": "atencao",
+     "blocos": [
+      {
+       "tipo": "p",
+       "texto": "**Importante:** as atividades precisam ter sido desenvolvidas depois do ingresso no curso. Há **três tipos de atividade obrigatória**, e é preciso cumprir os três: (a) participar como ouvinte de bancas de defesa (3 participações valem 1 crédito); (b) publicar pelo menos um artigo (3 créditos por artigo); e (c) fazer o estágio de docência, que corresponde a ministrar disciplina na graduação. Essa é a única exigência quanto aos grupos: os demais créditos, até completar os 8, podem vir de qualquer atividade, dos dois grupos. Cumprindo o mínimo de cada tipo obrigatório, você já soma 5 créditos (1 + 3 + 1). Os limites de cada atividade estão na coluna “Limite”."
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Grupo 1: atividades obrigatórias (as três)"
+    },
+    {
+     "tipo": "tabela",
+     "empilhada": true,
+     "legenda": "Atividades do grupo 1",
+     "colunas": [
+      "Atividade",
+      "Créditos",
+      "Limite",
+      "O que apresentar"
+     ],
+     "linhas": [
+      [
+       {
+        "texto": "**Ouvinte em bancas de defesa** de mestrado ou doutorado, do Programa ou de fora"
+       },
+       {
+        "texto": "1 a cada 3 participações",
+        "numero": true
+       },
+       {
+        "texto": "Máximo de 1 crédito nesta modalidade"
+       },
+       {
+        "texto": "Relatório assinado pelo presidente da banca"
+       }
+      ],
+      [
+       {
+        "texto": "**Publicação de artigo** em periódico especializado, nacional ou internacional, com Qualis **mínimo B2** (preferencialmente na área de Medicina Veterinária, Web Qualis/Capes), com data de publicação **posterior ao seu ingresso no doutorado**"
+       },
+       {
+        "texto": "3 por artigo",
+        "numero": true
+       },
+       {
+        "texto": "É obrigatório publicar pelo menos 1 artigo"
+       },
+       {
+        "texto": "Artigo publicado"
+       }
+      ],
+      [
+       {
+        "texto": "**Estágio de docência** (ministrar disciplina na graduação), de no mínimo 30 horas, feito depois do ingresso no doutorado"
+       },
+       {
+        "texto": "1 por estágio",
+        "numero": true
+       },
+       {
+        "texto": "Até 2 créditos no total, sem acumular"
+       },
+       {
+        "texto": "Requerimento de estágio (início), Plano de estágio e Relatório do estágio de docência na graduação (ao final). Quem ministra disciplina na graduação depois do ingresso apresenta declaração com o nome da disciplina e a carga horária (30 horas)"
+       }
+      ]
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Grupo 2: atividades optativas"
+    },
+    {
+     "tipo": "tabela",
+     "empilhada": true,
+     "legenda": "Atividades do grupo 2",
+     "colunas": [
+      "Atividade",
+      "Créditos",
+      "Limite",
+      "O que apresentar"
+     ],
+     "linhas": [
+      [
+       {
+        "texto": "**Apresentar trabalho ou palestrar em evento** (semana acadêmica, congresso, seminário, palestra, conferência, atividade cultural), como autor, com trabalho resultante de estudos feitos durante o curso (completo, resumo expandido ou resumo simples)"
+       },
+       {
+        "texto": "1 por evento",
+        "numero": true
+       },
+       {
+        "texto": "Até 2 créditos no total"
+       },
+       {
+        "texto": "Comprovante da participação e do trabalho apresentado"
+       }
+      ],
+      [
+       {
+        "texto": "**Estágio em instituição pública ou privada** para treinamento em técnicas da pesquisa ou para parte das atividades práticas do projeto"
+       },
+       {
+        "texto": "Até 1 por estágio",
+        "numero": true
+       },
+       {
+        "texto": "Sem acumular"
+       },
+       {
+        "texto": "Plano aprovado e relatório final detalhado, mostrando a contribuição para o projeto"
+       }
+      ],
+      [
+       {
+        "texto": "**Organização de evento** científico ou de extensão"
+       },
+       {
+        "texto": "1 por participação",
+        "numero": true
+       },
+       {
+        "texto": "Até 2 créditos no total"
+       },
+       {
+        "texto": "Plano aprovado e relatório final detalhado"
+       }
+      ],
+      [
+       {
+        "texto": "**Participação em banca de TCC** (de graduação)"
+       },
+       {
+        "texto": "1 por participação",
+        "numero": true
+       },
+       {
+        "texto": "Até 2 créditos no total"
+       },
+       {
+        "texto": "Comprovante da participação"
+       }
+      ],
+      [
+       {
+        "texto": "**Orientação de TCC** (de graduação)"
+       },
+       {
+        "texto": "2 por orientação",
+        "numero": true
+       },
+       {
+        "texto": "Apenas 1 orientação"
+       },
+       {
+        "texto": "Comprovante da orientação"
+       }
+      ],
+      [
+       {
+        "texto": "**Avaliador de trabalhos** (oral ou banner) em evento de instituição de educação"
+       },
+       {
+        "texto": "1 por participação",
+        "numero": true
+       },
+       {
+        "texto": "Até 2 créditos no total"
+       },
+       {
+        "texto": "Comprovante da atuação"
+       }
+      ]
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Como pedir os créditos"
+    },
+    {
+     "tipo": "passos",
+     "itens": [
+      {
+       "texto": "**Guarde os comprovantes** durante o curso (certificados, relatórios, declarações, artigo publicado)."
+      },
+      {
+       "texto": "**Reúna tudo antes de pedir.** O pedido é feito uma única vez, com a comprovação de todas as atividades."
+      },
+      {
+       "texto": "**Abra um processo no SEI**, endereçado ao Programa, solicitando os créditos de atividades complementares, e **anexe todos os comprovantes de uma só vez**. Toda a comprovação precisa estar no mesmo processo: o NURCA não aceita a documentação dividida em mais de um processo."
+      },
+      {
+       "texto": "**O Colegiado analisa** as atividades com base nos comprovantes e atribui os créditos."
+      }
+     ]
+    },
+    {
+     "tipo": "caixa",
+     "variante": "dica",
+     "blocos": [
+      {
+       "tipo": "p",
+       "texto": "**Dica:** não deixe para a véspera da defesa. Como os 8 créditos são condição para marcar a defesa e o pedido é feito de uma só vez, comece a juntar os comprovantes desde o primeiro semestre, e lembre que o artigo publicado exige tempo de submissão e revisão. Faça o pedido antes de requerer a defesa."
+      }
+     ]
+    },
+    {
+     "tipo": "base",
+     "texto": "Base legal: Regimento Interno, Art. 54, § 3º; Instrução Normativa nº 01/2018 do Colegiado (atividades complementares do Doutorado). O envio de todos os comprovantes em um único processo é o procedimento adotado pela Secretaria, por exigência do NURCA. Os modelos de formulário, como o requerimento de estágio de docência, estão na [página de documentos do Programa](https://www3.ufac.br/ppg/ppgciam/documentos)."
+    }
+   ]
+  },
+  {
+   "id": "defesa",
+   "aria": "h-def",
+   "hid": "h-def",
+   "quero": "Quero marcar",
+   "titulo": "a defesa da tese",
+   "resumo": "O pedido é feito pelo SEI com pelo menos **30 dias** de antecedência. Antes disso, é preciso ter qualificação aprovada, créditos concluídos (incluindo os de ACC) e estar dentro do prazo máximo de 48 meses.",
+   "blocos": [
+    {
+     "tipo": "grade",
+     "blocos": [
+      {
+       "tipo": "caixa",
+       "variante": "box",
+       "blocos": [
+        {
+         "tipo": "subtitulo",
+         "texto": "Requisitos"
+        },
+        {
+         "tipo": "lista",
+         "estilo": "check",
+         "itens": [
+          {
+           "texto": "Qualificação **aprovada**."
+          },
+          {
+           "texto": "**8 créditos de ACC concluídos**: sem eles, a defesa não pode ser marcada. [Veja como pedir](#acc)."
+          },
+          {
+           "texto": "Estar dentro da **duração máxima de 48 meses** (ou do prazo prorrogado). A duração mínima é de 36 meses."
+          },
+          {
+           "texto": "Tese no formato de capítulos, nos modelos do Programa, seguindo a ABNT e as normas de editoração do Programa e da PROPEG."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tipo": "caixa",
+       "variante": "box",
+       "blocos": [
+        {
+         "tipo": "subtitulo",
+         "texto": "Prazos"
+        },
+        {
+         "tipo": "lista",
+         "estilo": "simples",
+         "itens": [
+          {
+           "texto": "Requerer a defesa pelo SEI: pelo menos **30 dias antes** da data prevista."
+          },
+          {
+           "texto": "Inserir a tese no SEI no prazo determinado. **Não inserir impede a defesa** e exige adiamento."
+          },
+          {
+           "texto": "Versão final, depois da defesa: até **45 dias**."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "A banca"
+    },
+    {
+     "tipo": "lista",
+     "estilo": "simples",
+     "itens": [
+      {
+       "texto": "**5 membros titulares e 2 suplentes**, todos doutores."
+      },
+      {
+       "texto": "O orientador preside. O coorientador não conta como titular, a não ser que o orientador falte."
+      },
+      {
+       "texto": "Pelo menos **2 titulares externos à Ufac e ao Programa**, isto é, que não integram o corpo docente do Programa nem têm vínculo funcional com a Ufac. Orientador e coorientador não entram nessa conta, e não há mínimo de membros internos. Isso também atende à exigência do Regimento de pelo menos 2 membros de fora da Ufac.",
+       "fonte": "Normativa 01/2026, Art. 5º"
+      },
+      {
+       "texto": "**Memória de banca:** pelo menos 1 titular, diverso do orientador e do coorientador, precisa ter participado da sua banca de qualificação (como titular, ou como suplente que tenha substituído um titular; a ata da qualificação comprova). Vale também para quem já se qualificou e ainda não defendeu. Só o Colegiado pode dispensar, em caso de força maior comprovada (doença grave, falecimento ou outro impedimento legal), mediante requerimento fundamentado apresentado junto com o pedido de defesa. Agenda e distância não bastam, porque a defesa pode ser remarcada ou feita por videoconferência.",
+       "fonte": "Normativa 01/2026, Art. 6º"
+      },
+      {
+       "texto": "Titulares e suplentes precisam ter título de doutor e qualificação compatível com o tema."
+      },
+      {
+       "texto": "Você define a banca com o orientador e informa os nomes no pedido de defesa. O Colegiado aprova a composição."
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Passo a passo"
+    },
+    {
+     "tipo": "gerar",
+     "texto": "Gerar a solicitação de defesa",
+     "href": "https://ppggespa-del.github.io/guia-discente/solicitacao-de-banca.html",
+     "nota": "O gerador monta o requerimento. O pedido continua sendo feito pelo SEI."
+    },
+    {
+     "tipo": "passos",
+     "itens": [
+      {
+       "texto": "**Confira** se os 8 créditos de ACC e os demais créditos estão concluídos e se a qualificação foi aprovada."
+      },
+      {
+       "texto": "**Defina a banca** com o orientador, respeitando a regra de composição acima, inclusive a memória de banca."
+      },
+      {
+       "texto": "**Gere a solicitação de defesa** no gerador (botão acima), com os dados da banca definida. Salve em PDF; assinam você e o orientador."
+      },
+      {
+       "texto": "**Requeira a defesa pelo SEI** (você ou o orientador): anexe o requerimento assinado e a **tese**, com pelo menos 30 dias de antecedência da data prevista. A tese deve ser inserida no SEI no prazo determinado."
+      },
+      {
+       "texto": "**Apresente** em sessão pública, presencial ou remota (se remota, ao vivo): de 30 a 50 minutos de fala. Cada examinador tem 30 minutos para arguir e você tem o mesmo tempo para responder."
+      },
+      {
+       "texto": "**Resultado:** a tese é aprovada com a manifestação favorável e **unânime** dos membros da banca."
+      },
+      {
+       "texto": "**Faça as correções** indicadas pela banca, acompanhado do orientador, e envie a versão final em PDF pelo SEI à Secretaria, **junto com o comprovante de submissão do artigo**, em até 45 dias. Para o pedido do diploma, essa versão deve ter todas as assinaturas cabíveis e a ficha catalográfica da Biblioteca ([veja o passo a passo do diploma](#diploma))."
+      }
+     ]
+    },
+    {
+     "tipo": "caixa",
+     "variante": "atencao",
+     "blocos": [
+      {
+       "tipo": "p",
+       "texto": "**Sobre o artigo:** a documentação que comprova a submissão (ou aceite) do artigo derivado da sua pesquisa deve ser entregue com a versão final. Os artigos devem ter sido submetidos em revista com classificação mínima B2 (Qualis/CAPES de Medicina Veterinária). Sem o comprovante, você **não recebe o grau**."
+      },
+      {
+       "tipo": "p",
+       "texto": "Atenção: essa exigência é **diferente** da publicação de artigo exigida nas atividades complementares ([veja o grupo 1](#acc)). Cada uma tem a sua norma. Se tiver dúvida sobre se o mesmo artigo atende às duas, consulte a Secretaria antes de decidir."
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Se for reprovado"
+    },
+    {
+     "tipo": "p",
+     "texto": "Por recomendação da banca, pode ser concedida uma nova defesa em **até 3 meses** da reprovação, com a nova versão enviada à Coordenação. Se a nova versão não for entregue no prazo, ou se houver nova reprovação, você é desligado do Programa."
+    },
+    {
+     "tipo": "base",
+     "texto": "Base legal: Regimento Interno, Arts. 66 a 73 e 75; Normativa Interna PPGCIAM nº 01/2026, Arts. 5º a 7º; Instrução Normativa nº 01/2018 (ACC)."
+    }
+   ]
+  },
+  {
+   "id": "prorrogacao",
+   "aria": "h-pro",
+   "hid": "h-pro",
+   "quero": "Quero pedir",
+   "titulo": "prorrogação de prazo",
+   "resumo": "Se não conseguir qualificar ou defender dentro do prazo, é possível pedir prorrogação ao Colegiado. O pedido deve ser feito com antecedência e com justificativa e cronograma.",
+   "blocos": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Quando pedir"
+    },
+    {
+     "tipo": "p",
+     "texto": "Até **60 dias antes do prazo máximo da defesa**: faça o pedido com, no mínimo, 60 dias de antecedência. Use a [calculadora](#calculadora) para saber a sua data."
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "O que o pedido precisa conter"
+    },
+    {
+     "tipo": "lista",
+     "estilo": "check",
+     "itens": [
+      {
+       "texto": "**Razões amplamente justificadas.**"
+      },
+      {
+       "texto": "**Cronograma detalhado** que mostre ser viável concluir o curso e defender a tese dentro do prazo pedido."
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Como funciona"
+    },
+    {
+     "tipo": "passos",
+     "itens": [
+      {
+       "texto": "**Converse com o orientador** e defina o novo prazo e o cronograma."
+      },
+      {
+       "texto": "**Faça o pedido à Coordenação, pelo SEI**, com a justificativa e o cronograma."
+      },
+      {
+       "texto": "**O Colegiado analisa** o pedido em reunião e decide. Acompanhe pelo processo."
+      }
+     ]
+    },
+    {
+     "tipo": "caixa",
+     "variante": "destaque",
+     "blocos": [
+      {
+       "tipo": "p",
+       "texto": "**Atenção:** ultrapassar o prazo máximo do curso sem prorrogação é motivo de desligamento."
+      }
+     ]
+    },
+    {
+     "tipo": "base",
+     "texto": "Base legal: Regimento Interno, Art. 42, §§ 1º e 2º, e Art. 43, VI."
+    }
+   ]
+  },
+  {
+   "id": "trancamento",
+   "aria": "h-tra",
+   "hid": "h-tra",
+   "quero": "Quero pedir",
+   "titulo": "trancamento",
+   "resumo": "Há dois casos: trancar uma **disciplina** e trancar o **curso**. Os dois dependem da anuência do orientador e de decisão do Colegiado.",
+   "blocos": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Trancar uma disciplina"
+    },
+    {
+     "tipo": "lista",
+     "estilo": "check",
+     "itens": [
+      {
+       "texto": "Peça à Coordenação, **com a anuência do orientador**."
+      },
+      {
+       "texto": "Só é possível enquanto você **não tiver concluído 25%** do desenvolvimento da disciplina, dentro do calendário acadêmico.",
+       "fonte": "Art. 35"
+      },
+      {
+       "texto": "O trancamento de uma disciplina é permitido **uma única vez** durante o curso.",
+       "fonte": "Res. CONSU 50, Art. 28, § 2º"
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Trancar o curso"
+    },
+    {
+     "tipo": "lista",
+     "estilo": "check",
+     "itens": [
+      {
+       "texto": "Só é possível **a partir do segundo semestre letivo** do curso."
+      },
+      {
+       "texto": "Por **6 meses**, com **uma única renovação** por igual período no doutorado (até 12 meses no total)."
+      },
+      {
+       "texto": "Pedido pelo **SEI**, com requerimento específico (modelo na [página de documentos do Programa](https://www3.ufac.br/ppg/ppgciam/documentos)), justificativa e anuência do orientador. O Colegiado decide."
+      },
+      {
+       "texto": "Terminado o período, **peça formalmente o reingresso** (ou a continuidade). Se não pedir, você entra em processo de jubilamento."
+      }
+     ]
+    },
+    {
+     "tipo": "caixa",
+     "variante": "atencao",
+     "blocos": [
+      {
+       "tipo": "p",
+       "texto": "**E o prazo do curso?** O período de trancamento **conta** no prazo máximo do curso. A única exceção é a **licença-maternidade**."
+      }
+     ]
+    },
+    {
+     "tipo": "base",
+     "texto": "Base legal: Regimento Interno, Arts. 35 e 36 (§ 2º) e Art. 7º, XIII; Resolução CONSU nº 50, Art. 28."
+    }
+   ]
+  },
+  {
+   "id": "aproveitamento",
+   "aria": "h-apr",
+   "hid": "h-apr",
+   "quero": "Quero pedir",
+   "titulo": "aproveitamento de créditos",
+   "resumo": "Disciplinas já cursadas em outro mestrado ou doutorado podem ser aproveitadas, até **24 créditos**, se cumprirem as condições abaixo. Quem decide é o Colegiado.",
+   "blocos": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Condições"
+    },
+    {
+     "tipo": "lista",
+     "estilo": "check",
+     "itens": [
+      {
+       "texto": "Disciplina de **mestrado ou doutorado** (stricto sensu) de programa do Sistema Nacional de Pós-Graduação."
+      },
+      {
+       "texto": "O programa de origem deve ter **conceito CAPES igual ou superior** ao do nosso Programa."
+      },
+      {
+       "texto": "Conclusão há **no máximo 6 anos** da data do pedido."
+      },
+      {
+       "texto": "**Carga horária igual ou superior** à da disciplina do Programa."
+      },
+      {
+       "texto": "**Conteúdo programático igual ou superior a 75%** da disciplina do Programa."
+      },
+      {
+       "texto": "Conceito **A ou B** na disciplina cursada (conforme o requerimento do Programa)."
+      },
+      {
+       "texto": "Só **disciplinas** podem ser aproveitadas, até **24 créditos** no doutorado. Atividades complementares não são aproveitadas."
+      },
+      {
+       "texto": "**Não é automático.** O Colegiado analisa se a disciplina é pertinente para a sua formação, a sua linha de pesquisa e a tese, mesmo que o programa de origem tenha conceito igual ou superior."
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Documentos"
+    },
+    {
+     "tipo": "lista",
+     "estilo": "check",
+     "itens": [
+      {
+       "texto": "Histórico escolar ou declaração da coordenação do programa de origem, com **conceito e frequência**."
+      },
+      {
+       "texto": "**Ementa** de cada disciplina, assinada pelo coordenador do programa de origem."
+      },
+      {
+       "texto": "Requerimento de **Aproveitamento de Créditos** do Programa (modelo na [página de documentos do Programa](https://www3.ufac.br/ppg/ppgciam/documentos)), preenchido: disciplina cursada × disciplina do Programa pretendida."
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Como pedir"
+    },
+    {
+     "tipo": "passos",
+     "itens": [
+      {
+       "texto": "**Reúna os documentos** e peça a anuência do orientador."
+      },
+      {
+       "texto": "**Envie pelo SEI** à Coordenação."
+      },
+      {
+       "texto": "**O Colegiado analisa** e dá o parecer (deferido ou indeferido) para cada disciplina."
+      }
+     ]
+    },
+    {
+     "tipo": "caixa",
+     "variante": "dica",
+     "blocos": [
+      {
+       "tipo": "p",
+       "texto": "**Cursou como aluno especial no Programa?** Os créditos de disciplinas em que foi aprovado podem ser aproveitados, e têm validade de **2 anos** para esse fim. {art:Art. 39, §§ 1º e 2º}"
+      }
+     ]
+    },
+    {
+     "tipo": "base",
+     "texto": "Base legal: Regimento Interno, Arts. 7º, III, 39 e 54, §§ 1º e 2º; Normativa Interna PPGCIAM nº 01/2026, Art. 9º, §§ 2º a 4º e 6º."
+    }
+   ]
+  },
+  {
+   "id": "proficiencia",
+   "aria": "h-prof",
+   "hid": "h-prof",
+   "quero": "Quero saber sobre",
+   "titulo": "a proficiência em língua estrangeira",
+   "resumo": "Para receber o título de Doutor, você precisa ser considerado **aprovado** em exame de proficiência em uma língua estrangeira **diferente da utilizada no mestrado**.",
+   "blocos": [
+    {
+     "tipo": "lista",
+     "estilo": "check",
+     "itens": [
+      {
+       "texto": "**Não há nota mínima** definida: o que se exige é o resultado **APROVADO** no exame que você realizar."
+      },
+      {
+       "texto": "**Guarde o comprovante** da aprovação e entregue-o à Secretaria. O registro da prova de proficiência precisa constar do histórico escolar na hora de pedir o diploma."
+      },
+      {
+       "texto": "Para saber como e quando realizar o exame, ou qual língua vale no seu caso, fale com a Secretaria: [ppgciam@ufac.br](mailto:ppgciam@ufac.br)."
+      }
+     ]
+    },
+    {
+     "tipo": "base",
+     "texto": "Base legal: Regimento Interno, Art. 75, III; Resolução CONSU nº 50, Art. 26; Instrução Normativa NURCA nº 03/2025, Art. 3º."
+    }
+   ]
+  },
+  {
+   "id": "seminario",
+   "aria": "h-sem",
+   "hid": "h-sem",
+   "quero": "Quero saber sobre",
+   "titulo": "o Seminário Anual",
+   "resumo": "Todo ano o Programa realiza o Seminário de Acompanhamento Discente. A participação é **obrigatória** para os discentes regularmente matriculados: você apresenta o andamento da sua pesquisa e das demais atividades do período.",
+   "blocos": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Como funciona"
+    },
+    {
+     "tipo": "lista",
+     "estilo": "check",
+     "itens": [
+      {
+       "texto": "A apresentação no Seminário **substitui o relatório anual de atividades**, para fins de acompanhamento interno do Programa. Relatórios exigidos pela Ufac, por agências de fomento ou por normas superiores continuam sendo devidos."
+      },
+      {
+       "texto": "Uma **comissão designada pelo Colegiado** avalia o cumprimento do cronograma, o desenvolvimento da pesquisa, a produção acadêmico-científica e a participação nas atividades previstas."
+      },
+      {
+       "texto": "Os **critérios, prazos, composição da comissão e procedimentos** são aprovados pelo Colegiado e divulgados aos discentes antes do Seminário. Acompanhe os avisos do Programa."
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Bolsistas e não bolsistas"
+    },
+    {
+     "tipo": "lista",
+     "estilo": "simples",
+     "itens": [
+      {
+       "texto": "**Bolsistas:** a participação e o desempenho satisfatório são critérios para manter ou renovar a bolsa. Ausência injustificada ou desempenho insatisfatório pode levar à não renovação ou ao cancelamento da bolsa, sempre com direito a justificativa, contraditório e ampla defesa, em decisão fundamentada do Colegiado registrada em ata."
+      },
+      {
+       "texto": "**Não bolsistas:** a ausência injustificada ou o desempenho insatisfatório é acompanhado pela Coordenação e pelo orientador e não é, por si só, motivo de desligamento."
+      }
+     ]
+    },
+    {
+     "tipo": "base",
+     "texto": "Base legal: Normativa Interna PPGCIAM nº 01/2026, Art. 10."
+    }
+   ]
+  },
+  {
+   "id": "diploma",
+   "aria": "h-dip",
+   "hid": "h-dip",
+   "quero": "Quero receber",
+   "titulo": "o meu diploma",
+   "resumo": "Terminou tudo? Depois que a tese foi aprovada, a versão final foi entregue e o Colegiado homologou a defesa, **você abre um processo no SEI** pedindo o diploma. A Coordenação completa o processo e o envia à Pró-Reitoria de Pós-Graduação, que o encaminha ao NURCA, o setor que emite o diploma.",
+   "blocos": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Antes de pedir, confira se está tudo cumprido"
+    },
+    {
+     "tipo": "lista",
+     "estilo": "check",
+     "itens": [
+      {
+       "texto": "**Créditos** integralizados, inclusive os 8 de atividades complementares."
+      },
+      {
+       "texto": "**Qualificação** aprovada."
+      },
+      {
+       "texto": "**Proficiência** em língua estrangeira aprovada."
+      },
+      {
+       "texto": "**Tese aprovada** pela banca, com a ata de defesa assinada por todos os membros."
+      },
+      {
+       "texto": "**Versão final** em PDF entregue pelo SEI, em até 45 dias da defesa, com o **comprovante de submissão do artigo**. Sem ele, não há diploma."
+      },
+      {
+       "texto": "**Ficha catalográfica** da Biblioteca incluída na versão final da tese, que também deve ter todas as assinaturas cabíveis."
+      },
+      {
+       "texto": "**Obrigações em dia** na universidade (livros e equipamentos emprestados, por exemplo)."
+      },
+      {
+       "texto": "**Homologação** da tese pelo Colegiado, em reunião. A Coordenação cuida dessa etapa."
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Passo a passo"
+    },
+    {
+     "tipo": "passos",
+     "itens": [
+      {
+       "texto": "**Você abre o processo no SEI**, como usuário externo, direcionado à Coordenação do curso, e anexa:",
+       "sub": {
+        "tipo": "ul",
+        "estilo": "simples",
+        "itens": [
+         {
+          "texto": "documento de identidade ou equivalente, se houve atualização depois da matrícula;"
+         },
+         {
+          "texto": "comprovante de **nada consta** emitido pela Biblioteca Central da Ufac;"
+         },
+         {
+          "texto": "a **versão final da tese**, em PDF, já com **todas as assinaturas cabíveis** e com a **ficha catalográfica** emitida pela Biblioteca."
+         }
+        ]
+       }
+      },
+      {
+       "texto": "**A Coordenação completa o processo** com:",
+       "depois": "Depois, envia o processo à Pró-Reitoria de Pós-Graduação, que o encaminha ao NURCA.",
+       "sub": {
+        "tipo": "ul",
+        "estilo": "simples",
+        "itens": [
+         {
+          "texto": "ofício descrevendo a documentação anexada;"
+         },
+         {
+          "texto": "histórico escolar integralizado, com notas, conceitos ou créditos lançados e as observações obrigatórias: registro da prova de proficiência, título da tese, área de concentração, nome do orientador, data da defesa, data da qualificação e membros da banca;"
+         },
+         {
+          "texto": "ata da defesa, assinada por todos os membros da banca;"
+         },
+         {
+          "texto": "ata do Colegiado que homologa a defesa ou a tese."
+         }
+        ]
+       }
+      },
+      {
+       "texto": "**Aguarde a emissão.** O diploma fica disponível em até **60 dias** depois que o processo chega à Coordenadoria de Diplomas e Certificados. Havendo necessidade, o prazo pode ser prorrogado por igual período."
+      },
+      {
+       "texto": "**Retire o diploma** na Coordenadoria de Diplomas e Certificados, com um documento de identificação. Se não puder ir, uma pessoa autorizada pode retirar, levando uma autorização assinada por você e cópia dos documentos de identificação de vocês dois."
+      }
+     ]
+    },
+    {
+     "tipo": "caixa",
+     "variante": "atencao",
+     "blocos": [
+      {
+       "tipo": "p",
+       "texto": "**Cuidado:** processos em desacordo com a norma do NURCA são devolvidos. Confira cada documento antes de enviar. O NURCA pode pedir documentos complementares e é **sua responsabilidade** manter seus dados pessoais atualizados no cadastro da universidade."
+      }
+     ]
+    },
+    {
+     "tipo": "faq",
+     "pergunta": "Perdi, danifiquei ou fui roubado: como peço a segunda via?",
+     "blocos": [
+      {
+       "tipo": "p",
+       "texto": "Abra um processo no SEI (www.ufac.br/sei) com os dados do curso (regular ou de programa de interiorização), o número de matrícula, o campus em que cursou e a data da colação de grau (ainda que aproximada). Anexe:"
+      },
+      {
+       "tipo": "lista",
+       "estilo": "simples",
+       "itens": [
+        {
+         "texto": "a justificativa do pedido (perda, extravio, roubo etc.) com o **Boletim de Ocorrência** que indique o documento como objeto extraviado;"
+        },
+        {
+         "texto": "o comprovante de pagamento da taxa do serviço (peça a GRU por e-mail a diploma.nurca@ufac.br, informando nome completo e CPF);"
+        },
+        {
+         "texto": "se possível, cópia do diploma extraviado;"
+        },
+        {
+         "texto": "se houve alteração de dados pessoais, o RG atualizado e, no caso de diploma físico, a devolução da primeira via ao NURCA."
+        }
+       ]
+      },
+      {
+       "tipo": "fonte",
+       "texto": "IN NURCA 03/2025, Art. 5º"
+      }
+     ]
+    },
+    {
+     "tipo": "base",
+     "texto": "Base legal: Regimento Interno, Arts. 74 a 76; Instrução Normativa NURCA nº 03/2025, Arts. 2º, 3º e 5º a 10. A exigência de assinaturas e de ficha catalográfica na versão final é o procedimento adotado pela Secretaria."
+    }
+   ]
+  },
+  {
+   "id": "desligamento",
+   "aria": "h-des",
+   "hid": "h-des",
+   "quero": "Quero evitar",
+   "titulo": "o desligamento",
+   "resumo": "O Colegiado pode desligar o discente nas situações abaixo. Conhecê-las ajuda a evitar o risco.",
+   "blocos": [
+    {
+     "tipo": "lista",
+     "estilo": "check",
+     "itens": [
+      {
+       "texto": "Duas **reprovações em disciplinas** ao longo do curso."
+      },
+      {
+       "texto": "**Não efetivar a matrícula** nos termos do Regimento (inclusive a renovação semestral)."
+      },
+      {
+       "texto": "**Não fazer a qualificação** no prazo."
+      },
+      {
+       "texto": "**Reprovação na pré-qualificação**."
+      },
+      {
+       "texto": "**Duas reprovações** na qualificação."
+      },
+      {
+       "texto": "**Duas reprovações** na defesa da tese (ou não entregar a nova versão no prazo)."
+      },
+      {
+       "texto": "**Ultrapassar o prazo máximo** do curso (48 meses), sem prorrogação."
+      },
+      {
+       "texto": "**Violar princípios éticos** (plágio, omissão de informações pertinentes ao Programa, fraude e outras condutas que desabonem a conduta acadêmica e científica)."
+      },
+      {
+       "texto": "**Causar perdas ou danos** ao patrimônio da Ufac ou de instituições conveniadas."
+      }
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Se isso acontecer"
+    },
+    {
+     "tipo": "lista",
+     "estilo": "simples",
+     "itens": [
+      {
+       "texto": "O desligamento é registrado em ata e **comunicado a você pelo SEI**."
+      },
+      {
+       "texto": "Você tem **15 dias corridos**, a partir do comunicado, para apresentar **recurso**. A falta de conhecimento do comunicado e a consequente perda do prazo não são de responsabilidade do Programa."
+      },
+      {
+       "texto": "Quem desiste ou abandona o curso **não tem direito de retorno**: só pode voltar passando em novo processo seletivo, depois de 2 anos do abandono ou do jubilamento."
+      }
+     ]
+    },
+    {
+     "tipo": "caixa",
+     "variante": "dica",
+     "blocos": [
+      {
+       "tipo": "p",
+       "texto": "**Dica:** acompanhe o SEI com frequência. É por lá que chegam as comunicações oficiais."
+      }
+     ]
+    },
+    {
+     "tipo": "base",
+     "texto": "Base legal: Regimento Interno, Arts. 43 e 60, VIII."
+    }
+   ]
+  }
+ ],
+ "perguntas": {
+  "margemTopo": "48px",
+  "titulo": "Dúvidas rápidas",
+  "quero": null,
+  "itens": [
+   {
+    "tipo": "faq",
+    "pergunta": "Posso defender antes dos 36 meses?",
+    "texto": "Não. A duração mínima do curso é de 36 meses, contados da primeira matrícula.",
+    "fonte": "Art. 41"
+   },
+   {
+    "tipo": "faq",
+    "pergunta": "Quantos membros de fora da Ufac a banca precisa ter?",
+    "texto": "Pré-qualificação: pelo menos 1 titular externo à Ufac e ao Programa. Qualificação e defesa: pelo menos 2. Não há mínimo de membros internos. Docente de outra instituição que integra o corpo docente do Programa não conta como externo, e o orientador e o coorientador também não entram na conta. O Colegiado aprova a composição.",
+    "fonte": "Normativa 01/2026, Arts. 4º e 5º"
+   },
+   {
+    "tipo": "faq",
+    "pergunta": "O que é a memória de banca?",
+    "texto": "É a exigência de que pelo menos 1 titular da banca de defesa, que não seja o orientador nem o coorientador, tenha participado da sua banca de qualificação. A regra vale para todos, inclusive para quem já se qualificou e ainda não defendeu. Só o Colegiado pode dispensá-la, em caso de força maior comprovada, com requerimento fundamentado apresentado junto com o pedido de defesa. Indisponibilidade de agenda e distância não são força maior.",
+    "fonte": "Normativa 01/2026, Art. 6º"
+   },
+   {
+    "tipo": "faq",
+    "pergunta": "A pré-qualificação reprovada dá nova chance?",
+    "texto": "Não. O Regimento diz que o aluno reprovado na pré-qualificação é desligado. Na qualificação, há uma nova oportunidade, em até 60 dias.",
+    "fonte": "Arts. 60, VIII, e 65"
+   },
+   {
+    "tipo": "faq",
+    "pergunta": "Quanto tempo antes devo mandar o texto à banca?",
+    "texto": "Pré-qualificação: 10 dias. Qualificação: 15 dias. Para a defesa, o requerimento deve ser feito pelo SEI com 30 dias de antecedência.",
+    "fonte": "Arts. 60, 61 e 68"
+   },
+   {
+    "tipo": "faq",
+    "pergunta": "A banca pode ser feita por videoconferência?",
+    "texto": "Sim, nas três etapas (pré-qualificação, qualificação e defesa), desde que a sessão remota seja síncrona (ao vivo).",
+    "fonte": "Arts. 60, 65 e 71"
+   },
+   {
+    "tipo": "faq",
+    "pergunta": "Posso ter bolsa?",
+    "texto": "Ser admitido no Programa não garante bolsa. Quando houver bolsas, a distribuição segue as normas das agências de fomento e da PROPEG e os critérios da Comissão de Bolsas.",
+    "fonte": "Art. 37"
+   },
+   {
+    "tipo": "faq",
+    "pergunta": "Quantos orientandos um professor pode ter?",
+    "texto": "Até 6 orientandos ao mesmo tempo para professor permanente e até 3 para professor colaborador, salvo manifestação favorável do Colegiado.",
+    "fonte": "Art. 44, §§ 3º e 4º"
+   },
+   {
+    "tipo": "faq",
+    "pergunta": "Posso trocar de orientador?",
+    "texto": "O Colegiado pode autorizar a substituição, a pedido do orientando ou do orientador. O aceite do novo orientador é feito por requerimento formal à Coordenação, com justificativas.",
+    "fonte": "Art. 44, § 1º"
+   }
+  ]
+ },
+ "rodape": {
+  "titulo": "Documentos consultados",
+  "normas": [
+   "Regimento Interno do Programa de Pós-Graduação em Sanidade e Produção Animal Sustentável na Amazônia Ocidental (PPGESPA), publicado em 20/12/2021, que permanece vigente para o PPGCIAM.",
+   "Normativa Interna PPGCIAM nº 01/2026: normas complementares ao Regimento Interno.",
+   "Regimento Geral dos Cursos de Pós-Graduação da Ufac (Resolução CONSU nº 50).",
+   "Instrução Normativa nº 01/2018 do Colegiado: atividades complementares do Doutorado (17/07/2018).",
+   "Instrução Normativa NURCA nº 03/2025: expedição de diplomas de pós-graduação (06/10/2025).",
+   "Formulários do Programa, disponíveis na [página de documentos do Programa](https://www3.ufac.br/ppg/ppgciam/documentos)."
+  ],
+  "paragrafos": [
+   "Formulários e modelos: [página de documentos do Programa](https://www3.ufac.br/ppg/ppgciam/documentos).",
+   "Encontrou um erro ou uma regra desatualizada? Escreva para [ppgciam@ufac.br](mailto:ppgciam@ufac.br)."
+  ],
+  "topo": "↑ Voltar ao início"
+ },
+ "brutos": [],
+ "outrosFilhosDoMain": [
+  "DIV.aviso#",
+  "DIV.busca#",
+  "H2.quero#indice",
+  "UL.cards#cards",
+  "P.#semresultado",
+  "H2.quero#",
+  "DETAILS.faq#",
+  "DETAILS.faq#",
+  "DETAILS.faq#",
+  "DETAILS.faq#",
+  "DETAILS.faq#",
+  "DETAILS.faq#",
+  "DETAILS.faq#",
+  "DETAILS.faq#",
+  "DETAILS.faq#"
+ ]
+}
