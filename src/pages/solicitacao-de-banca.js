@@ -1,5 +1,6 @@
 // [CONFERIR: as regras de banca e de memória de banca seguem a Normativa 01/2026 vigente, cujo texto não está em referencias/ (o .docx lá é versão anterior). Conferir artigos quando o texto vigente estiver na pasta. Ver docs/divergencias-fase2.md]
 import { LOGOS_X } from '../generators/logos.js';
+import { cpfDigits, cpfMask, cpfOk, telFmt, msgCampo, emailOk } from '../lib/validacao.js';
 (function(){
 "use strict";
 var LOGO_P="data:image/jpeg;base64,"+LOGOS_X["26dbc63dc3"];
@@ -61,40 +62,6 @@ function fmtBR(p){return String(p.d).padStart(2,"0")+"/"+String(p.m).padStart(2,
 function fmtExt(p){return p.d+" de "+MESES[p.m-1]+" de "+p.a;}
 
 /* ---------- CPF e telefone ---------- */
-function cpfDigits(s){return (s||"").replace(/\D/g,"");}
-function cpfMask(s){var d=cpfDigits(s).slice(0,11),o=d;
-  if(d.length>9)o=d.slice(0,3)+"."+d.slice(3,6)+"."+d.slice(6,9)+"-"+d.slice(9);
-  else if(d.length>6)o=d.slice(0,3)+"."+d.slice(3,6)+"."+d.slice(6);
-  else if(d.length>3)o=d.slice(0,3)+"."+d.slice(3);
-  return o;}
-function cpfOk(s){var d=cpfDigits(s);if(d.length!==11||/^(\d)\1{10}$/.test(d))return false;
-  for(var t=9;t<11;t++){var sum=0;for(var i=0;i<t;i++)sum+=(+d[i])*(t+1-i);var r=(sum*10)%11%10;if(r!==+d[t])return false;}
-  return true;}
-function telFmt(s){var d=(s||"").replace(/\D/g,"");
-  if(d.length===11)return "("+d.slice(0,2)+") "+d.slice(2,7)+"-"+d.slice(7);
-  if(d.length===10)return "("+d.slice(0,2)+") "+d.slice(2,6)+"-"+d.slice(6);
-  return (s||"").trim();}
-/* Mensagem de erro de um campo do membro da banca ("" = campo ok). Usada ao gerar e enquanto a pessoa corrige. */
-function msgCampo(k,val,semcpf){
-  var txt=(val||"").trim(),d=txt.replace(/\D/g,"");
-  if(k==="cpf"){
-    if(semcpf)return "";
-    if(!txt)return "Informe o CPF.";
-    if(d.length<11)return "CPF incompleto: informe os 11 números.";
-    if(!cpfOk(txt))return "CPF inválido. Confira os números.";
-    return "";
-  }
-  if(k==="tel"){
-    if(!txt)return "Preencha este campo.";
-    if(semcpf)return (d.length<7||d.length>15)?"Informe o telefone completo, com o código do país.":"";
-    if(d.length===10||d.length===11)return "";
-    if((d.length===12||d.length===13)&&d.slice(0,2)==="55")return "";
-    return "Informe o telefone com DDD (10 ou 11 números).";
-  }
-  if(k==="email")return emailOk(txt)?"":"Informe um e-mail válido.";
-  return "";
-}
-function emailOk(s){return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test((s||"").trim());}
 function isUfac(s){return /\bufac\b|universidade federal do acre/i.test(s||"");}
 /* Normativa 01/2026, art. 5º, § 1º: só é externo à UFAC e ao Programa quem não integra o corpo docente do PPGCIAM e não tem vínculo funcional com a UFAC (vínculo E). */
 function ehExterno(m){return m.vinc==="E";}

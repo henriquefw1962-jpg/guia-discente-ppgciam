@@ -1,0 +1,23 @@
+# Roda a cada envio de alterações (push) e em cada pull request: testes, build, links e teste de fumaça.
+# Se algo falhar, o GitHub mostra um "x" vermelho ao lado do envio.
+name: Verificar
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
+      - run: npm run build
+      - run: npm run links
+      - run: npm run fumaca
