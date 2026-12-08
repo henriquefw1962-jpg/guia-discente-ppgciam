@@ -7,6 +7,10 @@ import { lerData, formataData, meiaNoite, diasEntre, calculaPrazos } from '../li
     t.querySelectorAll('tbody tr').forEach(function(tr){[].forEach.call(tr.children,function(c,i){c.setAttribute('data-label',h[i]||'');});});
   });
 
+  // ---------- botão imprimir ----------
+  var bi=document.querySelector('[data-imprimir]');
+  if(bi)bi.addEventListener('click',function(){window.print();});
+
   // ---------- tabelas com rolagem lateral: permitir rolar pelo teclado ----------
   // Só as tabelas que realmente rolam (ex.: no celular) entram na ordem do Tab, com nome para leitor de tela.
   var tabs=document.querySelectorAll('.tab');

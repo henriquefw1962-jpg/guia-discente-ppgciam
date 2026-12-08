@@ -47,6 +47,7 @@ export function renderGuia(d) {
     <h1>${inline(d.h1)}</h1>
     <p>${inline(d.apresentacao)}</p>
     <span class="nivel">${inline(d.emblema)}</span>
+    <button type="button" class="imprimir" data-imprimir>Imprimir ou salvar em PDF</button>
   </div>
 </header>
 

@@ -39,12 +39,25 @@ async function metadados(html, servidor) {
   return html.replace('</head>', tags.join('\n') + '\n</head>');
 }
 
+// Índice da busca da página inicial: cartões dos dois guias + serviços (lidos de servicos.html).
+async function dadosBusca(servidor) {
+  const itens = [];
+  for (const [nivel, nome] of [['mestrado', 'Guia do Mestrado'], ['doutorado', 'Guia do Doutorado']]) {
+    const d = await carregaGuia(nivel, servidor);
+    for (const c of d.cartoes) if (!c.externo) itens.push({ guia: nome, titulo: c.titulo.replace(/\*|\{\w+:|\}/g, ''), descricao: c.descricao, chaves: c.chaves, href: `guia-${nivel}.html${c.href}` });
+  }
+  const sv = (await import('node:fs')).readFileSync(path.resolve('src/pages/servicos.html'), 'utf8');
+  for (const m of sv.matchAll(/<h3>([^<]*)<\/h3>\s*<p class="d">([^<]*)<\/p>[^]*?<a class="go" href="([^"]*)"/g)) itens.push({ guia: 'Serviços', titulo: m[1], descricao: m[2], chaves: '', href: m[3] });
+  return itens;
+}
+
 export default function conteudo() {
   return {
     name: 'ppgciam-conteudo',
     async transformIndexHtml(html, ctx) {
       html = await trocaPrograma(html, ctx.server);
       const m = html.match(/<!--GUIA:(\w+)-->/);
+      if (html.includes('<!--BUSCA-->')) html = html.replace('<!--BUSCA-->', `<script type="application/json" id="busca-dados">${JSON.stringify(await dadosBusca(ctx.server)).replace(/</g, '\\u003c')}</script>`);
       if (!m) return metadados(html, ctx.server);
       const d = await carregaGuia(m[1], ctx.server);
       return metadados(html

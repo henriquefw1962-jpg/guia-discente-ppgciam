@@ -19,3 +19,14 @@ h2{font-size:1.3rem;margin:36px 0 14px;color:var(--azul-esc)}
 footer{border-top:1px solid var(--linha);margin-top:44px;padding:22px 0 40px;color:var(--suave);font-size:.92rem}
 @media(max-width:620px){.cards{grid-template-columns:1fr}}
 
+
+.busca{margin:26px 0 0}
+.busca label{display:block;font-weight:700;margin-bottom:6px}
+.busca input{width:100%;padding:12px 14px;font-size:1rem;border:2px solid var(--linha);border-radius:10px;font-family:inherit}
+.busca input:focus{border-color:var(--azul);outline:none}
+.suave{color:var(--suave);font-size:.92rem;margin:6px 0 0}
+.res{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}
+.res a{display:block;padding:12px 16px;border:1px solid var(--linha);border-radius:10px;text-decoration:none;color:var(--texto);background:var(--fundo2)}
+.res a:hover{border-color:var(--azul)}
+.res .t{display:block;font-weight:800;color:var(--azul)}
+.res .d{display:block;color:var(--suave);font-size:.92rem}

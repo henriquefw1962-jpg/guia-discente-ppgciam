@@ -18,6 +18,15 @@
 <main class="wrap">
   <div class="aviso" role="note"><strong>Material informativo.</strong> Os guias resumem as normas do Programa e não substituem os documentos oficiais. Em caso de conflito, prevalece o Regimento Interno.</div>
 
+  <form class="busca" role="search" onsubmit="return false">
+    <label for="q">Procure no site</label>
+    <input id="q" type="search" placeholder="Ex.: prorrogação, banca, créditos, trancamento" autocomplete="off">
+    <p id="busca-status" class="suave" aria-live="polite"></p>
+    <ul id="busca-res" class="res"></ul>
+  </form>
+  <!--BUSCA-->
+  <script type="module" src="./index.js"></script>
+
   <h2>Qual é o seu curso?</h2>
   <ul class="cards">
     <li><a href="guia-mestrado.html"><span class="t">Mestrado</span><span class="d">Pré-qualificação, qualificação, atividades complementares, defesa da dissertação, prazos, trancamento e diploma.</span><span class="go">Abrir o guia</span></a></li>

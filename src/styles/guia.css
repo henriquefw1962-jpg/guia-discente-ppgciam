@@ -39,6 +39,10 @@ h2.quero{font-size:1.35rem;margin:26px 0 12px}
 .cards li[hidden]{display:none}
 #semresultado{display:none;margin:12px 0;color:var(--suave)}
 
+.imprimir{display:block;margin-top:14px;background:transparent;color:#fff;border:2px solid #fff;border-radius:6px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer}
+.imprimir:hover{background:rgba(255,255,255,.15)}
+.imprimir:focus-visible{outline:3px solid var(--amarelo);outline-offset:2px}
+
 /* tópicos */
 section.topico{margin:46px 0 0;padding-top:30px;border-top:3px solid var(--azul)}
 section.topico h2{font-size:1.65rem;line-height:1.25;margin:0 0 8px;color:var(--azul-esc)}
@@ -130,7 +134,7 @@ footer.rodape ul{margin:0 0 14px}
 @media print{
   header.topo{background:none;color:#000;padding:0}
   header.topo p,.eyebrow{color:#000}
-  .busca,.cards,.calc button,.topo-link,.skip{display:none}
+  .busca,.cards,.imprimir,.calc button,.topo-link,.skip{display:none}
   section.topico{break-inside:auto}
   .box,.destaque,.dica,.atencao,.resumo{break-inside:avoid}
   footer.rodape{background:none;color:#000}
