@@ -1,4 +1,3 @@
-// [CONFERIR: limite de créditos aproveitados. A Res. CONSU 308/2026, Art. 79, § 1º, fala em até 50% dos créditos exigidos em disciplinas; o guia mantém 12 (Mestrado) e 24 (Doutorado). Ver docs/proposta-geradores-resolucao-308.md, item 4]
 // [CONFERIR: citações dos artigos da Normativa 01/2026 (versão vigente, com memória de banca) não puderam ser conferidas: o .docx de referencias/ é versão anterior. Conferir quando o texto vigente estiver na pasta. Ver docs/divergencias-fase2.md]
 // Seção "aproveitamento" do guia. conferido_em = data da última atualização informada no guia original (17/11/2026).
 // Cada item pode ter "fonte" (norma e artigo). Textos diferentes por nível: porNivel({ mestrado: "...", doutorado: "..." }).
@@ -95,7 +94,7 @@ export default {
     },
     {
       tipo: "base",
-      texto: "Base legal: Regimento Interno, Arts. 7º, III, 39 e 54, §§ 1º e 2º; Normativa Interna PPGCIAM nº 01/2026, Art. 9º, §§ 2º a 4º e 6º.",
+      texto: "Base legal: Regimento Interno, Arts. 7º, III, 39 e 54, §§ 1º e 2º; Normativa Interna PPGCIAM nº 01/2026, Art. 9º, §§ 2º a 4º e 6º; Resolução CONSU nº 308/2026, Art. 79 (limite de 50% dos créditos exigidos em disciplinas).",
     },
   ],
 };

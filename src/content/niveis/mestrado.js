@@ -19,7 +19,7 @@ export default {
   qualificacaoApresentacaoMinutosMin: "40",
   defesaTitulares: "3",
   defesaSuplentes: "1",
-  aproveitamentoMaxCreditos: "12",
+  aproveitamentoMaxCreditos: "9",
   aproveitamentoMaxAnos: "4",
   artPrequalificacao: "55",
   artQualificacao: "56",
