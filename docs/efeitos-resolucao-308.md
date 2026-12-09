@@ -22,7 +22,7 @@
 | 6 | Trancar o curso | Mestrado 6 meses sem renovação. Doutorado 6 meses com uma renovação (12 no total). Só a partir do 2º semestre | **No máximo 180 dias**. Não suspende o prazo. **Não pode ser concedido durante prorrogação** (Art. 67) | Guias (trancamento) |
 | 7 | Trancar disciplina | Até 25% da disciplina, **uma única vez** no curso | Cancelar matrícula em **até duas disciplinas**, antes de 30% da carga horária (Art. 60, § 3º) | Guias (trancamento) |
 | 8 | Aproveitamento de créditos | Doutorado até **24 créditos**. Mestrado até 12 | Até **50% dos créditos exigidos em disciplinas** (Art. 79, § 1º). Créditos de lato sensu e graduação não valem (§ 5º) | Guias (aproveitamento), gerador de aproveitamento |
-| 9 | Voltar após desligamento | Só por novo processo seletivo, **depois de 2 anos** | Novo processo seletivo, sem prazo de espera. **Vedado** quem foi desligado mais de uma vez no mesmo curso (Art. 72, §§ 2º e 3º) | Guia (desligamento) |
+| 9 | Voltar após desligamento | Só por novo processo seletivo, depois de 2 anos | A 308 exige novo processo seletivo e **veda** o retorno de quem foi desligado mais de uma vez no mesmo curso (Art. 72, §§ 2º e 3º). Sobre a espera de 2 anos, **a 308 é omissa**: a regra do Regimento Interno foi mantida | Guia (desligamento) |
 | 10 | Proficiência (Doutorado) | Língua diferente da usada no Mestrado | Doutorando pode pedir aproveitamento das notas de proficiência do Mestrado (Art. 79, § 4º) | Guia do Doutorado (proficiência) |
 | 11 | Duração mínima do Doutorado | **36 meses** | Faixa de **24 a 48 meses** (Art. 62, II) | Guia do Doutorado, calculadora ("Defesa: a partir de") |
 
@@ -64,6 +64,6 @@ Sobre o item 11: não é conflito claro. Um mínimo de 36 meses cabe dentro de "
 - **Aproveitamento:** limite de créditos (item 8).
 - **Requerimentos de trancamento:** limite de 180 dias e proibição durante prorrogação (item 6). O texto do requerimento não foi lido nesta etapa. [CONFERIR]
 
-## Não alterado
+## Situação em 09/12/2026
 
-Nenhuma regra, citação, prazo ou texto do site foi alterado por causa da 308. Tudo acima aguarda decisão da Secretaria e da Coordenação.
+A Secretaria pediu para aplicar a 308 onde ela contradiz o site. Foi feito na branch `aplicar-res-308`, **sem publicar**: guias, calculadora (45, 60 e 30 dias), página de serviços, citações e aviso. Os geradores (documentos oficiais) estão em `docs/proposta-geradores-resolucao-308.md`, aguardando aprovação. Aproveitamento de créditos: números mantidos e marcados [CONFERIR].

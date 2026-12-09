@@ -1,3 +1,4 @@
+// [CONFERIR: limite de créditos aproveitados. A Res. CONSU 308/2026, Art. 79, § 1º, fala em até 50% dos créditos exigidos em disciplinas; o guia mantém 12 (Mestrado) e 24 (Doutorado). Ver docs/proposta-geradores-resolucao-308.md, item 4]
 // [CONFERIR: citações dos artigos da Normativa 01/2026 (versão vigente, com memória de banca) não puderam ser conferidas: o .docx de referencias/ é versão anterior. Conferir quando o texto vigente estiver na pasta. Ver docs/divergencias-fase2.md]
 // Seção "aproveitamento" do guia. conferido_em = data da última atualização informada no guia original (17/11/2026).
 // Cada item pode ter "fonte" (norma e artigo). Textos diferentes por nível: porNivel({ mestrado: "...", doutorado: "..." }).
