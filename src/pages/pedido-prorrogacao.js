@@ -26,7 +26,7 @@ function pl(n,u,us){return n+" "+(n===1?u:us);}
 
 /* ================== regras e cálculo ================== */
 /* Art. 41/42: 24 (M) e 48 (D) meses da primeira matrícula; qualificação em até 20 (M) e 40 (D) meses.
-   Trancamento não suspende o prazo; só a licença-maternidade é descontada. Pedido: até 60 dias antes do prazo máximo da defesa (Art. 42, §§ 1º e 2º). */
+   Trancamento não suspende o prazo; só a licença-maternidade é descontada. Pedido: até 30 dias antes do prazo máximo da defesa (Res. CONSU 308/2026, Art. 62, § 2º); prorrogação de até 6 meses (§ 1º). */
 function lerBase(){
   var ing=parseData($("ingresso").value);if(!ing||!st.nivel)return null;
   var n=st.nivel,MD=n==="M"?24:48,MQ=n==="M"?20:40,lic=0;
@@ -47,9 +47,9 @@ function desenhaCalc(){
   if(B.prev&&B.dV.t!==B.dB.t)h+="<tr><th>Prazo vigente da defesa (prorrogação anterior)</th><td><b>"+fmtBRs(B.dV)+"</b></td></tr>";
   h+="<tr><th>Prazo vigente da qualificação</th><td><b>"+fmtBRs(B.qV)+"</b>"+(B.qV.t===B.qB.t?"<br><small>Primeira matrícula + "+B.MQ+" meses"+(B.lic?" + licença":"")+"</small>":"")+"</td></tr>";
   var lim=addDays(B.dV,-60);
-  h+="<tr><th>Último dia para este pedido</th><td><b>"+fmtBRs(lim)+"</b><br><small>60 dias antes do prazo máximo da defesa (Art. 42, §§ 1º e 2º)</small></td></tr>";
+  h+="<tr><th>Último dia para este pedido</th><td><b>"+fmtBRs(lim)+"</b><br><small>30 dias antes do prazo máximo da defesa (Resolução CONSU nº 308/2026, art. 62, § 2º)</small></td></tr>";
   if(dp){var d=diffDias(dp,B.dV);
-    h+="<tr><th>Antecedência do seu pedido</th><td>"+(d>=0?"<b>"+pl(d,"dia","dias")+"</b> antes do prazo máximo da defesa "+(d>=60?"(dentro do mínimo de 60 dias)":"(<b>menos</b> que os 60 dias exigidos)"):"<b>Prazo já encerrado</b> há "+pl(-d,"dia","dias"))+"</td></tr>";}
+    h+="<tr><th>Antecedência do seu pedido</th><td>"+(d>=0?"<b>"+pl(d,"dia","dias")+"</b> antes do prazo máximo da defesa "+(d>=30?"(dentro do mínimo de 30 dias)":"(<b>menos</b> que os 30 dias exigidos)"):"<b>Prazo já encerrado</b> há "+pl(-d,"dia","dias"))+"</td></tr>";}
   if(P.Q&&P.nQ&&P.nQ.t>B.qV.t)h+="<tr><th>Prorrogação pedida: qualificação</th><td><b>até "+fmtBRs(P.nQ)+"</b><br><small>acréscimo de "+fmtDur(dur(B.qV,P.nQ))+"</small></td></tr>";
   if(P.D&&P.nD&&P.nD.t>B.dV.t)h+="<tr><th>Prorrogação pedida: defesa</th><td><b>até "+fmtBRs(P.nD)+"</b><br><small>acréscimo de "+fmtDur(dur(B.dV,P.nD))+"</small></td></tr>";
   $("calc").innerHTML=h+"</tbody>";
@@ -85,15 +85,15 @@ function conferir(){
   var dp=parseData($("docdata").value);
   if(dp){var d=diffDias(dp,B.dV);
     if(d<0)add("warn","O prazo máximo da defesa terminou há "+pl(-d,"dia","dias")+". Ultrapassar o prazo máximo é motivo de desligamento (Art. 43, VI). Procure a Coordenação ou a Secretaria antes de enviar; este documento não resolve a situação por si só.");
-    else if(d<60)add("warn","O pedido está com "+pl(d,"dia","dias")+" de antecedência; o Regimento prevê pedidos com até 60 dias de antecedência do prazo máximo da defesa (Art. 42, §§ 1º e 2º). O Colegiado decidirá como tratar o pedido. Converse com a Secretaria antes de enviar.");
-    else add("ok","Pedido dentro da antecedência de 60 dias.");}
+    else if(d<30)add("warn","O pedido está com "+pl(d,"dia","dias")+" de antecedência; a Resolução CONSU nº 308/2026 prevê pedidos com, no mínimo, 30 dias de antecedência do prazo máximo da defesa (art. 62, § 2º). O Colegiado decidirá como tratar o pedido. Converse com a Secretaria antes de enviar.");
+    else add("ok","Pedido dentro da antecedência de 30 dias.");}
   if(!P.Q&&!P.D)add("info","Marque o que você pede: qualificação, defesa ou ambas.");
   if(P.Q){if(!P.nQ)add("info","Informe a nova data-limite da qualificação.");
     else if(P.nQ.t<=B.qV.t)add("err","A nova data da qualificação precisa ser posterior ao prazo vigente ("+fmtBR(B.qV)+").");
     else{add("ok","Qualificação: acréscimo de "+fmtDur(dur(B.qV,P.nQ))+".");var lim=P.D&&P.nD?P.nD:B.dV;if(P.nQ.t>lim.t)add("warn","A nova data da qualificação é posterior ao prazo da defesa ("+fmtBR(lim)+"). Verifique se também precisa prorrogar a defesa.");}}
   if(P.D){if(!P.nD)add("info","Informe a nova data-limite da defesa.");
     else if(P.nD.t<=B.dV.t)add("err","A nova data da defesa precisa ser posterior ao prazo vigente ("+fmtBR(B.dV)+").");
-    else{var x=dur(B.dV,P.nD);add("ok","Defesa: acréscimo de "+fmtDur(x)+".");if(x.m>=12)add("info","O Regimento não fixa limite para a prorrogação, mas pedidos longos exigem justificativa e cronograma mais sólidos.");}}
+    else{var x=dur(B.dV,P.nD);add("ok","Defesa: acréscimo de "+fmtDur(x)+".");if(x.m>6||(x.m===6&&x.d>0))add("warn","A Resolução CONSU nº 308/2026 (art. 62, § 1º) prevê prorrogação de até 6 meses. O acréscimo pedido passa desse limite; converse com a Secretaria antes de enviar.");}}
   var j=$("just").value.trim();
   if(j&&j.length<300)add("warn","A justificativa está curta ("+j.length+" caracteres). O Regimento exige “razões amplamente justificadas”.");
   var comD=st.rows.filter(function(r){return parseData(r.data);});
@@ -103,7 +103,7 @@ function conferir(){
   if(qual&&qual.t>lQ.t)add("warn","A data do exame de qualificação no cronograma ("+fmtBR(qual)+") ultrapassa o prazo da qualificação ("+fmtBR(lQ)+").");
   if(def&&def.t>lD.t)add("warn","A data da defesa no cronograma ("+fmtBR(def)+") ultrapassa o prazo da defesa ("+fmtBR(lD)+").");
   comD.forEach(function(r){var p=parseData(r.data);if(r.k!=="def"&&r.k!=="qual"&&p.t>lD.t)add("warn","A etapa “"+r.etapa+"” está datada depois do prazo da defesa ("+fmtBR(lD)+").");});
-  if(sol&&def&&diffDias(sol,def)<30)add("warn","O requerimento da defesa precisa ser feito com no mínimo 30 dias de antecedência (Art. 68); no cronograma há "+pl(diffDias(sol,def),"dia","dias")+".");
+  if(sol&&def&&diffDias(sol,def)<45)add("warn","O requerimento da defesa precisa ser feito com no mínimo 45 dias de antecedência (Resolução CONSU nº 308/2026, art. 93, § 2º); no cronograma há "+pl(diffDias(sol,def),"dia","dias")+".");
   if(solq&&qual&&diffDias(solq,qual)<15)add("warn","O requerimento da banca de qualificação precisa ser feito com no mínimo 15 dias de antecedência ("+(st.nivel==="M"?"Art. 58":"Art. 64")+"); no cronograma há "+pl(diffDias(solq,qual),"dia","dias")+".");
   if(qual&&def&&qual.t>=def.t)add("warn","A qualificação deve ocorrer antes da defesa.");
   if(dp){var pas=comD.filter(function(r){return parseData(r.data).t<dp.t;});if(pas.length)add("warn","Há etapas do cronograma com data anterior à data do pedido ("+pas.length+").");}
@@ -234,7 +234,7 @@ function montaDoc(C){
   idr.push(["Primeira matrícula",d.ing],["Data do pedido",d.doc]);
   idr.forEach(function(r){linha([{w:lw,t:r[0],bold:true,fill:.94},{w:vw,t:r[1]}]);});
   y-=10;
-  paragrafo("O(a) discente acima identificado(a) vem requerer, nos termos do Art. 42, §§ 1º e 2º, do Regimento Interno do Programa, a prorrogação do prazo "+d.objeto+", conforme o quadro abaixo, apresentando a justificativa, o cronograma de conclusão e a anuência do(a) orientador(a).");
+  paragrafo("O(a) discente acima identificado(a) vem requerer, nos termos do Art. 42 do Regimento Interno do Programa e do Art. 62 da Resolução CONSU nº 308/2026, a prorrogação do prazo "+d.objeto+", conforme o quadro abaixo, apresentando a justificativa, o cronograma de conclusão e a anuência do(a) orientador(a).");
   /* prazos */
   titulo("PRAZOS");
   var w1=150,w2=105,w3=105,w4=CW-w1-w2-w3;
@@ -335,7 +335,7 @@ async function gerar(){
     if(P.Q)prazos.push(["Qualificação",fmtBR(B.qV),fmtBR(P.nQ),fmtDur(dur(B.qV,P.nQ))]);
     if(P.D)prazos.push(["Defesa (prazo máximo)",fmtBR(B.dV),fmtBR(P.nD),fmtDur(dur(B.dV,P.nD))]);
     var antd=diffDias(dp,B.dV);
-    var antec="Antecedência do pedido: "+(antd>=0?pl(antd,"dia","dias")+" antes do prazo máximo da defesa ("+fmtBR(B.dV)+"); o Regimento prevê, no mínimo, 60 dias (Art. 42, §§ 1º e 2º).":"o prazo máximo da defesa ("+fmtBR(B.dV)+") encerrou-se há "+pl(-antd,"dia","dias")+".");
+    var antec="Antecedência do pedido: "+(antd>=0?pl(antd,"dia","dias")+" antes do prazo máximo da defesa ("+fmtBR(B.dV)+"); a Resolução CONSU nº 308/2026 prevê, no mínimo, 30 dias (Art. 62, § 2º).":"o prazo máximo da defesa ("+fmtBR(B.dV)+") encerrou-se há "+pl(-antd,"dia","dias")+".");
     var baseCalc="Prazo calculado pelo(a) discente: primeira matrícula ("+fmtBR(B.ing)+") + "+B.MD+" meses para a defesa e + "+B.MQ+" meses para a qualificação"+(B.lic?", acrescidos de "+pl(B.lic,"dia","dias")+" de licença-maternidade":"")+(B.prev?"; prazos vigentes conforme prorrogação anterior informada":"")+". A conferência cabe à Secretaria.";
     var qd=$("selQual").value==="sim"?"Realizada (aprovado) em "+fmtBR(parseData($("qualData").value)):"Ainda não realizada";
     var sit=[["Qualificação",qd],["Créditos em disciplinas",{ok:"Concluídos",falta:"Faltam créditos"}[$("selDisc").value]],["Atividades complementares (ACC)",$("selAcc").selectedOptions[0].textContent],[(n==="M"?"Dissertação":"Tese"),$("selTexto").value],["Artigo derivado da pesquisa",$("selArt").value]];

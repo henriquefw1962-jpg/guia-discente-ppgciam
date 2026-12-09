@@ -61,17 +61,16 @@
     </div>
 
     <div id="b_tranc" hidden>
-      <div class="regra"><p><strong>Regras (Art. 36 do Regimento):</strong> só a partir do <strong>segundo semestre letivo</strong> do curso; por <strong>6 meses</strong>, sem renovação no Mestrado e com <strong>uma única renovação</strong> por igual período no Doutorado; pedido pelo SEI, com justificativa e <strong>anuência do orientador</strong>. O período de trancamento <strong>conta</strong> no prazo máximo do curso, salvo licença-maternidade.</p></div>
+      <div class="regra"><p><strong>Regras (Res. CONSU nº 308/2026, art. 67, e Art. 36 do Regimento):</strong> só a partir do <strong>segundo semestre letivo</strong> do curso; por no máximo <strong>180 dias</strong>, sem renovação; <strong>não é concedido durante prorrogação</strong> do prazo; pedido pelo SEI, com justificativa e <strong>anuência do orientador</strong>. O trancamento <strong>não suspende nem interrompe</strong> a contagem do prazo do curso.</p></div>
       <div class="grid2">
         <div class="campo"><label for="tIng">Data da primeira matrícula</label><input type="date" id="tIng"><div class="err">Informe uma data válida.</div></div>
         <div class="campo"><label for="tIni">Início do trancamento</label><input type="date" id="tIni"><div class="err">Informe uma data válida.</div></div>
       </div>
-      <label class="chk"><input type="checkbox" id="tRen"><span>Este pedido é a <strong>renovação</strong> de um trancamento já concedido</span></label>
       <div id="tCalc" class="nota"></div>
     </div>
 
     <div id="b_disc" hidden>
-      <div class="regra"><p><strong>Regras (Art. 35 do Regimento):</strong> com a anuência do orientador, enquanto <strong>não tiver concluído 25%</strong> do desenvolvimento da disciplina, respeitado o calendário acadêmico. O trancamento de disciplina é permitido <strong>uma única vez</strong> durante o curso (Res. CONSU nº 50, Art. 28, § 2º).</p></div>
+      <div class="regra"><p><strong>Regras (Res. CONSU nº 308/2026, art. 60, § 3º):</strong> com a anuência do orientador, enquanto <strong>não tiver passado 30%</strong> da carga horária da disciplina, respeitado o calendário acadêmico. É possível cancelar a matrícula em <strong>até duas disciplinas</strong>.</p></div>
       <div class="grid2">
         <div class="campo"><label for="dNome">Nome da disciplina</label><input type="text" id="dNome"><div class="err">Preencha este campo.</div></div>
         <div class="campo"><label for="dCod">Código <span class="dica" style="display:inline">(opcional)</span></label><input type="text" id="dCod"></div>
@@ -86,10 +85,9 @@
       </div>
       <div class="grid2">
         <div class="campo"><label for="dCond">Condição</label><select id="dCond"><option value="R">Aluno regular</option><option value="E">Aluno especial</option></select></div>
-        <div class="campo"><label for="dPrim">Já trancou outra disciplina neste curso?</label><select id="dPrim"><option value="N">Não, é o primeiro</option><option value="S">Sim</option></select></div>
+        <div class="campo"><label for="dPrim">Já trancou outra disciplina neste curso?</label><select id="dPrim"><option value="N">Não, é o primeiro</option><option value="S">Sim, uma</option><option value="D">Sim, duas ou mais</option></select></div>
       </div>
       <div id="dCalc" class="nota"></div>
-      <p class="nota">Em disciplinas ministradas de forma intensiva, o prazo pode ser bem mais curto (Res. CONSU nº 50, Art. 28, § 1º). Consulte a Secretaria.</p>
     </div>
 
     <div id="b_desist" hidden>
@@ -99,7 +97,7 @@
       <div id="erroCiD" class="err" style="display:none">Marque a confirmação para gerar o documento.</div>
     </div>
     <div id="b_ciT" hidden>
-      <label class="chk"><input type="checkbox" id="ciT"><span>Estou <strong>ciente</strong> de que (1) o período de trancamento conta no prazo máximo do curso, salvo licença-maternidade, e (2) ao final do período devo requerer formalmente o reingresso ou a continuidade, sob pena de entrar em processo de jubilamento (Art. 36, §§ 1º e 2º).</span></label>
+      <label class="chk"><input type="checkbox" id="ciT"><span>Estou <strong>ciente</strong> de que (1) o trancamento não suspende nem interrompe a contagem do prazo máximo do curso, e (2) ao final do período devo efetuar a matrícula no prazo do calendário acadêmico, sob pena de abandono e desligamento (Res. CONSU nº 308/2026, art. 67, §§ 2º e 5º).</span></label>
       <div id="erroCiT" class="err" style="display:none">Marque a confirmação para gerar o documento.</div>
     </div>
   </section>

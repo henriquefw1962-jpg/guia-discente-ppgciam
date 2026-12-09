@@ -77,7 +77,7 @@ function pct(){
   if(!ini||!fim||!ped||fim.t<=ini.t)return null;
   var p=(ped.t-ini.t)/(fim.t-ini.t)*100;return Math.max(0,Math.min(100,p));
 }
-function fimTranc(){var i=parseData($("tIni").value);return i?addDays(addMonths(i,6),-1):null;}
+function fimTranc(){var i=parseData($("tIni").value);return i?addDays(i,179):null;} /* 180 dias contando o dia de início (Res. CONSU 308/2026, art. 67, § 2º) */
 function precisaOri(){var t=st.tipo;if(t==="tranc")return true;if(t==="disc")return $("dCond").value==="R";if(t==="desist")return true;if(t==="geral")return $("oriGeral").checked;return false;}
 
 function conferir(){
@@ -86,23 +86,21 @@ function conferir(){
   var n=$("nivel").value,dp=parseData($("docdata").value);
   if(t==="tranc"){
     var ing=parseData($("tIng").value),ini=parseData($("tIni").value),fim=fimTranc();
-    $("tCalc").innerHTML=fim?"Período pedido: <b>"+fmtBR(ini)+" a "+fmtBR(fim)+"</b> (6 meses).":"";
-    if(n==="M"&&$("tRen").checked)add("err","No Mestrado não há renovação do trancamento (Art. 36).");
+    $("tCalc").innerHTML=fim?"Período pedido: <b>"+fmtBR(ini)+" a "+fmtBR(fim)+"</b> (180 dias).":"";
     if(ing&&ini){
       if(ini.t<addMonths(ing,6).t)add("warn","O Regimento só admite o trancamento a partir do segundo semestre letivo do curso (Art. 36). O início informado é menos de 6 meses depois da primeira matrícula; a Secretaria vai conferir.");
       else add("ok","Início do trancamento compatível com a regra do segundo semestre (confirmação final pela Secretaria).");
     }
     if(ini&&dp&&ini.t<dp.t)add("warn","O início do trancamento é anterior à data do pedido. O Colegiado decidirá se o pedido retroativo pode ser aceito.");
-    if(n==="D"&&$("tRen").checked)add("info","Doutorado: uma única renovação, por igual período (até 12 meses no total).");
-    add("info","O período de trancamento conta no prazo máximo do curso, salvo licença-maternidade (Art. 36, § 2º).");
+    add("info","O trancamento não suspende nem interrompe a contagem do prazo do curso e não é concedido durante prorrogação (Res. CONSU nº 308/2026, art. 67, §§ 2º e 4º).");
   }
   if(t==="disc"){
     var p=pct(),ini2=parseData($("dIni").value),fim2=parseData($("dFim").value);
     if(p==null)$("dCalc").textContent="";
     else $("dCalc").innerHTML="Na data do pedido, decorreu aproximadamente <b>"+Math.round(p)+"%</b> do período da disciplina (cálculo por datas).";
     if(ini2&&fim2&&fim2.t<=ini2.t)add("err","O término da disciplina precisa ser posterior ao início.");
-    if(p!=null){if(p>25)add("warn","Passou de 25% do desenvolvimento da disciplina (Art. 35). Pelo Regimento, o trancamento só é possível antes disso; o Colegiado decidirá. Converse com a Secretaria.");else add("ok","Dentro do limite de 25% do desenvolvimento da disciplina (confirmação final pela Secretaria).");}
-    if($("dPrim").value==="S")add("warn","O trancamento de disciplina só é permitido uma vez durante o curso (Res. CONSU nº 50, Art. 28, § 2º).");
+    if(p!=null){if(p>30)add("warn","Passou de 30% do período da disciplina (Res. CONSU nº 308/2026, art. 60, § 3º). O cancelamento só é possível antes disso; o Colegiado decidirá. Converse com a Secretaria.");else add("ok","Dentro do limite de 30% da carga horária da disciplina (confirmação final pela Secretaria).");}
+    if($("dPrim").value==="D")add("warn","A Resolução CONSU nº 308/2026 (art. 60, § 3º) permite cancelar a matrícula em até duas disciplinas. Este pedido passaria desse limite; converse com a Secretaria.");
     if($("dCond").value==="E")add("info","O Regimento do Programa não trata expressamente do trancamento por aluno especial; o Colegiado decide o pedido.");
   }
   if(t==="desist")add("info","Depois de aceita, a desistência não permite retorno automático (Art. 43, IX).");
@@ -281,12 +279,12 @@ function montaConteudo(){
     if($("oriGeral").checked)d.ori={tit:"CIÊNCIA DO(A) ORIENTADOR(A)",txt:"Declaro estar ciente do requerimento acima."};
   }
   if(t==="tranc"){
-    var ini=parseData($("tIni").value),fim=fimTranc(),ren=$("tRen").checked;
-    d.blocos.push({k:"par",t:"O(a) discente acima identificado(a) vem requerer, nos termos do Art. 36 do Regimento Interno do Programa, o trancamento integral do curso de "+curso+", pelo período de 6 (seis) meses, de "+fmtBR(ini)+" a "+fmtBR(fim)+(ren?", em caráter de renovação de trancamento anteriormente concedido":"")+"."});
-    d.blocos.push({k:"tab",rows:[["Primeira matrícula",fmtBR(parseData($("tIng").value))],["Período de trancamento",fmtBR(ini)+" a "+fmtBR(fim)+(ren?" (renovação)":"")]]});
+    var ini=parseData($("tIni").value),fim=fimTranc();
+    d.blocos.push({k:"par",t:"O(a) discente acima identificado(a) vem requerer, nos termos do Art. 36 do Regimento Interno do Programa, o trancamento integral do curso de "+curso+", pelo período de 180 (cento e oitenta) dias, de "+fmtBR(ini)+" a "+fmtBR(fim)+"."});
+    d.blocos.push({k:"tab",rows:[["Primeira matrícula",fmtBR(parseData($("tIng").value))],["Período de trancamento",fmtBR(ini)+" a "+fmtBR(fim)]]});
     d.blocos.push({k:"tit",t:"JUSTIFICATIVA",pad:8});
     d.blocos.push({k:"par",t:j});
-    d.blocos.push({k:"par",t:"O(a) discente declara estar ciente de que o período de trancamento é contabilizado no prazo máximo para a conclusão do curso, exceto em caso de licença-maternidade, e de que, concluído o período sem requerimento formal de reingresso ou de continuidade, entrará em processo de jubilamento (Art. 36, §§ 1º e 2º).",sz:9,gap:6});
+    d.blocos.push({k:"par",t:"O(a) discente declara estar ciente de que o trancamento não suspende nem interrompe a contagem do prazo para a conclusão do curso e de que, ao final do período, deverá efetuar a matrícula no prazo do calendário acadêmico, sob pena de abandono e desligamento (Resolução CONSU nº 308/2026, art. 67, §§ 2º e 5º).",sz:9,gap:6});
     d.ori={tit:"ANUÊNCIA DO(A) ORIENTADOR(A)",txt:"Declaro estar ciente e de acordo com o pedido de trancamento do curso."};
   }
   if(t==="disc"){
