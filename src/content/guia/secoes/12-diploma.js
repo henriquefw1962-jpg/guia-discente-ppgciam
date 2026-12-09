@@ -31,7 +31,7 @@ export default {
           texto: "**{{Trabalho}} aprovada** pela banca, com a ata de defesa assinada por todos os membros.",
         },
         {
-          texto: "**Versão final** em PDF entregue pelo SEI, em até 45 dias da defesa, com o **comprovante de submissão do artigo**. Sem ele, não há diploma.",
+          texto: "**Versão final** em PDF entregue pelo SEI, em até 60 dias corridos da defesa, com o **comprovante de submissão do artigo**. Sem ele, não há diploma.",
         },
         {
           texto: "**Ficha catalográfica** da Biblioteca incluída na versão final da {{trabalho}}, que também deve ter todas as assinaturas cabíveis.",

@@ -42,10 +42,10 @@ export default {
           fonte: "Arts. 41, 42 e 68 a 72",
         },
         {
-          prazo: "até 45 dias após a defesa",
+          prazo: "até 60 dias após a defesa",
           titulo: "Versão final",
           texto: "Com as correções da banca e o comprovante de submissão do artigo.",
-          fonte: "Art. 73",
+          fonte: "Res. CONSU 308, Art. 100",
         },
         {
           titulo: "Diploma",
@@ -111,7 +111,7 @@ export default {
     },
     {
       tipo: "p",
-      texto: porNivel({ mestrado: "Um crédito corresponde a 15 horas de atividade (Resolução CONSU nº 50, Art. 42). Além dos 24 créditos, o sistema acadêmico registra a dissertação como componente curricular (Dissertação I e II).", doutorado: "Um crédito corresponde a 15 horas de atividade (Resolução CONSU nº 50, Art. 42). Além dos 38 créditos, o sistema acadêmico registra a tese como componente curricular (Tese I a IV, 12 créditos)." }),
+      texto: porNivel({ mestrado: "Um crédito corresponde a 15 horas de atividade (Resolução CONSU nº 308/2026, Art. 75, § 1º). Além dos 24 créditos, o sistema acadêmico registra a dissertação como componente curricular (Dissertação I e II).", doutorado: "Um crédito corresponde a 15 horas de atividade (Resolução CONSU nº 308/2026, Art. 75, § 1º). Além dos 38 créditos, o sistema acadêmico registra a tese como componente curricular (Tese I a IV, 12 créditos)." }),
     },
     {
       tipo: "subtitulo",
@@ -167,13 +167,13 @@ export default {
           texto: "Estar em dia com as obrigações na universidade (por exemplo, livros emprestados da biblioteca).",
         },
         {
-          texto: "Entregar o **comprovante de submissão do artigo** junto com a versão final, em até 45 dias após a defesa.",
+          texto: "Entregar o **comprovante de submissão do artigo** junto com a versão final, em até 60 dias corridos após a defesa.",
         },
       ],
     },
     {
       tipo: "base",
-      texto: "Base legal: Regimento Interno do Programa, Arts. 32 a 34, 40 a 42, 44, 48, 49, 51, 54 e 75; Normativa Interna PPGCIAM nº 01/2026, Arts. 9º e 10; Resolução CONSU nº 50, Art. 42.",
+      texto: "Base legal: Regimento Interno do Programa, Arts. 32 a 34, 40 a 42, 44, 48, 49, 51, 54 e 75; Normativa Interna PPGCIAM nº 01/2026, Arts. 9º e 10; Resolução CONSU nº 308/2026, Arts. 75, § 1º, 92, 93 e 100.",
     },
   ],
 };

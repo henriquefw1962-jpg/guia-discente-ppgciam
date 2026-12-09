@@ -30,7 +30,8 @@ export default {
           texto: "**Duas reprovações** na qualificação.",
         },
         {
-          texto: "**Duas reprovações** na defesa da {{trabalho}} (ou não entregar a nova versão no prazo).",
+          texto: "**Reprovação na defesa** da {{trabalho}}: o desligamento é automático.",
+          fonte: "Res. CONSU 308, Arts. 71, VI, e 99, § 5º",
         },
         {
           texto: "**Ultrapassar o prazo máximo** do curso ({{duracaoMaximaMeses}} meses), sem prorrogação.",
@@ -58,7 +59,7 @@ export default {
           texto: "Você tem **15 dias corridos**, a partir do comunicado, para apresentar **recurso**. A falta de conhecimento do comunicado e a consequente perda do prazo não são de responsabilidade do Programa.",
         },
         {
-          texto: "Quem desiste ou abandona o curso **não tem direito de retorno**: só pode voltar passando em novo processo seletivo, depois de 2 anos do abandono ou do jubilamento.",
+          texto: "Quem desiste ou abandona o curso **não tem direito de retorno**: só pode voltar passando em novo processo seletivo, depois de 2 anos do abandono ou do jubilamento. Quem já foi desligado mais de uma vez não pode ingressar de novo no mesmo curso (Res. CONSU 308, Art. 72, § 3º).",
         },
       ],
     },

@@ -22,12 +22,12 @@ export default {
           texto: "Peça à Coordenação, **com a anuência do orientador**.",
         },
         {
-          texto: "Só é possível enquanto você **não tiver concluído 25%** do desenvolvimento da disciplina, dentro do calendário acadêmico.",
-          fonte: "Art. 35",
+          texto: "Só é possível enquanto **não tiver passado 30%** da carga horária da disciplina, dentro do calendário acadêmico.",
+          fonte: "Res. CONSU 308, Art. 60, § 3º",
         },
         {
-          texto: "O trancamento de uma disciplina é permitido **uma única vez** durante o curso.",
-          fonte: "Res. CONSU 50, Art. 28, § 2º",
+          texto: "Você pode cancelar a matrícula em **até duas disciplinas**.",
+          fonte: "Res. CONSU 308, Art. 60, § 3º",
         },
       ],
     },
@@ -43,13 +43,19 @@ export default {
           texto: "Só é possível **a partir do segundo semestre letivo** do curso.",
         },
         {
-          texto: porNivel({ mestrado: "Por **6 meses**, **sem possibilidade de renovação** no mestrado.", doutorado: "Por **6 meses**, com **uma única renovação** por igual período no doutorado (até 12 meses no total)." }),
+          texto: "O trancamento **não pode passar de 180 dias**.",
+          fonte: "Res. CONSU 308, Art. 67, § 2º",
+        },
+        {
+          texto: "**Não é concedido durante a prorrogação** do prazo para concluir o curso.",
+          fonte: "Res. CONSU 308, Art. 67, § 4º",
         },
         {
           texto: "Pedido pelo **SEI**, com requerimento específico (modelo na [página de documentos do Programa]({{programa.documentos}})), justificativa e anuência do orientador. O Colegiado decide.",
         },
         {
-          texto: "Terminado o período, **peça formalmente o reingresso** (ou a continuidade). Se não pedir, você entra em processo de jubilamento.",
+          texto: "Terminado o período, **faça a matrícula** no prazo do calendário acadêmico. Se não fizer, a situação é tratada como abandono e pode levar ao desligamento.",
+          fonte: "Res. CONSU 308, Art. 67, § 5º",
         },
       ],
     },
@@ -59,13 +65,13 @@ export default {
       blocos: [
         {
           tipo: "p",
-          texto: "**E o prazo do curso?** O período de trancamento **conta** no prazo máximo do curso. A única exceção é a **licença-maternidade**.",
+          texto: "**E o prazo do curso?** O trancamento **não suspende nem interrompe** a contagem do prazo do curso. A prorrogação garantida por lei (parto, adoção etc.) é um pedido à parte: veja [prorrogação de prazo](#prorrogacao).",
         },
       ],
     },
     {
       tipo: "base",
-      texto: "Base legal: Regimento Interno, Arts. 35 e 36 (§ 2º) e Art. 7º, XIII; Resolução CONSU nº 50, Art. 28.",
+      texto: "Base legal: Resolução CONSU nº 308/2026, Arts. 60, § 3º, e 66 a 68; Regimento Interno, Arts. 35 e 36 e Art. 7º, XIII.",
     },
   ],
 };

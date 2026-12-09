@@ -9,7 +9,7 @@ export default {
   hid: "h-def",
   quero: "Quero marcar",
   titulo: "a defesa da {{trabalho}}",
-  resumo: "O pedido é feito pelo SEI com pelo menos **30 dias** de antecedência. Antes disso, é preciso ter qualificação aprovada, créditos concluídos (incluindo os de ACC) e estar dentro do prazo máximo de {{duracaoMaximaMeses}} meses.",
+  resumo: "O pedido é feito pelo SEI com pelo menos **45 dias** de antecedência. Antes disso, é preciso ter qualificação aprovada, créditos concluídos (incluindo os de ACC) e estar dentro do prazo máximo de {{duracaoMaximaMeses}} meses.",
   blocos: [
     {
       tipo: "grade",
@@ -55,13 +55,19 @@ export default {
               estilo: "simples",
               itens: [
                 {
-                  texto: "Requerer a defesa pelo SEI: pelo menos **30 dias antes** da data prevista.",
+                  texto: "Requerer a defesa pelo SEI: pelo menos **45 dias antes** da data prevista.",
+                  fonte: "Res. CONSU 308, Art. 93, § 2º",
+                },
+                {
+                  texto: "Enviar a versão final do trabalho aos membros da banca: pelo menos **30 dias antes** da defesa.",
+                  fonte: "Res. CONSU 308, Art. 93, § 3º",
                 },
                 {
                   texto: "Inserir a {{trabalho}} no SEI no prazo determinado. **Não inserir impede a defesa** e exige adiamento.",
                 },
                 {
-                  texto: "Versão final, depois da defesa: até **45 dias**.",
+                  texto: "Versão final, depois da defesa: até **60 dias corridos**.",
+                  fonte: "Res. CONSU 308, Art. 100",
                 },
               ],
             },
@@ -122,16 +128,16 @@ export default {
           texto: "**Gere a solicitação de defesa** no gerador (botão acima), com os dados da banca definida. Salve em PDF; assinam você e o orientador.",
         },
         {
-          texto: "**Requeira a defesa pelo SEI** (você ou o orientador): anexe o requerimento assinado e a **{{trabalho}}**, com pelo menos 30 dias de antecedência da data prevista. A {{trabalho}} deve ser inserida no SEI no prazo determinado.",
+          texto: "**Requeira a defesa pelo SEI** (você ou o orientador): anexe o requerimento assinado e a **{{trabalho}}**, com pelo menos 45 dias de antecedência da data prevista. A {{trabalho}} deve ser inserida no SEI no prazo determinado.",
         },
         {
           texto: "**Apresente** em sessão pública, presencial ou remota (se remota, ao vivo): de 30 a 50 minutos de fala. Cada examinador tem 30 minutos para arguir e você tem o mesmo tempo para responder.",
         },
         {
-          texto: "**Resultado:** a {{trabalho}} é aprovada com a manifestação favorável e **unânime** dos membros da banca.",
+          texto: "**Resultado:** a banca decide por **maioria** dos membros com voto (orientador e titulares): **aprovado(a)**, **aprovado(a) com ressalvas** (com correções a cumprir) ou **reprovado(a)**.",
         },
         {
-          texto: "**Faça as correções** indicadas pela banca, acompanhado do orientador, e envie a versão final em PDF pelo SEI à Secretaria, **junto com o comprovante de submissão do artigo**, em até 45 dias. Para o pedido do diploma, essa versão deve ter todas as assinaturas cabíveis e a ficha catalográfica da Biblioteca ([veja o passo a passo do diploma](#diploma)).",
+          texto: "**Faça as correções** indicadas pela banca, acompanhado do orientador, e envie a versão final em PDF pelo SEI à Secretaria, **junto com o comprovante de submissão do artigo**, em até 60 dias corridos da defesa. Para o pedido do diploma, essa versão deve ter todas as assinaturas cabíveis e a ficha catalográfica da Biblioteca ([veja o passo a passo do diploma](#diploma)).",
         },
       ],
     },
@@ -155,11 +161,11 @@ export default {
     },
     {
       tipo: "p",
-      texto: "Por recomendação da banca, pode ser concedida uma nova defesa em **até 3 meses** da reprovação, com a nova versão enviada à Coordenação. Se a nova versão não for entregue no prazo, ou se houver nova reprovação, você é desligado do Programa.",
+      texto: "A reprovação na defesa da {{trabalho}} **desliga o discente do Programa**, de forma automática (Resolução CONSU 308/2026, Arts. 71, VI, e 99, § 5º). Por isso, só marque a defesa quando você e o orientador tiverem segurança de que o trabalho está pronto.",
     },
     {
       tipo: "base",
-      texto: porNivel({ mestrado: "Base legal: Regimento Interno, Arts. 66 a 73 e 75; Normativa Interna PPGCIAM nº 01/2026, Arts. 5º a 7º; Instrução Normativa nº 02/2018 (ACC).", doutorado: "Base legal: Regimento Interno, Arts. 66 a 73 e 75; Normativa Interna PPGCIAM nº 01/2026, Arts. 5º a 7º; Instrução Normativa nº 01/2018 (ACC)." }),
+      texto: porNivel({ mestrado: "Base legal: Regimento Interno, Arts. 66 a 73 e 75; Normativa Interna PPGCIAM nº 01/2026, Arts. 5º a 7º; Instrução Normativa nº 02/2018 (ACC); Resolução CONSU nº 308/2026, Arts. 93, 99 e 100.", doutorado: "Base legal: Regimento Interno, Arts. 66 a 73 e 75; Normativa Interna PPGCIAM nº 01/2026, Arts. 5º a 7º; Instrução Normativa nº 01/2018 (ACC); Resolução CONSU nº 308/2026, Arts. 93, 99 e 100." }),
     },
   ],
 };

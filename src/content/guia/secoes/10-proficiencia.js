@@ -27,7 +27,7 @@ export default {
     },
     {
       tipo: "base",
-      texto: "Base legal: Regimento Interno, Art. 75, III; Resolução CONSU nº 50, Art. 26; Instrução Normativa NURCA nº 03/2025, Art. 3º.",
+      texto: "Base legal: Regimento Interno, Art. 75, III; Resolução CONSU nº 308/2026, Arts. 92, II, e 101, II; Instrução Normativa NURCA nº 03/2025, Art. 3º.",
     },
   ],
 };

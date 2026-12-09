@@ -34,8 +34,8 @@ export default {
     {
       tipo: "faq",
       pergunta: "Quanto tempo antes devo mandar o texto à banca?",
-      texto: "Pré-qualificação: 10 dias. Qualificação: 15 dias. Para a defesa, o requerimento deve ser feito pelo SEI com 30 dias de antecedência.",
-      fonte: "Arts. {{artPrequalificacao}}, {{artQualificacao}} e 68",
+      texto: "Pré-qualificação: 10 dias. Qualificação: 15 dias. Para a defesa, o requerimento deve ser feito pelo SEI com 45 dias de antecedência, e a versão final do trabalho deve chegar aos membros da banca 30 dias antes.",
+      fonte: "Arts. {{artPrequalificacao}} e {{artQualificacao}}; Res. CONSU 308, Art. 93",
     },
     {
       tipo: "faq",

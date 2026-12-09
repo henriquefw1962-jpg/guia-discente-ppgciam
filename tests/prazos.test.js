@@ -38,13 +38,13 @@ describe('calculaPrazos', () => {
     // pré-qualificação: 10/03/2025 + 5 meses  = 10/08/2025
     // qualificação:     10/03/2025 + 20 meses = 10/11/2026
     // defesa máxima:    10/03/2025 + 24 meses = 10/03/2027
-    // pedir prorrogação: 60 dias antes de 10/03/2027 = 10/03 -10 dias = 28/02; -28 = 31/01; -22 = 09/01/2027
+    // pedir prorrogação: 30 dias antes de 10/03/2027 (Res. 308, Art. 62, § 2º) = 10/03 -10 dias = 28/02; -20 = 08/02/2027
     // defesa mínima:    10/03/2025 + 12 meses = 10/03/2026
     const r = calculaPrazos(regras('mestrado'), { matricula: d('2025-03-10'), licencaMeses: 0, prorrogacaoMeses: 0 });
     expect(porEtapa(r, 'Pré-qualificação')).toBe('2025-08-10');
     expect(porEtapa(r, 'Qualificação')).toBe('2026-11-10');
     expect(porEtapa(r, 'Defesa: prazo máximo')).toBe('2027-03-10');
-    expect(porEtapa(r, 'Pedir prorrogação ao Colegiado')).toBe('2027-01-09');
+    expect(porEtapa(r, 'Pedir prorrogação ao Colegiado')).toBe('2027-02-08');
     expect(porEtapa(r, 'Defesa: a partir de')).toBe('2026-03-10');
     expect(r.avisos).toEqual([]);
   });
@@ -65,24 +65,24 @@ describe('calculaPrazos', () => {
     // pré-qualificação: 15/03/2024 + 5          = 15/08/2024
     // qualificação:     15/03/2024 + 40 + 6     = 46 meses = 15/01/2028
     // defesa máxima:    15/03/2024 + 48 + 6 + 6 = 60 meses = 15/03/2029
-    // pedir prorrogação: 60 dias antes de 15/03/2029 = 15/03 -15 = 28/02; -28 = 31/01; -17 = 14/01/2029
+    // pedir prorrogação: 30 dias antes de 15/03/2029 = 15/03 -15 = 28/02; -15 = 13/02/2029
     // defesa mínima:    15/03/2024 + 36 (licença não conta) = 15/03/2027
     const r = calculaPrazos(regras('doutorado'), { matricula: d('2024-03-15'), licencaMeses: 6, prorrogacaoMeses: 6 });
     expect(porEtapa(r, 'Pré-qualificação')).toBe('2024-08-15');
     expect(porEtapa(r, 'Qualificação')).toBe('2028-01-15');
     expect(porEtapa(r, 'Defesa: prazo máximo')).toBe('2029-03-15');
-    expect(porEtapa(r, 'Pedir prorrogação ao Colegiado')).toBe('2029-01-14');
+    expect(porEtapa(r, 'Pedir prorrogação ao Colegiado')).toBe('2029-02-13');
     expect(porEtapa(r, 'Defesa: a partir de')).toBe('2027-03-15');
   });
 
   it('Caso 4, datas da banca e da defesa informadas (Mestrado, matrícula 10/03/2025)', () => {
     // banca da qualificação: 15 dias antes de 20/05/2026 = 05/05/2026
-    // requerer a defesa:     30 dias antes de 01/02/2027 = 02/01/2027
-    // versão final:          45 dias depois de 01/02/2027 = +27 = 28/02; +18 = 18/03/2027
+    // requerer a defesa:     45 dias antes de 01/02/2027 (Res. 308, Art. 93, § 2º) = 01/02 -1 = 31/01; -31 = 31/12; -13 = 18/12/2026
+    // versão final:          60 dias depois de 01/02/2027 (Res. 308, Art. 100) = +27 = 28/02; +31 = 31/03; +2 = 02/04/2027
     const r = calculaPrazos(regras('mestrado'), { matricula: d('2025-03-10'), licencaMeses: 0, prorrogacaoMeses: 0, dataQualificacao: d('2026-05-20'), dataDefesa: d('2027-02-01') });
     expect(porEtapa(r, 'Solicitar a banca da qualificação')).toBe('2026-05-05');
-    expect(porEtapa(r, 'Requerer a defesa pelo SEI')).toBe('2027-01-02');
-    expect(porEtapa(r, 'Entregar a versão final')).toBe('2027-03-18');
+    expect(porEtapa(r, 'Requerer a defesa pelo SEI')).toBe('2026-12-18');
+    expect(porEtapa(r, 'Entregar a versão final')).toBe('2027-04-02');
     expect(r.avisos).toEqual([]);
   });
 

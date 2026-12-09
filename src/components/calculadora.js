@@ -6,14 +6,14 @@ export const calculadoraHtml = `<form class="calc" id="formCalc" novalidate>
           <input id="cMat" type="date" required>
         </div>
         <div>
-          <label for="cLic">Licença-maternidade (meses)</label>
-          <input id="cLic" type="number" min="0" max="24" step="1" value="0" inputmode="numeric">
-          <small>Some só se você tiver licença registrada.</small>
+          <label for="cLic">Licença ou prorrogação legal (meses)</label>
+          <input id="cLic" type="number" min="0" max="6" step="1" value="0" inputmode="numeric">
+          <small>Parto, paternidade, adoção etc. (até 180 dias, cerca de 6 meses). Some só se você já tiver comunicado a Coordenação.</small>
         </div>
         <div>
           <label for="cPro">Prorrogação da defesa concedida (meses)</label>
-          <input id="cPro" type="number" min="0" max="24" step="1" value="0" inputmode="numeric">
-          <small>Some só se o Colegiado já tiver concedido.</small>
+          <input id="cPro" type="number" min="0" max="6" step="1" value="0" inputmode="numeric">
+          <small>Até 6 meses. Some só se o Colegiado já tiver concedido.</small>
         </div>
         <div>
           <label for="cDtQ">Data pretendida da qualificação (opcional)</label>
