@@ -9,6 +9,7 @@ Site estático (Vite MPA, JavaScript puro) do PPGCIAM/Ufac. O mantenedor é secr
 - Sem redesign sem aprovação; mudança visual só como proposta com capturas de antes e depois.
 - Sem dependência nova sem justificativa de uma linha. Nada de React, Vue etc. sem aprovação.
 - Não apague `legado/` nem `referencias/`.
+- A **Resolução CONSU 308/2026** (Regimento Geral da Pós, em `referencias/`) está vigente e **revogou a CONSU 50/2009**. Ela conflita com várias regras do site: ver `docs/efeitos-resolucao-308.md`. Não altere regra por causa dela sem aprovação da Secretaria.
 - A Normativa 01/2026 **vigente** (com memória de banca) não está em `referencias/`: o .docx de lá é versão anterior. Não use esse .docx para mudar regras.
 
 ## Onde fica cada coisa
