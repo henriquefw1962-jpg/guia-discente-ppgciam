@@ -8,7 +8,7 @@ export default {
   trabalho: "tese",
   Trabalho: "Tese",
   versaoGuia: "1.1",
-  duracaoMinimaMeses: "36",
+  duracaoMinimaMeses: "24",
   duracaoMaximaMeses: "48",
   creditosTotal: "38",
   creditosObrigatorias: "11",

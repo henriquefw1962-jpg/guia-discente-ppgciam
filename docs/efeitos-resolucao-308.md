@@ -24,7 +24,7 @@
 | 8 | Aproveitamento de créditos | Doutorado até **24 créditos**. Mestrado até 12 | Até **50% dos créditos exigidos em disciplinas** (Art. 79, § 1º). Créditos de lato sensu e graduação não valem (§ 5º) | Guias (aproveitamento), gerador de aproveitamento |
 | 9 | Voltar após desligamento | Só por novo processo seletivo, depois de 2 anos | A 308 exige novo processo seletivo e **veda** o retorno de quem foi desligado mais de uma vez no mesmo curso (Art. 72, §§ 2º e 3º). Sobre a espera de 2 anos, **a 308 é omissa**: a regra do Regimento Interno foi mantida | Guia (desligamento) |
 | 10 | Proficiência (Doutorado) | Língua diferente da usada no Mestrado | Doutorando pode pedir aproveitamento das notas de proficiência do Mestrado (Art. 79, § 4º) | Guia do Doutorado (proficiência) |
-| 11 | Duração mínima do Doutorado | **36 meses** | Faixa de **24 a 48 meses** (Art. 62, II) | Guia do Doutorado, calculadora ("Defesa: a partir de") |
+| 11 | Duração mínima do Doutorado | ~~36 meses~~ | Faixa de **24 a 48 meses** (Art. 62, II). **Aplicado: 24 meses** (decisão da Secretaria, 09/12/2026) | Guia do Doutorado, calculadora ("Defesa: a partir de") |
 
 Sobre o item 8: a sua decisão anterior foi manter 24 créditos no Doutorado. Com a 308 a regra deixa de ser só uma divergência entre normas: o texto vigente fala em 50% dos créditos **em disciplinas** (no Doutorado do site, 11 obrigatórios + 19 optativos = 30, ou seja, 15). Aguardando nova decisão.
 
@@ -67,3 +67,9 @@ Sobre o item 11: não é conflito claro. Um mínimo de 36 meses cabe dentro de "
 ## Situação em 09/12/2026
 
 A Secretaria pediu para aplicar a 308 onde ela contradiz o site. Foi feito na branch `aplicar-res-308`, **sem publicar**: guias, calculadora (45, 60 e 30 dias), página de serviços, citações e aviso. Os geradores (documentos oficiais) estão em `docs/proposta-geradores-resolucao-308.md`, aguardando aprovação. Aproveitamento de créditos: números mantidos e marcados [CONFERIR].
+
+## Datas e decisões (09/12/2026)
+
+- A 308 foi publicada em **08/12/2026**. Os 180 dias do Art. 107 para adequar os Regimentos Internos terminam em **06/06/2027** (08/12 + 23 dias = 31/12; + 31 = 31/01; + 28 = 28/02; + 31 = 31/03; + 30 = 30/04; + 31 = 31/05; + 6 = 06/06).
+- A Coordenação ainda não tem parecer sobre qual norma prevalece nesse período. A Secretaria decidiu **adequar o site à 308 desde já**.
+- Duração mínima do Doutorado: **24 meses**. Aproveitamento: **9 (Mestrado) e 15 (Doutorado)** créditos.

@@ -66,13 +66,13 @@ describe('calculaPrazos', () => {
     // qualificação:     15/03/2024 + 40 + 6     = 46 meses = 15/01/2028
     // defesa máxima:    15/03/2024 + 48 + 6 + 6 = 60 meses = 15/03/2029
     // pedir prorrogação: 30 dias antes de 15/03/2029 = 15/03 -15 = 28/02; -15 = 13/02/2029
-    // defesa mínima:    15/03/2024 + 36 (licença não conta) = 15/03/2027
+    // defesa mínima:    15/03/2024 + 24 (licença não conta) = 15/03/2026
     const r = calculaPrazos(regras('doutorado'), { matricula: d('2024-03-15'), licencaMeses: 6, prorrogacaoMeses: 6 });
     expect(porEtapa(r, 'Pré-qualificação')).toBe('2024-08-15');
     expect(porEtapa(r, 'Qualificação')).toBe('2028-01-15');
     expect(porEtapa(r, 'Defesa: prazo máximo')).toBe('2029-03-15');
     expect(porEtapa(r, 'Pedir prorrogação ao Colegiado')).toBe('2029-02-13');
-    expect(porEtapa(r, 'Defesa: a partir de')).toBe('2027-03-15');
+    expect(porEtapa(r, 'Defesa: a partir de')).toBe('2026-03-15');
   });
 
   it('Caso 4, datas da banca e da defesa informadas (Mestrado, matrícula 10/03/2025)', () => {
